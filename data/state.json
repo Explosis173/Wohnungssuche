@@ -3,13 +3,13 @@
  "alerted_on": null,
  "health": {
   "kleinanzeigen": {
-   "last_success": "2026-11-29T18:41:26+00:00",
+   "last_success": "2026-11-29T22:43:01+00:00",
    "last_error": "2026-11-16T12:44:31+00:00: 403 for https://www.kleinanzeigen.de/s-wohnung-mieten/regensburg/anzeige:angebote/preis::600/c203l7636",
    "consecutive_failures": 0,
    "last_count": 50
   },
   "wg-gesucht": {
-   "last_success": "2026-11-29T18:41:26+00:00",
+   "last_success": "2026-11-29T22:43:01+00:00",
    "last_error": null,
    "consecutive_failures": 0,
    "last_count": 18
@@ -256,6 +256,10 @@
    "reason": "Warmmiete 765 € > 600 €",
    "seen": "2026-11-13T12:12:16+00:00"
   },
+  "ka:3570362541": {
+   "reason": "Nicht mehr online",
+   "seen": "2026-11-29T22:43:01+00:00"
+  },
   "ka:3570481769": {
    "reason": "15 m²",
    "seen": "2026-11-13T22:00:00+00:00"
@@ -275,6 +279,10 @@
   "ka:3574168585": {
    "reason": "Warmmiete 800 € > 600 €",
    "seen": "2026-11-17T13:24:45+00:00"
+  },
+  "ka:3574190844": {
+   "reason": "Nicht mehr online",
+   "seen": "2026-11-29T22:43:01+00:00"
   },
   "ka:3575557074": {
    "reason": "Nicht mehr online",
@@ -407,6 +415,18 @@
   "ka:3585728658": {
    "reason": "Warmmiete 1100 € > 600 €",
    "seen": "2026-11-29T13:22:51+00:00"
+  },
+  "ka:3586252478": {
+   "reason": "Warmmiete 655 € > 600 €",
+   "seen": "2026-11-29T22:43:01+00:00"
+  },
+  "ka:3586291257": {
+   "reason": "Warmmiete 690 € > 600 €",
+   "seen": "2026-11-29T22:43:01+00:00"
+  },
+  "ka:3586378957": {
+   "reason": "WG-Zimmer",
+   "seen": "2026-11-29T22:43:01+00:00"
   },
   "wg:10838218": {
    "reason": "18 m² < 20 m²",
