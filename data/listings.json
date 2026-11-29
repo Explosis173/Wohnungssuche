@@ -56,7 +56,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-24T14:51:36+00:00",
-  "last_seen": "2026-11-28T22:30:07+00:00",
+  "last_seen": "2026-11-29T13:22:51+00:00",
   "notified_at": "2026-11-24T14:52:29+00:00",
   "active": true,
   "duplicate_of": null
@@ -120,7 +120,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-26T19:36:34+00:00",
-  "last_seen": "2026-11-28T22:30:07+00:00",
+  "last_seen": "2026-11-29T13:22:51+00:00",
   "notified_at": "2026-11-27T13:51:53+00:00",
   "active": true,
   "duplicate_of": null
@@ -257,7 +257,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-23T14:37:16+00:00",
-  "last_seen": "2026-11-28T22:30:07+00:00",
+  "last_seen": "2026-11-29T13:22:51+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -327,7 +327,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-22T12:34:43+00:00",
-  "last_seen": "2026-11-28T22:30:07+00:00",
+  "last_seen": "2026-11-29T13:22:51+00:00",
   "notified_at": "2026-11-22T12:35:23+00:00",
   "active": true,
   "duplicate_of": null
@@ -391,7 +391,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-09T12:51:47+00:00",
-  "last_seen": "2026-11-28T22:30:07+00:00",
+  "last_seen": "2026-11-29T13:22:51+00:00",
   "notified_at": "2026-11-09T12:52:15+00:00",
   "active": true,
   "duplicate_of": null
@@ -857,7 +857,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-11-17T23:31:59+00:00",
-  "last_seen": "2026-11-28T22:30:07+00:00",
+  "last_seen": "2026-11-29T13:22:51+00:00",
   "notified_at": "2026-11-18T13:02:13+00:00",
   "active": true,
   "duplicate_of": null
@@ -928,7 +928,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-16T20:27:55+00:00",
-  "last_seen": "2026-11-28T22:30:07+00:00",
+  "last_seen": "2026-11-29T13:22:51+00:00",
   "notified_at": "2026-11-17T13:25:06+00:00",
   "active": true,
   "duplicate_of": null
@@ -981,7 +981,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T22:41:24+00:00",
-  "last_seen": "2026-11-28T22:30:07+00:00",
+  "last_seen": "2026-11-29T13:22:51+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -1108,7 +1108,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-10-19T21:07:17+00:00",
-  "last_seen": "2026-11-28T22:30:07+00:00",
+  "last_seen": "2026-11-29T13:22:51+00:00",
   "notified_at": "2026-10-20T09:25:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1166,7 +1166,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-11-28T22:30:07+00:00",
+  "last_seen": "2026-11-29T13:22:51+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -1224,7 +1224,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-11-28T22:30:07+00:00",
+  "last_seen": "2026-11-29T13:22:51+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -1349,8 +1349,71 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-14T20:45:43+00:00",
-  "last_seen": "2026-11-28T22:30:07+00:00",
+  "last_seen": "2026-11-29T13:22:51+00:00",
   "notified_at": "2026-11-15T11:57:06+00:00",
+  "active": true,
+  "duplicate_of": null
+ },
+ {
+  "id": "wg:13049892",
+  "source": "wg-gesucht",
+  "url": "https://www.wg-gesucht.de/wohnungen-in-Regensburg-Galgenberg.13049892.html",
+  "title": "Studio-Apartment ab Dezember, 01.12.2026",
+  "kind": "Wohnung",
+  "rent_warm": 400.0,
+  "rent_cold": 400.0,
+  "utilities": null,
+  "rent_estimated": false,
+  "deposit": 300.0,
+  "area_m2": 20.0,
+  "rooms": null,
+  "address": "Weiherweg 6 93051 Regensburg Galgenberg",
+  "zip_code": "93051",
+  "district": "Galgenberg",
+  "lat": 48.993437,
+  "lon": 12.071115,
+  "available_from": "2026-12-01",
+  "available_until": null,
+  "is_swap": false,
+  "description": "Die Zimmer sind ab Dezember bis März verfügbar. Stadtregistrierung nicht möglich. Angebautes Badezimmer und Küche. Bushaltestelle ist 1-2 Minuten zu Fuß entfernt. Online Viewing möglich.\nRoom is available starting from December till March. city registration not possible. Attached Bathroom and kitchen. Bus stop is 1-2 minute walk away. Online viewing possible.\nText automatisch übersetzt -\nOriginal anzeigen\nÜbersetzung anzeigen",
+  "features": [
+   "WG geeignet",
+   "Hochhaus",
+   "EG",
+   "möbliert",
+   "Dusche",
+   "Fußbodenheizung",
+   "gute Parkmöglichkeiten",
+   "1 Minute zu Fuß entfernt"
+  ],
+  "images": [
+   "https://img.wg-gesucht.de/media/up/2026/47/8c33f7ff6e5c12815eeae2ccb69b7bd6dd00b34430bf0e7033a5de74feec8493_179593710921794671150921720840.large.JPEG"
+  ],
+  "score": 42,
+  "rating": "Mäßig",
+  "breakdown": {
+   "location": 15.8,
+   "size": 0.0,
+   "price": 15.0,
+   "parking": 9.0,
+   "extras": 5.0,
+   "penalty": -3.0
+  },
+  "pros": [
+   "Günstig"
+  ],
+  "cons": [
+   "Eng – deine Möbel passen nur knapp",
+   "Parken auf der Straße / Bewohnerparken",
+   "Möbliert – deine eigenen Möbel müssten woanders hin"
+  ],
+  "distance_km": 3.4,
+  "bike_minutes": 18,
+  "parking": "Parken auf der Straße / Bewohnerparken",
+  "ai_review": null,
+  "first_seen": "2026-11-29T13:22:51+00:00",
+  "last_seen": "2026-11-29T13:22:51+00:00",
+  "notified_at": "2026-11-29T13:23:27+00:00",
   "active": true,
   "duplicate_of": null
  }
