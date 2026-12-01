@@ -120,7 +120,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-26T19:36:34+00:00",
-  "last_seen": "2026-12-01T06:56:27+00:00",
+  "last_seen": "2026-12-01T22:37:08+00:00",
   "notified_at": "2026-11-27T13:51:53+00:00",
   "active": true,
   "duplicate_of": null
@@ -186,7 +186,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-23T14:37:16+00:00",
-  "last_seen": "2026-12-01T06:56:27+00:00",
+  "last_seen": "2026-12-01T22:37:08+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -256,7 +256,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-22T12:34:43+00:00",
-  "last_seen": "2026-12-01T06:56:27+00:00",
+  "last_seen": "2026-12-01T22:37:08+00:00",
   "notified_at": "2026-11-22T12:35:23+00:00",
   "active": true,
   "duplicate_of": null
@@ -320,7 +320,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-09T12:51:47+00:00",
-  "last_seen": "2026-12-01T06:56:27+00:00",
+  "last_seen": "2026-12-01T22:37:08+00:00",
   "notified_at": "2026-11-09T12:52:15+00:00",
   "active": true,
   "duplicate_of": null
@@ -448,7 +448,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-22T17:48:56+00:00",
-  "last_seen": "2026-11-25T14:20:55+00:00",
+  "last_seen": "2026-12-01T22:37:08+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -576,6 +576,67 @@
   "duplicate_of": null
  },
  {
+  "id": "ka:3588010061",
+  "source": "kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/nachmieter-gesucht-1-zimmer-wohnung-28-m-regensburg-ab-01-02-/3588010061-203-7659",
+  "title": "Nachmieter gesucht: 1-Zimmer-Wohnung, 28 m², Regensburg ab 01.02.",
+  "kind": "1-Zimmer-Wohnung",
+  "rent_warm": 585.0,
+  "rent_cold": 470.0,
+  "utilities": 115.0,
+  "rent_estimated": false,
+  "deposit": null,
+  "area_m2": 28.0,
+  "rooms": 1.0,
+  "address": "Blaue-Lilien-Gasse 3, 93047 Regensburg",
+  "zip_code": "93047",
+  "district": "Innenstadt / Altstadt",
+  "lat": 49.0203752,
+  "lon": 12.0959222,
+  "available_from": "Februar 2027",
+  "available_until": null,
+  "is_swap": false,
+  "description": "Hallo zusammen,\n\nich ziehe aus und suche für meine 1-Zimmer-Wohnung in Regensburg einen Nachmieter bzw. eine Nachmieterin.\n\nDIE WOHNUNG\n• 1-Zimmer-Wohnung, ca. 28 m²\n• Adresse: Blaue-Lilien-Gasse 3, 93047 Regensburg\n• Einbauküche, freistehender Kühlschrank und Waschmaschine vorhanden\n• Geeignet für 1 Person (nur Einzelperson)\n\nKOSTEN\n• Kaltmiete: 470 €\n• Nebenkosten (Vorauszahlung): 115 €\n• Warmmiete: 585 €\nHinweis: Die Nebenkosten können sich im nächsten Jahr (z. B. nach der Nebenkostenabrechnung) etwas erhöhen – bitte plant etwas Puffer ein.\n\nEINZUG\n• Fest zum 01.02.2027 – ein anderer Termin ist leider nicht möglich.\n• Die Übergabe ist ggf. ein paar Tage vorher möglich.\n\nABLÖSE\nEinbauküche, freistehender Kühlschrank und Waschmaschine werden für insgesamt 3.000 € übernommen (alles ca. 5 Jahre alt). Die Übernahme ist Voraussetzung für die Wohnung. Bezahlt wird erst, wenn der Mietvertrag unterschrieben ist – vorher entstehen keinerlei Zahlungsverpflichtungen.\n\nBEWERBUNG\nDie Bewerbung läuft bequem online über ein kurzes Formular (Selbstauskunft, Unterlagen hochladen, digital unterschreiben):\nDer Link wird bei Interesse weitergeleitet.\n\nHilfreich sind:\n• Einkommensnachweise (z. B. letzte 3 Gehaltsabrechnungen)\n• Schufa-Auskunft (nicht älter als 3 Monate)\n• Personalausweis\n• Mietschuldenfreiheitsbescheinigung (falls vorhanden)\n\nDie Entscheidung über den Mietvertrag trifft die Vermieterin. Ich melde mich bei passenden Bewerbungen für einen Besichtigungstermin.",
+  "features": [
+   "Einbauküche"
+  ],
+  "images": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/48b497d0-da40-413d-bd7f-b133d36924b8?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/18/188efd99-21e0-45d9-9fe8-85d6eb67966f?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/69/6993c447-8d9e-4217-8e79-f8019c0dc6cf?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/28/2810d9bd-085a-4b81-b9f9-b97d3c1bdf4c?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ca/ca2591c1-db56-43fb-9eda-fe0e308283d6?rule=$_59.JPG"
+  ],
+  "score": 58,
+  "rating": "Okay",
+  "breakdown": {
+   "location": 30.0,
+   "size": 15.0,
+   "price": 4.7,
+   "parking": 0.0,
+   "extras": 9.0,
+   "penalty": -1.0
+  },
+  "pros": [
+   "Sehr zentral",
+   "Einbauküche",
+   "Waschmaschine möglich"
+  ],
+  "cons": [
+   "Kein Parkplatz erwähnt",
+   "Ablöse verlangt"
+  ],
+  "distance_km": 0.2,
+  "bike_minutes": 1,
+  "parking": "Kein Parkplatz erwähnt",
+  "ai_review": null,
+  "first_seen": "2026-12-01T22:37:08+00:00",
+  "last_seen": "2026-12-01T22:37:08+00:00",
+  "notified_at": null,
+  "active": true,
+  "duplicate_of": null
+ },
+ {
   "id": "wg:14380577",
   "source": "wg-gesucht",
   "url": "https://www.wg-gesucht.de/1-zimmer-wohnungen-in-Regensburg-Kumpfmuehl-Ziegetsdorf.14380577.html",
@@ -649,7 +710,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-11-17T23:31:59+00:00",
-  "last_seen": "2026-12-01T06:56:27+00:00",
+  "last_seen": "2026-12-01T22:37:08+00:00",
   "notified_at": "2026-11-18T13:02:13+00:00",
   "active": true,
   "duplicate_of": null
@@ -720,7 +781,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-16T20:27:55+00:00",
-  "last_seen": "2026-12-01T06:56:27+00:00",
+  "last_seen": "2026-12-01T22:37:08+00:00",
   "notified_at": "2026-11-17T13:25:06+00:00",
   "active": true,
   "duplicate_of": null
@@ -776,7 +837,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-30T23:23:30+00:00",
-  "last_seen": "2026-12-01T06:56:27+00:00",
+  "last_seen": "2026-12-01T22:37:08+00:00",
   "notified_at": "2026-12-01T06:56:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -829,7 +890,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T22:41:24+00:00",
-  "last_seen": "2026-12-01T06:56:27+00:00",
+  "last_seen": "2026-12-01T22:37:08+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -956,7 +1017,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-10-19T21:07:17+00:00",
-  "last_seen": "2026-12-01T06:56:27+00:00",
+  "last_seen": "2026-12-01T22:37:08+00:00",
   "notified_at": "2026-10-20T09:25:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1014,7 +1075,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-12-01T06:56:27+00:00",
+  "last_seen": "2026-12-01T22:37:08+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -1072,10 +1133,80 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-12-01T06:56:27+00:00",
+  "last_seen": "2026-12-01T22:37:08+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
+ },
+ {
+  "id": "ka:3588063288",
+  "source": "kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/nachmieter-ab-01-01-2027-gesucht-/3588063288-203-7654",
+  "title": "Nachmieter ab 01.01.2027 gesucht!",
+  "kind": "1-Zimmer-Wohnung",
+  "rent_warm": 565.0,
+  "rent_cold": 390.0,
+  "utilities": 175.0,
+  "rent_estimated": false,
+  "deposit": null,
+  "area_m2": 24.0,
+  "rooms": 1.0,
+  "address": "Ludwig-Thoma-Straße 8, 93051 Regensburg",
+  "zip_code": "93051",
+  "district": "Kumpfmühl / Ziegetsdorf / Neuprüll",
+  "lat": 49.0009155,
+  "lon": 12.0821303,
+  "available_from": "Januar 2027",
+  "available_until": null,
+  "is_swap": false,
+  "description": "Möblierte Wohnung ab 01.01.2027 verfügbar\n\nDie Wohnung wird zum 01.01.2027 frei. Ein Einzug ist nach Absprache auch bereits einige Tage früher möglich.\n\nDie Wohnung wird ausschließlich mit Übernahme der vorhandenen Möbel vermietet. Dazu gehören ein Boxspringbett (1,20 m breit), ein Kleiderschrank, zwei Kommoden sowie eine kleine Kommode, ein Schuhschrank und ein Waschbeckenunterschrank.\n\nDie Möbel befinden sich in einem sehr guten und gepflegten Zustand. Die Schränke und Kommoden wurden vor drei Jahren neu bei IKEA gekauft. Eine Einbauküche ist ebenfalls vorhanden.\n\nDie Ablöse für die Möbel beträgt insgesamt 850 €. Der Esstisch mit Stühlen kann bei Interesse zusätzlich übernommen werden, ist aber keine Voraussetzung.\n\nDie vorhandenen Möbel sind auf den Bildern zu sehen.\n\nBei Interesse oder Fragen freue ich mich über eine Nachricht!",
+  "features": [
+   "Möbliert/Teilmöbliert",
+   "Terrasse",
+   "Einbauküche",
+   "Neubau",
+   "Aufzug",
+   "Keller",
+   "Garten/-mitnutzung"
+  ],
+  "images": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/db/dbfb92dd-05c4-4af7-9641-9d7b050bfe6b?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c8/c8f53d0f-b5bd-466a-b5b4-f1b300bb2cee?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/01/018ac475-2061-4b68-9aa2-3f9925ec3758?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7a/7a727940-535a-4787-907a-82ddd389ca04?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2f/2f3a8a6f-56ae-4cde-9cde-23cedf24c8cd?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/34/34af5137-3645-4388-8b48-c85c8e49cac8?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/48d33da2-d8a2-4bba-a0bd-f4838b0a8353?rule=$_59.JPG"
+  ],
+  "score": 47,
+  "rating": "Mäßig",
+  "breakdown": {
+   "location": 22.6,
+   "size": 12.5,
+   "price": 5.9,
+   "parking": 0.0,
+   "extras": 10,
+   "penalty": -4.0
+  },
+  "pros": [
+   "Einbauküche",
+   "Balkon/Terrasse",
+   "Keller/Abstellraum"
+  ],
+  "cons": [
+   "Kein Parkplatz erwähnt",
+   "Möbliert – deine eigenen Möbel müssten woanders hin",
+   "Ablöse verlangt"
+  ],
+  "distance_km": 2.2,
+  "bike_minutes": 12,
+  "parking": "Kein Parkplatz erwähnt",
+  "ai_review": null,
+  "first_seen": "2026-12-01T22:37:08+00:00",
+  "last_seen": "2026-12-01T22:37:08+00:00",
+  "notified_at": null,
+  "active": true,
+  "duplicate_of": "wg:14380577"
  },
  {
   "id": "wg:14366414",
@@ -1138,7 +1269,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-14T20:45:43+00:00",
-  "last_seen": "2026-12-01T06:56:27+00:00",
+  "last_seen": "2026-12-01T22:37:08+00:00",
   "notified_at": "2026-11-15T11:57:06+00:00",
   "active": true,
   "duplicate_of": null
@@ -1201,7 +1332,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-11-29T13:22:51+00:00",
-  "last_seen": "2026-12-01T06:56:27+00:00",
+  "last_seen": "2026-12-01T22:37:08+00:00",
   "notified_at": "2026-11-29T13:23:27+00:00",
   "active": true,
   "duplicate_of": null
