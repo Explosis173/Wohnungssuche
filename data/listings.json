@@ -120,7 +120,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-26T19:36:34+00:00",
-  "last_seen": "2026-12-01T22:37:08+00:00",
+  "last_seen": "2026-12-02T07:58:38+00:00",
   "notified_at": "2026-11-27T13:51:53+00:00",
   "active": true,
   "duplicate_of": null
@@ -186,7 +186,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-23T14:37:16+00:00",
-  "last_seen": "2026-12-01T22:37:08+00:00",
+  "last_seen": "2026-12-02T07:58:38+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -256,7 +256,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-22T12:34:43+00:00",
-  "last_seen": "2026-12-01T22:37:08+00:00",
+  "last_seen": "2026-12-02T07:58:38+00:00",
   "notified_at": "2026-11-22T12:35:23+00:00",
   "active": true,
   "duplicate_of": null
@@ -320,7 +320,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-09T12:51:47+00:00",
-  "last_seen": "2026-12-01T22:37:08+00:00",
+  "last_seen": "2026-12-02T07:58:38+00:00",
   "notified_at": "2026-11-09T12:52:15+00:00",
   "active": true,
   "duplicate_of": null
@@ -448,7 +448,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-22T17:48:56+00:00",
-  "last_seen": "2026-12-01T22:37:08+00:00",
+  "last_seen": "2026-12-02T07:58:38+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -512,70 +512,6 @@
   "duplicate_of": null
  },
  {
-  "id": "ka:3561223848",
-  "source": "kleinanzeigen",
-  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-1zi-app-mit-balkon-rgbg-ost/3561223848-203-7656",
-  "title": "Möbliertes 1Zi-App. mit Balkon Rgbg Ost",
-  "kind": "1-Zimmer-Wohnung",
-  "rent_warm": 505.0,
-  "rent_cold": 400.0,
-  "utilities": 75.0,
-  "rent_estimated": false,
-  "deposit": 1200.0,
-  "area_m2": 24.0,
-  "rooms": 1.0,
-  "address": "93053 Regensburg",
-  "zip_code": "93053",
-  "district": "Galgenberg / Kasernenviertel / Uni",
-  "lat": 49.01348125626568,
-  "lon": 12.110444543628205,
-  "available_from": "Dezember 2026",
-  "available_until": null,
-  "is_swap": false,
-  "description": "Wir vermieten im 4. OG eines gepflegten MFH ein schönes, möbliertes 1-Zi-Appartement mit Balkon. Die Wohnung liegt zum ruhigen Innenhof. Die Altstadt und die Uni sind mit dem Fahrrad in 10 Minuten erreichbar, eine Bushaltestelle liegt in der Nähe. Die Wohnung wird nur an 1 Person vermietet, Haustiere sind nicht erwünscht.\n! Bitte geben Sie bei Interesse unbedingt ihre Handynummer an, unter der wir Sie zur Terminvereinbarung erreichen können !\nNotwendige Unterlagen zur Anmietung sind Selbstauskunft, aktuelle Schufa und Verdienstnachweis.",
-  "features": [
-   "Möbliert/Teilmöbliert",
-   "Balkon",
-   "Einbauküche"
-  ],
-  "images": [
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/86/86fefd16-8dd7-40f3-87ba-58b2ce891acf?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/af/affc3797-7907-4afd-be16-679cfbe56dc1?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1d/1d3b211e-1ae9-4381-b072-3a586c659189?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a0/a0d1ce61-6230-418b-8753-215f5fad427f?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8e/8e5861ff-5217-4d02-92cb-cf089eb21a6e?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ef/efa76c9a-4024-4ded-93c1-694dd0d87d40?rule=$_59.JPG"
-  ],
-  "score": 58,
-  "rating": "Okay",
-  "breakdown": {
-   "location": 29.0,
-   "size": 12.5,
-   "price": 9.7,
-   "parking": 0.0,
-   "extras": 10,
-   "penalty": -3.0
-  },
-  "pros": [
-   "Sehr zentral",
-   "Einbauküche",
-   "Balkon/Terrasse"
-  ],
-  "cons": [
-   "Kein Parkplatz erwähnt",
-   "Möbliert – deine eigenen Möbel müssten woanders hin"
-  ],
-  "distance_km": 1.2,
-  "bike_minutes": 6,
-  "parking": "Kein Parkplatz erwähnt",
-  "ai_review": null,
-  "first_seen": "2026-11-04T12:07:22+00:00",
-  "last_seen": "2026-11-25T00:49:37+00:00",
-  "notified_at": "2026-11-04T12:07:49+00:00",
-  "active": true,
-  "duplicate_of": null
- },
- {
   "id": "ka:3588010061",
   "source": "kleinanzeigen",
   "url": "https://www.kleinanzeigen.de/s-anzeige/nachmieter-gesucht-1-zimmer-wohnung-28-m-regensburg-ab-01-02-/3588010061-203-7659",
@@ -631,8 +567,8 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-01T22:37:08+00:00",
-  "last_seen": "2026-12-01T22:37:08+00:00",
-  "notified_at": null,
+  "last_seen": "2026-12-02T07:58:38+00:00",
+  "notified_at": "2026-12-02T07:59:02+00:00",
   "active": true,
   "duplicate_of": null
  },
@@ -710,7 +646,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-11-17T23:31:59+00:00",
-  "last_seen": "2026-12-01T22:37:08+00:00",
+  "last_seen": "2026-12-02T07:58:38+00:00",
   "notified_at": "2026-11-18T13:02:13+00:00",
   "active": true,
   "duplicate_of": null
@@ -781,7 +717,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-16T20:27:55+00:00",
-  "last_seen": "2026-12-01T22:37:08+00:00",
+  "last_seen": "2026-12-02T07:58:38+00:00",
   "notified_at": "2026-11-17T13:25:06+00:00",
   "active": true,
   "duplicate_of": null
@@ -837,7 +773,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-30T23:23:30+00:00",
-  "last_seen": "2026-12-01T22:37:08+00:00",
+  "last_seen": "2026-12-02T07:58:38+00:00",
   "notified_at": "2026-12-01T06:56:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -890,7 +826,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T22:41:24+00:00",
-  "last_seen": "2026-12-01T22:37:08+00:00",
+  "last_seen": "2026-12-02T07:58:38+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -1017,7 +953,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-10-19T21:07:17+00:00",
-  "last_seen": "2026-12-01T22:37:08+00:00",
+  "last_seen": "2026-12-02T07:58:38+00:00",
   "notified_at": "2026-10-20T09:25:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1075,7 +1011,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-12-01T22:37:08+00:00",
+  "last_seen": "2026-12-02T07:58:38+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -1133,7 +1069,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-12-01T22:37:08+00:00",
+  "last_seen": "2026-12-02T07:58:38+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -1203,7 +1139,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-01T22:37:08+00:00",
-  "last_seen": "2026-12-01T22:37:08+00:00",
+  "last_seen": "2026-12-02T07:58:38+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": "wg:14380577"
@@ -1269,7 +1205,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-14T20:45:43+00:00",
-  "last_seen": "2026-12-01T22:37:08+00:00",
+  "last_seen": "2026-12-02T07:58:38+00:00",
   "notified_at": "2026-11-15T11:57:06+00:00",
   "active": true,
   "duplicate_of": null
@@ -1332,7 +1268,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-11-29T13:22:51+00:00",
-  "last_seen": "2026-12-01T22:37:08+00:00",
+  "last_seen": "2026-12-02T07:58:38+00:00",
   "notified_at": "2026-11-29T13:23:27+00:00",
   "active": true,
   "duplicate_of": null
