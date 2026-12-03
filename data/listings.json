@@ -120,7 +120,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-26T19:36:34+00:00",
-  "last_seen": "2026-12-03T03:48:17+00:00",
+  "last_seen": "2026-12-03T12:35:04+00:00",
   "notified_at": "2026-11-27T13:51:53+00:00",
   "active": true,
   "duplicate_of": null
@@ -186,7 +186,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-23T14:37:16+00:00",
-  "last_seen": "2026-12-03T03:48:17+00:00",
+  "last_seen": "2026-12-03T12:35:04+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -256,7 +256,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-22T12:34:43+00:00",
-  "last_seen": "2026-12-03T03:48:17+00:00",
+  "last_seen": "2026-12-03T12:35:04+00:00",
   "notified_at": "2026-11-22T12:35:23+00:00",
   "active": true,
   "duplicate_of": null
@@ -320,7 +320,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-09T12:51:47+00:00",
-  "last_seen": "2026-12-03T03:48:17+00:00",
+  "last_seen": "2026-12-03T12:35:04+00:00",
   "notified_at": "2026-11-09T12:52:15+00:00",
   "active": true,
   "duplicate_of": null
@@ -394,6 +394,73 @@
   "duplicate_of": null
  },
  {
+  "id": "wg:14451135",
+  "source": "wg-gesucht",
+  "url": "https://www.wg-gesucht.de/1-zimmer-wohnungen-in-Regensburg-Innenstadt.14451135.html",
+  "title": "Zentrale, ruhige 1-Zimmer-Wohnung in der Altstadt – Nachmieter ab 01.02.2027 gesucht",
+  "kind": "Wohnung",
+  "rent_warm": 540.0,
+  "rent_cold": 460.0,
+  "utilities": 80.0,
+  "rent_estimated": false,
+  "deposit": 1380.0,
+  "area_m2": 31.0,
+  "rooms": null,
+  "address": "Goldene-Bären-Straße 6 93047 Regensburg Innenstadt",
+  "zip_code": "93047",
+  "district": "Innenstadt",
+  "lat": 49.020926,
+  "lon": 12.095913,
+  "available_from": "2027-02-01",
+  "available_until": null,
+  "is_swap": false,
+  "description": "Hallo zusammen,\nich suche ab dem 01.02.2027 einen Nachmieter für meine schöne 1-Zimmer-Wohnung (ca. 31qm) in der Altstadt.\nDie Wohnung befindet sich in zentraler Lage, sodass alles Wichtige bequem fußläufig erreichbar ist. Die nächste Bushaltestelle ist ebenfalls nur zwei Gehminuten entfernt. Trotz der zentralen Lage ist die Wohnung ruhig gelegen.\nDie Wohnung eignet sich ideal für Studierende. Eine Bürgschaft wird vom Vermieter ebenfalls akzeptiert.\nMiete und Kaution:\n* Kaltmiete: 460 €\n* Neben- und Betriebskosten: 80 €\n* Monatliche Gesamtmiete: 540 €\n* Kaution: 1.380 €\nMöbel und Ausstattung:\nFür die Küchenzeile, die Waschmaschine, die Garderobe, den Schreibtisch und die vier Stühle hätte ich gerne eine Ablöse in Höhe von insgesamt 550 €.\nDie MALM-Kommode, das KALLAX-Regal, den Esstisch, einen Nachttisch sowie die Sitzbank mit Stauraum würde ich kostenlos dazugeben.\nBei Interesse kann die Wohnung gerne besichtigt werden.\nIch freue mich über eure Nachrichten! 😊",
+  "features": [
+   "2. OG",
+   "teilmöbliert",
+   "2 Minuten zu Fuß entfernt"
+  ],
+  "images": [
+   "https://img.wg-gesucht.de/media/up/2026/48/dafdaa815a376c90b1be23349836530a287ee97fa85b7dceee590ab2f8b9457f_179629052241594671932241551564.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/48/9c853a29d1471ab7dece153224a1f8630debcfa621514a3dbf7711be4d56de5b_179629052244494671932244427120.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/48/81232ca8f8ea0614f1569e2eba437ddcf735c48fd88f4ee89d87c8bde8d10dbc_179629052246394671932246355245.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/48/1358f2e513e581a24c6f73d437edf37617153b795fea516cd4d70ae3a446574d_179629052248194671932248142789.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/48/7b56641772927023fc92736cf0c31532b0dda58d391d52072efeada611ba4897_179629052249794671932249793545.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/48/4ca522d21a570a06a8fa08f291a933366d2533ef0096c4646719acc83479c1f0_179629052251494671932251455818.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/48/bcca75b89b4c953c39ce74e02080e76c1faea56bdf8d6fecb7319c793f864e08_179629052253094671932253035264.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/48/51e36881252b86b0b482b3f68e5f091fe2c1cc5abddb8b37fd3892db3d17e991_179629052254794671932254738772.large.JPEG"
+  ],
+  "score": 62,
+  "rating": "Okay",
+  "breakdown": {
+   "location": 30.0,
+   "size": 16.9,
+   "price": 7.5,
+   "parking": 0.0,
+   "extras": 9.0,
+   "penalty": -1.0
+  },
+  "pros": [
+   "Sehr zentral",
+   "Genug Platz für alle Möbel",
+   "Einbauküche",
+   "Waschmaschine möglich"
+  ],
+  "cons": [
+   "Kein Parkplatz erwähnt",
+   "Ablöse verlangt"
+  ],
+  "distance_km": 0.3,
+  "bike_minutes": 1,
+  "parking": "Kein Parkplatz erwähnt",
+  "ai_review": null,
+  "first_seen": "2026-12-03T12:35:04+00:00",
+  "last_seen": "2026-12-03T12:35:04+00:00",
+  "notified_at": "2026-12-03T12:35:29+00:00",
+  "active": true,
+  "duplicate_of": null
+ },
+ {
   "id": "ka:3579446200",
   "source": "kleinanzeigen",
   "url": "https://www.kleinanzeigen.de/s-anzeige/kleines-zimmer-mit-eigener-kleiner-kueche-und-extra-wc-und-bad/3579446200-203-7656",
@@ -448,7 +515,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-22T17:48:56+00:00",
-  "last_seen": "2026-12-03T03:48:17+00:00",
+  "last_seen": "2026-12-03T12:35:04+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -567,7 +634,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-01T22:37:08+00:00",
-  "last_seen": "2026-12-03T03:48:17+00:00",
+  "last_seen": "2026-12-03T12:35:04+00:00",
   "notified_at": "2026-12-02T07:59:02+00:00",
   "active": true,
   "duplicate_of": null
@@ -646,7 +713,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-11-17T23:31:59+00:00",
-  "last_seen": "2026-12-03T03:48:17+00:00",
+  "last_seen": "2026-12-03T12:35:04+00:00",
   "notified_at": "2026-11-18T13:02:13+00:00",
   "active": true,
   "duplicate_of": null
@@ -717,7 +784,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-16T20:27:55+00:00",
-  "last_seen": "2026-12-03T03:48:17+00:00",
+  "last_seen": "2026-12-03T12:35:04+00:00",
   "notified_at": "2026-11-17T13:25:06+00:00",
   "active": true,
   "duplicate_of": null
@@ -770,7 +837,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T22:41:24+00:00",
-  "last_seen": "2026-12-03T03:48:17+00:00",
+  "last_seen": "2026-12-03T12:35:04+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -897,7 +964,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-10-19T21:07:17+00:00",
-  "last_seen": "2026-12-03T03:48:17+00:00",
+  "last_seen": "2026-12-03T12:35:04+00:00",
   "notified_at": "2026-10-20T09:25:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -955,7 +1022,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-12-03T03:48:17+00:00",
+  "last_seen": "2026-12-03T12:35:04+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -1013,7 +1080,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-12-03T03:48:17+00:00",
+  "last_seen": "2026-12-03T12:35:04+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -1083,7 +1150,71 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-01T22:37:08+00:00",
-  "last_seen": "2026-12-03T03:48:17+00:00",
+  "last_seen": "2026-12-03T12:35:04+00:00",
+  "notified_at": null,
+  "active": true,
+  "duplicate_of": "wg:14380577"
+ },
+ {
+  "id": "ka:3589126571",
+  "source": "kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/studentenappartement/3589126571-203-7654",
+  "title": "Studentenappartement",
+  "kind": "1-Zimmer-Wohnung",
+  "rent_warm": 595.0,
+  "rent_cold": 420.0,
+  "utilities": 175.0,
+  "rent_estimated": false,
+  "deposit": 1785.0,
+  "area_m2": 24.0,
+  "rooms": 1.0,
+  "address": "Ludwig-Thoma-Straße 8, 93051 Regensburg",
+  "zip_code": "93051",
+  "district": "Kumpfmühl / Ziegetsdorf / Neuprüll",
+  "lat": 49.0009155,
+  "lon": 12.0821303,
+  "available_from": "Februar 2027",
+  "available_until": null,
+  "is_swap": false,
+  "description": "Gepflegtes Studentenappartement in guter Lage, Nähe Uni und OTH ab Februar 2027 zu vermieten",
+  "features": [
+   "Möbliert/Teilmöbliert",
+   "Terrasse",
+   "Einbauküche",
+   "Aufzug",
+   "Keller"
+  ],
+  "images": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/73/73088c97-3512-441c-9526-30b828ec3841?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/14/149c72e6-061d-4980-93ba-77470a2e5cc4?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e4/e4e0e714-73d6-4e44-a5ed-fb77ad60547a?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/80/8014b5d5-ea44-44e8-b190-24c48a34f593?rule=$_59.JPG"
+  ],
+  "score": 46,
+  "rating": "Mäßig",
+  "breakdown": {
+   "location": 22.6,
+   "size": 12.5,
+   "price": 4.1,
+   "parking": 0.0,
+   "extras": 10,
+   "penalty": -3.0
+  },
+  "pros": [
+   "Einbauküche",
+   "Balkon/Terrasse",
+   "Keller/Abstellraum"
+  ],
+  "cons": [
+   "Kein Parkplatz erwähnt",
+   "Möbliert – deine eigenen Möbel müssten woanders hin"
+  ],
+  "distance_km": 2.2,
+  "bike_minutes": 12,
+  "parking": "Kein Parkplatz erwähnt",
+  "ai_review": null,
+  "first_seen": "2026-12-03T12:35:04+00:00",
+  "last_seen": "2026-12-03T12:35:04+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": "wg:14380577"
@@ -1149,7 +1280,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-14T20:45:43+00:00",
-  "last_seen": "2026-12-03T03:48:17+00:00",
+  "last_seen": "2026-12-03T12:35:04+00:00",
   "notified_at": "2026-11-15T11:57:06+00:00",
   "active": true,
   "duplicate_of": null
@@ -1212,7 +1343,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-11-29T13:22:51+00:00",
-  "last_seen": "2026-12-03T03:48:17+00:00",
+  "last_seen": "2026-12-03T12:35:04+00:00",
   "notified_at": "2026-11-29T13:23:27+00:00",
   "active": true,
   "duplicate_of": null
