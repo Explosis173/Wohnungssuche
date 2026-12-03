@@ -3,16 +3,16 @@
  "alerted_on": null,
  "health": {
   "kleinanzeigen": {
-   "last_success": "2026-12-03T12:35:04+00:00",
+   "last_success": "2026-12-03T18:15:18+00:00",
    "last_error": "2026-11-16T12:44:31+00:00: 403 for https://www.kleinanzeigen.de/s-wohnung-mieten/regensburg/anzeige:angebote/preis::600/c203l7636",
    "consecutive_failures": 0,
    "last_count": 50
   },
   "wg-gesucht": {
-   "last_success": "2026-12-03T12:35:04+00:00",
+   "last_success": "2026-12-03T18:15:18+00:00",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_count": 19
+   "last_count": 21
   }
  },
  "rejected": {
@@ -356,6 +356,10 @@
    "reason": "Warmmiete 675 € > 600 €",
    "seen": "2026-11-25T00:49:37+00:00"
   },
+  "ka:3581993649": {
+   "reason": "Nicht mehr online",
+   "seen": "2026-12-03T18:15:18+00:00"
+  },
   "ka:3582136538": {
    "reason": "Nicht mehr online",
    "seen": "2026-11-26T13:53:09+00:00"
@@ -415,6 +419,22 @@
   "ka:3588693673": {
    "reason": "Warmmiete 680 € > 600 €",
    "seen": "2026-12-03T03:48:17+00:00"
+  },
+  "ka:3589383983": {
+   "reason": "15 m²",
+   "seen": "2026-12-03T18:15:18+00:00"
+  },
+  "ka:3589404364": {
+   "reason": "Warmmiete 670 € > 600 €",
+   "seen": "2026-12-03T18:15:18+00:00"
+  },
+  "ka:3589410244": {
+   "reason": "Warmmiete 610 € > 600 €",
+   "seen": "2026-12-03T18:15:18+00:00"
+  },
+  "ka:3589456421": {
+   "reason": "14 m²",
+   "seen": "2026-12-03T18:15:18+00:00"
   },
   "wg:10838218": {
    "reason": "18 m² < 20 m²",
@@ -559,6 +579,10 @@
   "wg:14451328": {
    "reason": "Zwischenmiete bis 31.01.2027",
    "seen": "2026-12-03T12:35:04+00:00"
+  },
+  "wg:14451641": {
+   "reason": "Zwischenmiete bis 04.01.2027",
+   "seen": "2026-12-03T18:15:18+00:00"
   },
   "wg:7903660": {
    "reason": "Zwischenmiete bis 31.03.2027",
