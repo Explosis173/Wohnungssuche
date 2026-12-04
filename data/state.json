@@ -3,16 +3,16 @@
  "alerted_on": null,
  "health": {
   "kleinanzeigen": {
-   "last_success": "2026-12-04T05:12:59+00:00",
+   "last_success": "2026-12-04T19:02:00+00:00",
    "last_error": "2026-11-16T12:44:31+00:00: 403 for https://www.kleinanzeigen.de/s-wohnung-mieten/regensburg/anzeige:angebote/preis::600/c203l7636",
    "consecutive_failures": 0,
-   "last_count": 51
+   "last_count": 50
   },
   "wg-gesucht": {
-   "last_success": "2026-12-04T05:12:59+00:00",
+   "last_success": "2026-12-04T19:02:00+00:00",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_count": 21
+   "last_count": 19
   }
  },
  "rejected": {
@@ -60,6 +60,14 @@
    "reason": "Warmmiete 750 € > 600 €",
    "seen": "2026-11-29T13:22:51+00:00"
   },
+  "ka:3512346635": {
+   "reason": "Warmmiete 670 € > 600 €",
+   "seen": "2026-12-04T19:02:00+00:00"
+  },
+  "ka:3514186163": {
+   "reason": "Tauschwohnung",
+   "seen": "2026-12-04T19:02:00+00:00"
+  },
   "ka:3519837232": {
    "reason": "Warmmiete 650 € > 600 €",
    "seen": "2026-11-19T13:04:15+00:00"
@@ -84,14 +92,6 @@
    "reason": "Warmmiete 747 € > 600 €",
    "seen": "2026-11-28T22:30:07+00:00"
   },
-  "ka:3543449003": {
-   "reason": "Warmmiete 701 € > 600 €",
-   "seen": "2026-11-13T12:12:16+00:00"
-  },
-  "ka:3544076687": {
-   "reason": "Warmmiete 750 € > 600 €",
-   "seen": "2026-11-13T12:12:16+00:00"
-  },
   "ka:3546130730": {
    "reason": "Nicht mehr online",
    "seen": "2026-11-28T00:05:06+00:00"
@@ -107,10 +107,6 @@
   "ka:3548752872": {
    "reason": "Warmmiete 630 € > 600 €",
    "seen": "2026-11-18T13:01:55+00:00"
-  },
-  "ka:3550697134": {
-   "reason": "Nicht mehr online",
-   "seen": "2026-11-13T12:12:16+00:00"
   },
   "ka:3552148855": {
    "reason": "Nicht mehr online",
@@ -216,14 +212,6 @@
    "reason": "Nicht mehr online",
    "seen": "2026-11-15T21:04:45+00:00"
   },
-  "ka:3569708691": {
-   "reason": "Nicht mehr online",
-   "seen": "2026-11-13T12:12:16+00:00"
-  },
-  "ka:3569787762": {
-   "reason": "Warmmiete 765 € > 600 €",
-   "seen": "2026-11-13T12:12:16+00:00"
-  },
   "ka:3570362541": {
    "reason": "Nicht mehr online",
    "seen": "2026-11-29T22:43:01+00:00"
@@ -284,6 +272,10 @@
    "reason": "Nicht mehr online",
    "seen": "2026-11-29T18:41:26+00:00"
   },
+  "ka:3577496125": {
+   "reason": "WG-Zimmer",
+   "seen": "2026-12-04T19:02:00+00:00"
+  },
   "ka:3578030554": {
    "reason": "19 m²",
    "seen": "2026-11-21T12:38:41+00:00"
@@ -319,6 +311,10 @@
   "ka:3579561801": {
    "reason": "Nicht mehr online",
    "seen": "2026-12-04T05:12:59+00:00"
+  },
+  "ka:3579722587": {
+   "reason": "Nicht mehr online",
+   "seen": "2026-12-04T19:02:00+00:00"
   },
   "ka:3580306003": {
    "reason": "WG-Zimmer",
@@ -444,6 +440,10 @@
    "reason": "Warmmiete 680 € > 600 €",
    "seen": "2026-12-04T05:12:59+00:00"
   },
+  "ka:3590280536": {
+   "reason": "8 m²",
+   "seen": "2026-12-04T19:02:00+00:00"
+  },
   "wg:10838218": {
    "reason": "18 m² < 20 m²",
    "seen": "2026-11-14T11:28:05+00:00"
@@ -503,10 +503,6 @@
   "wg:14346834": {
    "reason": "Zwischenmiete bis 27.01.2027",
    "seen": "2026-12-02T07:58:38+00:00"
-  },
-  "wg:14356090": {
-   "reason": "13 m² < 20 m²",
-   "seen": "2026-11-13T12:12:16+00:00"
   },
   "wg:14375139": {
    "reason": "18 m² < 20 m²",
@@ -580,6 +576,10 @@
    "reason": "Zwischenmiete bis 01.03.2027",
    "seen": "2026-12-01T22:37:08+00:00"
   },
+  "wg:14451135": {
+   "reason": "Nicht mehr online",
+   "seen": "2026-12-04T19:02:00+00:00"
+  },
   "wg:14451328": {
    "reason": "Zwischenmiete bis 31.01.2027",
    "seen": "2026-12-03T12:35:04+00:00"
@@ -595,6 +595,10 @@
   "wg:8158177": {
    "reason": "Zwischenmiete bis 01.01.2027",
    "seen": "2026-11-15T21:04:45+00:00"
+  },
+  "wg:9969961": {
+   "reason": "Nicht mehr online",
+   "seen": "2026-12-04T19:02:00+00:00"
   }
  }
 }
