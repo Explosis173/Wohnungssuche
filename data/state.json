@@ -1,15 +1,15 @@
 {
- "last_digest_date": "2026-12-03",
+ "last_digest_date": "2026-12-04",
  "alerted_on": null,
  "health": {
   "kleinanzeigen": {
-   "last_success": "2026-12-03T18:15:18+00:00",
+   "last_success": "2026-12-04T05:12:59+00:00",
    "last_error": "2026-11-16T12:44:31+00:00: 403 for https://www.kleinanzeigen.de/s-wohnung-mieten/regensburg/anzeige:angebote/preis::600/c203l7636",
    "consecutive_failures": 0,
-   "last_count": 50
+   "last_count": 51
   },
   "wg-gesucht": {
-   "last_success": "2026-12-03T18:15:18+00:00",
+   "last_success": "2026-12-04T05:12:59+00:00",
    "last_error": null,
    "consecutive_failures": 0,
    "last_count": 21
@@ -216,10 +216,6 @@
    "reason": "Nicht mehr online",
    "seen": "2026-11-15T21:04:45+00:00"
   },
-  "ka:3569535932": {
-   "reason": "WG-Zimmer",
-   "seen": "2026-11-12T18:18:26+00:00"
-  },
   "ka:3569708691": {
    "reason": "Nicht mehr online",
    "seen": "2026-11-13T12:12:16+00:00"
@@ -319,6 +315,10 @@
   "ka:3579103617": {
    "reason": "WG-Zimmer",
    "seen": "2026-11-22T12:34:43+00:00"
+  },
+  "ka:3579561801": {
+   "reason": "Nicht mehr online",
+   "seen": "2026-12-04T05:12:59+00:00"
   },
   "ka:3580306003": {
    "reason": "WG-Zimmer",
@@ -436,6 +436,14 @@
    "reason": "14 m²",
    "seen": "2026-12-03T18:15:18+00:00"
   },
+  "ka:3589680696": {
+   "reason": "Warmmiete 680 € > 600 €",
+   "seen": "2026-12-04T05:12:59+00:00"
+  },
+  "ka:3589713871": {
+   "reason": "Warmmiete 680 € > 600 €",
+   "seen": "2026-12-04T05:12:59+00:00"
+  },
   "wg:10838218": {
    "reason": "18 m² < 20 m²",
    "seen": "2026-11-14T11:28:05+00:00"
@@ -467,10 +475,6 @@
   "wg:14229214": {
    "reason": "Nicht mehr online",
    "seen": "2026-11-18T18:50:45+00:00"
-  },
-  "wg:14270018": {
-   "reason": "WG-Zimmer",
-   "seen": "2026-11-12T22:16:16+00:00"
   },
   "wg:14279414": {
    "reason": "Nicht mehr online",
