@@ -1,69 +1,5 @@
 [
  {
-  "id": "ka:3591024597",
-  "source": "kleinanzeigen",
-  "url": "https://www.kleinanzeigen.de/s-anzeige/2-zimmer-wohnung/3591024597-203-7656",
-  "title": "2-Zimmer-Wohnung",
-  "kind": "Wohnung",
-  "rent_warm": 591,
-  "rent_cold": 390.0,
-  "utilities": 201,
-  "rent_estimated": true,
-  "deposit": null,
-  "area_m2": 67.0,
-  "rooms": 2.0,
-  "address": "93053 Regensburg",
-  "zip_code": "93053",
-  "district": "Galgenberg / Kasernenviertel / Uni",
-  "lat": 49.00296353307683,
-  "lon": 12.102787782559517,
-  "available_from": null,
-  "available_until": null,
-  "is_swap": false,
-  "description": "Der Boden wurde erneuert, die Wände wurden gestrichen und die Sanitäranlagen wurden auf den neuesten Stand gebracht.\n\nDas Badezimmer wurde im modernen Stil renoviert und verfügt über eine Dusche, eine Toilette und ein Waschbecken.\n\nDie hochwertige Einbauküche verfügt über alle gängigen Elektrogeräte.\n\nDie Wohnung bietet die perfekte Kombination aus historischem Flair und modernem Wohnkomfort.",
-  "features": [
-   "Einbauküche",
-   "Garage/Stellplatz",
-   "Garten/-mitnutzung",
-   "Haustiere erlaubt",
-   "WG-geeignet"
-  ],
-  "images": [
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c5/c5b72901-3302-4531-8b23-acfd4ad518a2?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2f/2fa7059b-2537-4e64-a4c6-116940030147?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/71/7195fc9e-6a34-4657-9e15-e1ed8dcda399?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/91/91b767ec-5eec-4da3-8756-72ab0b6743cd?rule=$_59.JPG"
-  ],
-  "score": 82,
-  "rating": "Top",
-  "breakdown": {
-   "location": 25.2,
-   "size": 25.0,
-   "price": 4.3,
-   "parking": 20.0,
-   "extras": 8.0,
-   "penalty": 0.0
-  },
-  "pros": [
-   "Genug Platz für alle Möbel",
-   "Separates Schlafzimmer",
-   "Eigener Stellplatz",
-   "Einbauküche"
-  ],
-  "cons": [
-   "Warmmiete geschätzt (nur Kaltmiete angegeben)"
-  ],
-  "distance_km": 1.8,
-  "bike_minutes": 9,
-  "parking": "Eigener Stellplatz",
-  "ai_review": null,
-  "first_seen": "2026-12-05T18:46:16+00:00",
-  "last_seen": "2026-12-05T18:46:16+00:00",
-  "notified_at": "2026-12-05T18:46:27+00:00",
-  "active": true,
-  "duplicate_of": null
- },
- {
   "id": "ka:3589638230",
   "source": "kleinanzeigen",
   "url": "https://www.kleinanzeigen.de/s-anzeige/1-zimmer-wohnung-1-og-regensburg-reinhausen/3589638230-203-7657",
@@ -247,7 +183,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-26T19:36:34+00:00",
-  "last_seen": "2026-12-05T18:46:16+00:00",
+  "last_seen": "2026-12-05T22:43:00+00:00",
   "notified_at": "2026-11-27T13:51:53+00:00",
   "active": true,
   "duplicate_of": null
@@ -313,7 +249,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-23T14:37:16+00:00",
-  "last_seen": "2026-12-05T18:46:16+00:00",
+  "last_seen": "2026-12-05T22:43:00+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -383,7 +319,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-22T12:34:43+00:00",
-  "last_seen": "2026-12-05T18:46:16+00:00",
+  "last_seen": "2026-12-05T22:43:00+00:00",
   "notified_at": "2026-11-22T12:35:23+00:00",
   "active": true,
   "duplicate_of": null
@@ -507,7 +443,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-22T17:48:56+00:00",
-  "last_seen": "2026-12-05T18:46:16+00:00",
+  "last_seen": "2026-12-05T22:43:00+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -568,7 +504,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-01T22:37:08+00:00",
-  "last_seen": "2026-12-05T18:46:16+00:00",
+  "last_seen": "2026-12-05T22:43:00+00:00",
   "notified_at": "2026-12-02T07:59:02+00:00",
   "active": true,
   "duplicate_of": null
@@ -647,7 +583,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-11-17T23:31:59+00:00",
-  "last_seen": "2026-12-05T18:46:16+00:00",
+  "last_seen": "2026-12-05T22:43:00+00:00",
   "notified_at": "2026-11-18T13:02:13+00:00",
   "active": true,
   "duplicate_of": null
@@ -728,7 +664,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-12-03T18:15:18+00:00",
-  "last_seen": "2026-12-05T18:46:16+00:00",
+  "last_seen": "2026-12-05T22:43:00+00:00",
   "notified_at": "2026-12-04T05:13:22+00:00",
   "active": true,
   "duplicate_of": null
@@ -799,8 +735,77 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-16T20:27:55+00:00",
-  "last_seen": "2026-12-05T18:46:16+00:00",
+  "last_seen": "2026-12-05T22:43:00+00:00",
   "notified_at": "2026-11-17T13:25:06+00:00",
+  "active": true,
+  "duplicate_of": null
+ },
+ {
+  "id": "ka:3591420176",
+  "source": "kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moeblierte-1-zimmerwohnung-am-stobaeusplatz-fuer-student-innen/3591420176-203-7659",
+  "title": "Möblierte 1 Zimmerwohnung am Stobäusplatz - Für Student:innen",
+  "kind": "1-Zimmer-Wohnung",
+  "rent_warm": 598.0,
+  "rent_cold": 498.0,
+  "utilities": 100.0,
+  "rent_estimated": false,
+  "deposit": 1494.0,
+  "area_m2": 28.0,
+  "rooms": 1.0,
+  "address": "93047 Regensburg",
+  "zip_code": "93047",
+  "district": "Innenstadt / Altstadt",
+  "lat": 49.010076927970836,
+  "lon": 12.108312485298256,
+  "available_from": "Januar 2027",
+  "available_until": null,
+  "is_swap": false,
+  "description": "Zum Angebot steht meine 1 Zimmer Wohnung im Regensburger Osten, genauer am Stobäusplatz in der Maierhoferstr.\n\nIch selbst plane zum 15.01, oder spätestens 31.01.27 auszuziehen und suche daher einen geeigneten Nachmieter, der meine vollmöblierte Wohnung direkt übernehmen wollen würde.\n\nDie Wohnung selbst ist durch die durchgehende Fensterfront sehr hell, das Bad wurde vor meinem Einzug komplett saniert und befindet sich daher in einem ausgezeichneten Zustand. Die Wohnung ist im ersten Stock und hat einen Balkon, der über die gesamte Front geht und somit ausreichend Platz bietet. Fotos hab ich vergessen zu machen, kann ich bei Bedarf aber noch schicken.\n\nAbgelöst werden müssten:\n\nNeuer großer Kleiderschrank\nBett plus Matratze\nNachtkästchen\nKommode\nSchuhschrank\nWaschmaschine\nBalkonmöbel (Tisch plus zwei Stühle)\nBadunterschrank\n\nDafür hatte ich an ca 750€ gedacht, ist allerdings VB.\nDie Couch ist relativ alt, dafür würde ich keinen Cent haben wollen. Bei Bedarf lasse ich sie drinnen, andernfalls wird sie entsorgt.\n\nNachdem ich selbst nicht Vermieter bin kann ich für eine Zusage nicht zu 100% garantieren. Habe aber ein sehr gutes (Vertrauens-) Verhältnis zu meinem Vermieter und das bekommt man auf jeden Fall hin, sofern die Eckdaten passen.\n\nBei Studierenden, zumindest war es bei mir so, wird üblicherweise entweder eine Bürgschaft gefordert, oder ein Elternteil muss als zusätzlicher Mieter in das Vertragsverhältnis eintreten.\n\nDie Besichtigungen finden voraussichtlich in der Zeit vom 15-16. Dezember statt.\n\nDie Miete ist bereits angepasst für neue Mieter, es wird daher keine Erhöhung erfolgen.",
+  "features": [
+   "Möbliert/Teilmöbliert",
+   "Balkon",
+   "Einbauküche"
+  ],
+  "images": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2c/2cb2bf69-ff99-43e8-bde3-049d93b62c61?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e9/e9ac35ea-54ea-4c20-bf20-bf707a456be7?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f9/f97ba693-fe51-4c9b-85c2-1781f449ff0d?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d8/d84fd062-fb05-43c0-8666-1fd56bc48ac3?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b3/b333a084-b24d-4eb5-abfa-bf27a1ea5dec?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/fb/fb80b8a6-8ac2-49af-9589-379f1e363df3?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/47/4725937f-246c-4efe-9de3-cb0eaaebeed2?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/07/07916bc6-bb71-448b-b28d-16960677095e?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8e/8e8a7120-724a-4e04-b242-1a89b3f9e532?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/26/2653990c-8a9c-47f1-8ed0-b7dd9933f24e?rule=$_59.JPG"
+  ],
+  "score": 54,
+  "rating": "Okay",
+  "breakdown": {
+   "location": 28.3,
+   "size": 15.0,
+   "price": 3.9,
+   "parking": 0.0,
+   "extras": 10,
+   "penalty": -3.0
+  },
+  "pros": [
+   "Sehr zentral",
+   "Einbauküche",
+   "Balkon/Terrasse",
+   "Waschmaschine möglich"
+  ],
+  "cons": [
+   "Kein Parkplatz erwähnt",
+   "Möbliert – deine eigenen Möbel müssten woanders hin"
+  ],
+  "distance_km": 1.3,
+  "bike_minutes": 7,
+  "parking": "Kein Parkplatz erwähnt",
+  "ai_review": null,
+  "first_seen": "2026-12-05T22:43:00+00:00",
+  "last_seen": "2026-12-05T22:43:00+00:00",
+  "notified_at": null,
   "active": true,
   "duplicate_of": null
  },
@@ -852,7 +857,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T22:41:24+00:00",
-  "last_seen": "2026-12-05T18:46:16+00:00",
+  "last_seen": "2026-12-05T22:43:00+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -911,7 +916,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-04T05:12:59+00:00",
-  "last_seen": "2026-12-05T18:46:16+00:00",
+  "last_seen": "2026-12-05T22:43:00+00:00",
   "notified_at": "2026-12-04T05:13:22+00:00",
   "active": true,
   "duplicate_of": null
@@ -979,7 +984,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-04T19:02:00+00:00",
-  "last_seen": "2026-12-05T18:46:16+00:00",
+  "last_seen": "2026-12-05T22:43:00+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
@@ -1037,7 +1042,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-12-05T18:46:16+00:00",
+  "last_seen": "2026-12-05T22:43:00+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -1095,7 +1100,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-12-05T18:46:16+00:00",
+  "last_seen": "2026-12-05T22:43:00+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -1165,7 +1170,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-01T22:37:08+00:00",
-  "last_seen": "2026-12-05T18:46:16+00:00",
+  "last_seen": "2026-12-05T22:43:00+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": "wg:14380577"
@@ -1229,7 +1234,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-03T12:35:04+00:00",
-  "last_seen": "2026-12-05T18:46:16+00:00",
+  "last_seen": "2026-12-05T22:43:00+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": "wg:14380577"
@@ -1295,7 +1300,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-14T20:45:43+00:00",
-  "last_seen": "2026-12-05T18:46:16+00:00",
+  "last_seen": "2026-12-05T22:43:00+00:00",
   "notified_at": "2026-11-15T11:57:06+00:00",
   "active": true,
   "duplicate_of": null
@@ -1358,7 +1363,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-11-29T13:22:51+00:00",
-  "last_seen": "2026-12-05T18:46:16+00:00",
+  "last_seen": "2026-12-05T22:43:00+00:00",
   "notified_at": "2026-11-29T13:23:27+00:00",
   "active": true,
   "duplicate_of": null
@@ -1421,7 +1426,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-05T13:19:04+00:00",
-  "last_seen": "2026-12-05T18:46:16+00:00",
+  "last_seen": "2026-12-05T22:43:00+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
