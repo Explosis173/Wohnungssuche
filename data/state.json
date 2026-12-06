@@ -1,15 +1,15 @@
 {
- "last_digest_date": "2026-12-05",
+ "last_digest_date": "2026-12-06",
  "alerted_on": null,
  "health": {
   "kleinanzeigen": {
-   "last_success": "2026-12-05T22:43:00+00:00",
+   "last_success": "2026-12-06T13:28:47+00:00",
    "last_error": "2026-11-16T12:44:31+00:00: 403 for https://www.kleinanzeigen.de/s-wohnung-mieten/regensburg/anzeige:angebote/preis::600/c203l7636",
    "consecutive_failures": 0,
    "last_count": 50
   },
   "wg-gesucht": {
-   "last_success": "2026-12-05T22:43:00+00:00",
+   "last_success": "2026-12-06T13:28:47+00:00",
    "last_error": null,
    "consecutive_failures": 0,
    "last_count": 19
@@ -71,6 +71,10 @@
   "ka:3514186163": {
    "reason": "Tauschwohnung",
    "seen": "2026-12-04T19:02:00+00:00"
+  },
+  "ka:3515762541": {
+   "reason": "Warmmiete 653 € > 600 €",
+   "seen": "2026-12-06T13:28:47+00:00"
   },
   "ka:3519837232": {
    "reason": "Warmmiete 650 € > 600 €",
@@ -431,6 +435,10 @@
   "ka:3589456421": {
    "reason": "14 m²",
    "seen": "2026-12-03T18:15:18+00:00"
+  },
+  "ka:3589607006": {
+   "reason": "Nicht mehr online",
+   "seen": "2026-12-06T13:28:47+00:00"
   },
   "ka:3589680696": {
    "reason": "Warmmiete 680 € > 600 €",
