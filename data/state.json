@@ -3,13 +3,13 @@
  "alerted_on": null,
  "health": {
   "kleinanzeigen": {
-   "last_success": "2026-12-08T05:06:13+00:00",
+   "last_success": "2026-12-08T15:29:21+00:00",
    "last_error": "2026-11-16T12:44:31+00:00: 403 for https://www.kleinanzeigen.de/s-wohnung-mieten/regensburg/anzeige:angebote/preis::600/c203l7636",
    "consecutive_failures": 0,
    "last_count": 50
   },
   "wg-gesucht": {
-   "last_success": "2026-12-08T05:06:13+00:00",
+   "last_success": "2026-12-08T15:29:21+00:00",
    "last_error": null,
    "consecutive_failures": 0,
    "last_count": 21
@@ -212,13 +212,13 @@
    "reason": "15 m²",
    "seen": "2026-12-05T13:19:04+00:00"
   },
+  "ka:3573516208": {
+   "reason": "Nicht mehr online",
+   "seen": "2026-12-08T15:29:21+00:00"
+  },
   "ka:3573606718": {
    "reason": "WG-Zimmer",
    "seen": "2026-12-08T05:06:13+00:00"
-  },
-  "ka:3574168585": {
-   "reason": "Warmmiete 800 € > 600 €",
-   "seen": "2026-11-17T13:24:45+00:00"
   },
   "ka:3574190844": {
    "reason": "Nicht mehr online",
@@ -500,10 +500,6 @@
    "reason": "Zwischenmiete bis 31.01.2027",
    "seen": "2026-12-07T15:18:57+00:00"
   },
-  "wg:14284165": {
-   "reason": "Zwischenmiete bis 31.01.2027",
-   "seen": "2026-11-17T13:24:45+00:00"
-  },
   "wg:14315104": {
    "reason": "Nicht mehr online",
    "seen": "2026-11-18T18:50:45+00:00"
@@ -519,6 +515,10 @@
   "wg:14375139": {
    "reason": "18 m² < 20 m²",
    "seen": "2026-12-08T05:06:13+00:00"
+  },
+  "wg:14375903": {
+   "reason": "Zwischenmiete bis 27.01.2027",
+   "seen": "2026-12-08T15:29:21+00:00"
   },
   "wg:14380284": {
    "reason": "Zwischenmiete bis 31.01.2027",
