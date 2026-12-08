@@ -121,7 +121,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-26T19:36:34+00:00",
-  "last_seen": "2026-12-08T15:29:21+00:00",
+  "last_seen": "2026-12-08T21:56:08+00:00",
   "notified_at": "2026-11-27T13:51:53+00:00",
   "active": true,
   "duplicate_of": null
@@ -187,7 +187,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-23T14:37:16+00:00",
-  "last_seen": "2026-12-08T15:29:21+00:00",
+  "last_seen": "2026-12-08T21:56:08+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -257,7 +257,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-22T12:34:43+00:00",
-  "last_seen": "2026-12-08T15:29:21+00:00",
+  "last_seen": "2026-12-08T21:56:08+00:00",
   "notified_at": "2026-11-22T12:35:23+00:00",
   "active": true,
   "duplicate_of": null
@@ -381,7 +381,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-22T17:48:56+00:00",
-  "last_seen": "2026-12-08T15:29:21+00:00",
+  "last_seen": "2026-12-08T21:56:08+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -442,8 +442,76 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-01T22:37:08+00:00",
-  "last_seen": "2026-12-08T15:29:21+00:00",
+  "last_seen": "2026-12-08T21:56:08+00:00",
   "notified_at": "2026-12-02T07:59:02+00:00",
+  "active": true,
+  "duplicate_of": null
+ },
+ {
+  "id": "ka:3594193401",
+  "source": "kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/nachmieter-gesucht-26-m-wohnung-in-regensburg-ab-sofort-frei/3594193401-203-7654",
+  "title": "Nachmieter gesucht: 26 m² Wohnung in Regensburg, ab sofort frei",
+  "kind": "1-Zimmer-Wohnung",
+  "rent_warm": 435.0,
+  "rent_cold": 335.0,
+  "utilities": 100.0,
+  "rent_estimated": false,
+  "deposit": 1005.0,
+  "area_m2": 26.0,
+  "rooms": 1.0,
+  "address": "93051 Regensburg",
+  "zip_code": "93051",
+  "district": "Kumpfmühl / Ziegetsdorf / Neuprüll",
+  "lat": 49.001153536020674,
+  "lon": 12.081721379449277,
+  "available_from": "Dezember 2026",
+  "available_until": null,
+  "is_swap": false,
+  "description": "Ich suche einen Nachmieter für meine 1-Zimmer-Wohnung in Regensburg.\nDie Wohnung liegt im Erdgeschoss und hat 26 Quadratmeter Küche, Bad und Flur. Die Wohnung liegt in der Nähe der Universität.\n• Kaltmiete: 335 €\n• Warmmiete: 435 €\n• Kaution: 1.005 € (drei Kaltmieten)\n• Frei ab: sofort\nBesichtigung nach Absprache möglich. Die Wohnung wird über die Genossenschaft vergeben, daher ist deren Zustimmung nötig. Wir bitten um einen Nachweis über ein festes Einkommen. Bei Interesse schreiben Sie mir gern eine Nachricht mit ein paar Zeilen zu Ihrer Person.",
+  "features": [
+   "Stufenloser Zugang",
+   "Keller"
+  ],
+  "images": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ae/aed15605-c04c-43a3-82de-979262cb6840?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/29/298a9b78-8f9e-4ec3-84e3-0caf7103b17a?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5a/5a2bbc14-3989-47d0-a423-381f40c5666e?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5d/5d4c7a5b-3014-42a2-a5c5-bb2c4f8a5fdc?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cf/cfeb2429-cc54-420d-945a-90e0009d4d79?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/79/79491907-9c99-4c21-a17e-f1752168cc38?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f5/f5cd29a1-3bad-4150-a579-5ba9984d3b24?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9d/9d12d835-0b66-4de1-8ee7-7853379e37e8?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1b/1b85f4ec-d868-41dc-ac23-6725dd1f1252?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/04/042dea53-997b-4ef7-b824-27333784b51c?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/31/3141282a-ccb7-4e94-a647-76f355f3584d?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/23/23bf4cbc-0cfa-4512-b273-20468e22d466?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8c/8c5812ec-7fb1-4bc0-b2ef-c7bbd16d2b2a?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5f/5fa3feae-0a8e-42b9-966e-5dc9f0e42969?rule=$_59.JPG"
+  ],
+  "score": 56,
+  "rating": "Okay",
+  "breakdown": {
+   "location": 22.6,
+   "size": 13.8,
+   "price": 14.1,
+   "parking": 0.0,
+   "extras": 6.0,
+   "penalty": 0.0
+  },
+  "pros": [
+   "Keller/Abstellraum"
+  ],
+  "cons": [
+   "Kein Parkplatz erwähnt"
+  ],
+  "distance_km": 2.2,
+  "bike_minutes": 12,
+  "parking": "Kein Parkplatz erwähnt",
+  "ai_review": null,
+  "first_seen": "2026-12-08T21:56:08+00:00",
+  "last_seen": "2026-12-08T21:56:08+00:00",
+  "notified_at": null,
   "active": true,
   "duplicate_of": null
  },
@@ -521,7 +589,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-11-17T23:31:59+00:00",
-  "last_seen": "2026-12-08T15:29:21+00:00",
+  "last_seen": "2026-12-08T21:56:08+00:00",
   "notified_at": "2026-11-18T13:02:13+00:00",
   "active": true,
   "duplicate_of": null
@@ -602,7 +670,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-12-03T18:15:18+00:00",
-  "last_seen": "2026-12-08T15:29:21+00:00",
+  "last_seen": "2026-12-08T21:56:08+00:00",
   "notified_at": "2026-12-04T05:13:22+00:00",
   "active": true,
   "duplicate_of": null
@@ -724,7 +792,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T22:41:24+00:00",
-  "last_seen": "2026-12-08T15:29:21+00:00",
+  "last_seen": "2026-12-08T21:56:08+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -792,7 +860,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-04T19:02:00+00:00",
-  "last_seen": "2026-12-08T15:29:21+00:00",
+  "last_seen": "2026-12-08T21:56:08+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
@@ -850,7 +918,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-12-08T15:29:21+00:00",
+  "last_seen": "2026-12-08T21:56:08+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -908,7 +976,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-12-08T15:29:21+00:00",
+  "last_seen": "2026-12-08T21:56:08+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -978,7 +1046,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-01T22:37:08+00:00",
-  "last_seen": "2026-12-08T15:29:21+00:00",
+  "last_seen": "2026-12-08T21:56:08+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": "wg:14380577"
@@ -1042,7 +1110,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-03T12:35:04+00:00",
-  "last_seen": "2026-12-08T15:29:21+00:00",
+  "last_seen": "2026-12-08T21:56:08+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": "wg:14380577"
@@ -1108,7 +1176,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-14T20:45:43+00:00",
-  "last_seen": "2026-12-08T15:29:21+00:00",
+  "last_seen": "2026-12-08T21:56:08+00:00",
   "notified_at": "2026-11-15T11:57:06+00:00",
   "active": true,
   "duplicate_of": null
@@ -1171,7 +1239,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-11-29T13:22:51+00:00",
-  "last_seen": "2026-12-08T15:29:21+00:00",
+  "last_seen": "2026-12-08T21:56:08+00:00",
   "notified_at": "2026-11-29T13:23:27+00:00",
   "active": true,
   "duplicate_of": null
@@ -1234,7 +1302,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-05T13:19:04+00:00",
-  "last_seen": "2026-12-08T15:29:21+00:00",
+  "last_seen": "2026-12-08T21:56:08+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
