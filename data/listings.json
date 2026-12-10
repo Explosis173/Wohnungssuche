@@ -1,68 +1,5 @@
 [
  {
-  "id": "ka:3589638230",
-  "source": "kleinanzeigen",
-  "url": "https://www.kleinanzeigen.de/s-anzeige/1-zimmer-wohnung-1-og-regensburg-reinhausen/3589638230-203-7657",
-  "title": "1 Zimmer Wohnung 1.OG Regensburg Reinhausen",
-  "kind": "Wohnung",
-  "rent_warm": 600.0,
-  "rent_cold": 550.0,
-  "utilities": 50.0,
-  "rent_estimated": false,
-  "deposit": 1500.0,
-  "area_m2": 35.0,
-  "rooms": 1.5,
-  "address": "Holzgartenstraße 52A, 93059 Regensburg",
-  "zip_code": "93059",
-  "district": "Stadtamhof / Steinweg / Weichs",
-  "lat": 49.0267965,
-  "lon": 12.108007,
-  "available_from": "Dezember 2026",
-  "available_until": null,
-  "is_swap": false,
-  "description": "Wir vermieten ab sofort in der Hozgartenstrasse 52a eine Wohnung 1.OG 1,5 Zimmer Wohnung mit 2 Jahre alter Küche, Bad und Speis, frei ab sofort\n550,- Grundmiete plus Nebenkosten ca.50.-\nKeine Haustiere gestattet.\nHeizkosten nicht inkludiert. Gasetagenheizung.\nKein Kellerabteil, dafür kleine Garage.\n\nDie Wohnung wird aber aufgrund seiner Größe nur an eine Einzelperson vermietet.\n\nNach erfolgreicher Bewerbung sind zum Besichtigungstermin die Gehaltsnachweise von den letzten 3 Monaten, Schufa-Auskunft, Vorvermieterbescheinigung, Personalausweiskopie sowie Selbstauskunft erforderlich",
-  "features": [
-   "Einbauküche",
-   "Altbau",
-   "Garage/Stellplatz"
-  ],
-  "images": [
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ba/badc878a-708f-4c80-97fc-8d73ba8cfe5d?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b0/b073ad89-4b0c-4bb8-8722-caac0ec99fe4?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c0/c0663544-c8c6-4ba9-81a5-674859088bea?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/91/91b63ff5-094b-4098-89c8-4c60c73c873d?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/38/38d3b556-681f-4355-b7f4-8e095c51c52f?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7a/7a2ae99c-5167-4e6d-85fe-b8d962ac2652?rule=$_59.JPG"
-  ],
-  "score": 81,
-  "rating": "Top",
-  "breakdown": {
-   "location": 28.6,
-   "size": 19.4,
-   "price": 3.8,
-   "parking": 20.0,
-   "extras": 9.0,
-   "penalty": 0.0
-  },
-  "pros": [
-   "Sehr zentral",
-   "Genug Platz für alle Möbel",
-   "Eigener Stellplatz",
-   "Einbauküche",
-   "Keller/Abstellraum"
-  ],
-  "cons": [],
-  "distance_km": 1.2,
-  "bike_minutes": 6,
-  "parking": "Eigener Stellplatz",
-  "ai_review": null,
-  "first_seen": "2026-12-04T05:12:59+00:00",
-  "last_seen": "2026-12-05T18:46:16+00:00",
-  "notified_at": "2026-12-04T05:13:22+00:00",
-  "active": true,
-  "duplicate_of": null
- },
- {
   "id": "ka:3583145178",
   "source": "kleinanzeigen",
   "url": "https://www.kleinanzeigen.de/s-anzeige/1-zimmer-apartment-mit-tageslichtbad-und-wanne/3583145178-203-7657",
@@ -121,7 +58,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-26T19:36:34+00:00",
-  "last_seen": "2026-12-09T17:54:45+00:00",
+  "last_seen": "2026-12-10T00:53:30+00:00",
   "notified_at": "2026-11-27T13:51:53+00:00",
   "active": true,
   "duplicate_of": null
@@ -187,7 +124,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-23T14:37:16+00:00",
-  "last_seen": "2026-12-09T17:54:45+00:00",
+  "last_seen": "2026-12-10T00:53:30+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -257,7 +194,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-22T12:34:43+00:00",
-  "last_seen": "2026-12-09T17:54:45+00:00",
+  "last_seen": "2026-12-10T00:53:30+00:00",
   "notified_at": "2026-11-22T12:35:23+00:00",
   "active": true,
   "duplicate_of": null
@@ -327,6 +264,75 @@
   "duplicate_of": null
  },
  {
+  "id": "ka:3595007442",
+  "source": "kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/studio-mit-kueche-in-regensburg-93055-ab-sofort-abloese-200-/3595007442-203-7655",
+  "title": "Studio mit Küche in Regensburg (93055) ab sofort | Ablöse 200 €",
+  "kind": "1-Zimmer-Wohnung",
+  "rent_warm": 281,
+  "rent_cold": 200.0,
+  "utilities": 81,
+  "rent_estimated": true,
+  "deposit": null,
+  "area_m2": 27.0,
+  "rooms": 1.0,
+  "address": "Am alten Schlachthof 28, 93055 Regensburg",
+  "zip_code": "93055",
+  "district": "Ostenviertel / Burgweinting / Schwabelweis",
+  "lat": 49.0169252,
+  "lon": 12.1171677,
+  "available_from": "Dezember 2026",
+  "available_until": null,
+  "is_swap": false,
+  "description": "Studio mit Küche in 93055 Regensburg (Am alten Schlachthof), verfügbar ab sofort.\nAblöse: 200 € (inkl. großem Kleiderschrank mit Spiegeln und Sofa).\nMiete: Wird direkt mit der Verwaltung / dem Vermieter abgestimmt bzw. bestätigt (kann für den Nachmieter variieren).\nVoraussetzungen (zwingend erforderlich):\n• Gültiger Arbeitsvertrag\n• Aktuelle SCHUFA-Auskunft\n• Kontoauszüge der letzten 3 Monate\nBei Interesse gerne per Nachricht melden.",
+  "features": [
+   "Möbliert/Teilmöbliert",
+   "Terrasse",
+   "Einbauküche",
+   "Fußbodenheizung"
+  ],
+  "images": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/da/da2e9607-d800-4d4a-9292-53ea2374efea?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3f/3f4c9841-cee3-4031-bbd4-1c5f5f868c94?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/0c/0c3dd1f7-007d-434f-bd6c-ca88567d13db?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/97/97362bf5-6a05-4816-afc0-88f923f961b1?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2a/2a232c17-418f-44fd-b590-70543903613a?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/af/afe3d02b-6636-4cad-b9d1-cce80079d2f4?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/a2/a2c63d88-e068-442e-aa6c-875d9a48f824?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d4/d4273d04-6180-4e96-9f2c-ff8d05427771?rule=$_59.JPG"
+  ],
+  "score": 62,
+  "rating": "Okay",
+  "breakdown": {
+   "location": 26.9,
+   "size": 14.4,
+   "price": 15.0,
+   "parking": 0.0,
+   "extras": 10,
+   "penalty": -4.0
+  },
+  "pros": [
+   "Günstig",
+   "Einbauküche",
+   "Balkon/Terrasse"
+  ],
+  "cons": [
+   "Warmmiete geschätzt (nur Kaltmiete angegeben)",
+   "Kein Parkplatz erwähnt",
+   "Möbliert – deine eigenen Möbel müssten woanders hin",
+   "Ablöse verlangt"
+  ],
+  "distance_km": 1.5,
+  "bike_minutes": 8,
+  "parking": "Kein Parkplatz erwähnt",
+  "ai_review": null,
+  "first_seen": "2026-12-10T00:53:30+00:00",
+  "last_seen": "2026-12-10T00:53:30+00:00",
+  "notified_at": null,
+  "active": true,
+  "duplicate_of": null
+ },
+ {
   "id": "ka:3579446200",
   "source": "kleinanzeigen",
   "url": "https://www.kleinanzeigen.de/s-anzeige/kleines-zimmer-mit-eigener-kleiner-kueche-und-extra-wc-und-bad/3579446200-203-7656",
@@ -381,7 +387,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-22T17:48:56+00:00",
-  "last_seen": "2026-12-09T17:54:45+00:00",
+  "last_seen": "2026-12-10T00:53:30+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -510,7 +516,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-08T21:56:08+00:00",
-  "last_seen": "2026-12-09T17:54:45+00:00",
+  "last_seen": "2026-12-10T00:53:30+00:00",
   "notified_at": "2026-12-09T17:55:00+00:00",
   "active": true,
   "duplicate_of": null
@@ -589,7 +595,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-11-17T23:31:59+00:00",
-  "last_seen": "2026-12-09T17:54:45+00:00",
+  "last_seen": "2026-12-10T00:53:30+00:00",
   "notified_at": "2026-11-18T13:02:13+00:00",
   "active": true,
   "duplicate_of": null
@@ -670,7 +676,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-12-03T18:15:18+00:00",
-  "last_seen": "2026-12-09T17:54:45+00:00",
+  "last_seen": "2026-12-10T00:53:30+00:00",
   "notified_at": "2026-12-04T05:13:22+00:00",
   "active": true,
   "duplicate_of": null
@@ -792,7 +798,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T22:41:24+00:00",
-  "last_seen": "2026-12-09T17:54:45+00:00",
+  "last_seen": "2026-12-10T00:53:30+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -860,7 +866,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-04T19:02:00+00:00",
-  "last_seen": "2026-12-09T17:54:45+00:00",
+  "last_seen": "2026-12-10T00:53:30+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
@@ -918,7 +924,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-12-09T17:54:45+00:00",
+  "last_seen": "2026-12-10T00:53:30+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -976,7 +982,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-12-09T17:54:45+00:00",
+  "last_seen": "2026-12-10T00:53:30+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -1046,7 +1052,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-01T22:37:08+00:00",
-  "last_seen": "2026-12-09T17:54:45+00:00",
+  "last_seen": "2026-12-10T00:53:30+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": "wg:14380577"
@@ -1110,7 +1116,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-03T12:35:04+00:00",
-  "last_seen": "2026-12-09T17:54:45+00:00",
+  "last_seen": "2026-12-10T00:53:30+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": "wg:14380577"
@@ -1176,71 +1182,8 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-14T20:45:43+00:00",
-  "last_seen": "2026-12-09T17:54:45+00:00",
+  "last_seen": "2026-12-10T00:53:30+00:00",
   "notified_at": "2026-11-15T11:57:06+00:00",
-  "active": true,
-  "duplicate_of": null
- },
- {
-  "id": "wg:13049892",
-  "source": "wg-gesucht",
-  "url": "https://www.wg-gesucht.de/wohnungen-in-Regensburg-Galgenberg.13049892.html",
-  "title": "Studio-Apartment ab Dezember, 01.12.2026",
-  "kind": "Wohnung",
-  "rent_warm": 400.0,
-  "rent_cold": 400.0,
-  "utilities": null,
-  "rent_estimated": false,
-  "deposit": 300.0,
-  "area_m2": 20.0,
-  "rooms": null,
-  "address": "Weiherweg 6 93051 Regensburg Galgenberg",
-  "zip_code": "93051",
-  "district": "Galgenberg",
-  "lat": 48.993437,
-  "lon": 12.071115,
-  "available_from": "2026-12-01",
-  "available_until": null,
-  "is_swap": false,
-  "description": "Die Zimmer sind ab Dezember bis März verfügbar. Stadtregistrierung nicht möglich. Angebautes Badezimmer und Küche. Bushaltestelle ist 1-2 Minuten zu Fuß entfernt. Online Viewing möglich.\nRoom is available starting from December till March. city registration not possible. Attached Bathroom and kitchen. Bus stop is 1-2 minute walk away. Online viewing possible.\nText automatisch übersetzt -\nOriginal anzeigen\nÜbersetzung anzeigen",
-  "features": [
-   "WG geeignet",
-   "Hochhaus",
-   "EG",
-   "möbliert",
-   "Dusche",
-   "Fußbodenheizung",
-   "gute Parkmöglichkeiten",
-   "1 Minute zu Fuß entfernt"
-  ],
-  "images": [
-   "https://img.wg-gesucht.de/media/up/2026/47/8c33f7ff6e5c12815eeae2ccb69b7bd6dd00b34430bf0e7033a5de74feec8493_179593710921794671150921720840.large.JPEG"
-  ],
-  "score": 42,
-  "rating": "Mäßig",
-  "breakdown": {
-   "location": 15.8,
-   "size": 0.0,
-   "price": 15.0,
-   "parking": 9.0,
-   "extras": 5.0,
-   "penalty": -3.0
-  },
-  "pros": [
-   "Günstig"
-  ],
-  "cons": [
-   "Eng – deine Möbel passen nur knapp",
-   "Parken auf der Straße / Bewohnerparken",
-   "Möbliert – deine eigenen Möbel müssten woanders hin"
-  ],
-  "distance_km": 3.4,
-  "bike_minutes": 18,
-  "parking": "Parken auf der Straße / Bewohnerparken",
-  "ai_review": null,
-  "first_seen": "2026-11-29T13:22:51+00:00",
-  "last_seen": "2026-12-09T17:54:45+00:00",
-  "notified_at": "2026-11-29T13:23:27+00:00",
   "active": true,
   "duplicate_of": null
  },
@@ -1302,7 +1245,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-05T13:19:04+00:00",
-  "last_seen": "2026-12-09T17:54:45+00:00",
+  "last_seen": "2026-12-10T00:53:30+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
