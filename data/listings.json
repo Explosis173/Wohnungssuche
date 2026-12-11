@@ -60,7 +60,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-23T14:37:16+00:00",
-  "last_seen": "2026-12-11T08:05:53+00:00",
+  "last_seen": "2026-12-11T20:51:17+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -127,7 +127,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-11T08:05:53+00:00",
+  "last_seen": "2026-12-11T20:51:17+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -197,7 +197,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-22T12:34:43+00:00",
-  "last_seen": "2026-12-11T08:05:53+00:00",
+  "last_seen": "2026-12-11T20:51:17+00:00",
   "notified_at": "2026-11-22T12:35:23+00:00",
   "active": true,
   "duplicate_of": null
@@ -330,7 +330,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-10T00:53:30+00:00",
-  "last_seen": "2026-12-11T08:05:53+00:00",
+  "last_seen": "2026-12-11T20:51:17+00:00",
   "notified_at": "2026-12-10T06:17:33+00:00",
   "active": true,
   "duplicate_of": null
@@ -390,7 +390,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-22T17:48:56+00:00",
-  "last_seen": "2026-12-11T08:05:53+00:00",
+  "last_seen": "2026-12-11T20:51:17+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -519,7 +519,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-08T21:56:08+00:00",
-  "last_seen": "2026-12-11T08:05:53+00:00",
+  "last_seen": "2026-12-11T20:51:17+00:00",
   "notified_at": "2026-12-09T17:55:00+00:00",
   "active": true,
   "duplicate_of": null
@@ -577,87 +577,8 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-11T08:05:53+00:00",
+  "last_seen": "2026-12-11T20:51:17+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
-  "active": true,
-  "duplicate_of": null
- },
- {
-  "id": "wg:14380577",
-  "source": "wg-gesucht",
-  "url": "https://www.wg-gesucht.de/1-zimmer-wohnungen-in-Regensburg-Kumpfmuehl-Ziegetsdorf.14380577.html",
-  "title": "1-Zimmer-Wohnung in Regensburg-Kumpfmühl - 24 m2",
-  "kind": "Wohnung",
-  "rent_warm": 565.0,
-  "rent_cold": 390.0,
-  "utilities": 175.0,
-  "rent_estimated": false,
-  "deposit": 650.0,
-  "area_m2": 24.0,
-  "rooms": null,
-  "address": "Ludwig-Thoma-Straße 8 93051 Regensburg Kumpfmühl-Ziegetsdorf",
-  "zip_code": "93051",
-  "district": "Kumpfmühl-Ziegetsdorf",
-  "lat": 49.00093,
-  "lon": 12.082115,
-  "available_from": "2026-12-30",
-  "available_until": null,
-  "is_swap": false,
-  "description": "Wohnung ab 01.01.2027 verfügbar\nDie Wohnung wird zum 01.01.2027 frei. Ein Einzug ist nach Absprache auch bereits einige Tage früher möglich.\nDie Wohnung wird möbliert vermietet. Zur Ausstattung gehören ein Boxspringbett (1,20 m breit), ein Kleiderschrank, zwei Kommoden sowie eine kleine Kommode, ein Schuhschrank und ein kleiner Schrank unter dem Waschbecken im Bad. Die Schränke und Kommoden sind von IKEA. Eine Einbauküche ist ebenfalls vorhanden.\nFür die Möbel wird eine Ablöse verlangt. Die genaue Höhe teile ich gerne auf Anfrage mit. Ein Tisch mit Stühlen kann bei Interesse ebenfalls übernommen werden, ist jedoch kein Muss.\nDie vorhandenen Möbel sind auf den Bildern zu sehen.",
-  "features": [
-   "Ab dem 1. Mai 2014 ist die neue Energieeinsparverordnung (EnEV 2014) rechtswirksam. Immobilieninserate müssen seitdem zusätzliche Angaben zu energetischen Eigenschaften enthalten. Liegt noch kein Energieausweis vor, entfällt die Pflicht. Für denkmalgeschützte Häuser und Gebäude mit weniger als 50 Quadratmetern Nutzfläche ist kein Energieausweis nötig. Bedarfsausweis, V: 77kW h/(m²a), Gas, Baujahr 2011, Energieeffizienzklasse C",
-   "Neubau",
-   "EG",
-   "möbliert",
-   "Eigene Küche",
-   "Dusche",
-   "Kabel",
-   "Parkett",
-   "Gasheizung",
-   "gute Parkmöglichkeiten",
-   "1 Minute zu Fuß entfernt",
-   "Waschmaschine , Terrasse, Garten, Keller, Fahrradkeller, Aufzug"
-  ],
-  "images": [
-   "https://img.wg-gesucht.de/media/up/2026/46/ee758b9113b15e28d546938b1b488b175518665763da98dc75447cf1a57d9313_tempImage5fSIok.large.jpg",
-   "https://img.wg-gesucht.de/media/up/2026/46/728c28ee77c833074d8dbe1bf2bbfa859ec56c7fe4ab8c7e2c6a72b2c6fee13a_tempImageHrdIfV.large.jpg",
-   "https://img.wg-gesucht.de/media/up/2026/46/827b1347def18288e391811b23d728fd9b782891e7a15dde5865e013df2c2677_tempImageeIpgeW.large.jpg",
-   "https://img.wg-gesucht.de/media/up/2026/46/cbd1cefcefec630caad3b575f2b2d234146b4bee33bd31489c7a7f517489609f_tempImageXLgvIU.large.jpg",
-   "https://img.wg-gesucht.de/media/up/2026/46/302809bec1c363963dfadc7b82b5f20226bdb3a2936ddc14ab7bf09b1acadb48_tempImageGpZM0N.large.jpg",
-   "https://img.wg-gesucht.de/media/up/2026/46/81cc07be15cb2ba24720a992075dc9a13cb357b2cece7cae942cedcddc579494_tempImageMJn3AA.large.jpg",
-   "https://img.wg-gesucht.de/media/up/2026/46/da0aad6e240a0edc6e621409d05476561fc266cc8338d684541178eb48b4b731_tempImagevUvEfo.large.jpg",
-   "https://img.wg-gesucht.de/media/up/2026/46/f5302b27945d96a0f157714b72d2b47d3c81e2c4ec6d9e016cc19d915cd6e9c2_tempImagehD8arm.large.jpg",
-   "https://img.wg-gesucht.de/media/up/2026/46/c50180ee47030b6001c5e0c03f4e459a6d786fc45b005efb0463a0b06c13d1ea_tempImageoVx2Vv.large.jpg"
-  ],
-  "score": 56,
-  "rating": "Okay",
-  "breakdown": {
-   "location": 22.6,
-   "size": 12.5,
-   "price": 5.9,
-   "parking": 9.0,
-   "extras": 10,
-   "penalty": -4.0
-  },
-  "pros": [
-   "Einbauküche",
-   "Balkon/Terrasse",
-   "Keller/Abstellraum",
-   "Waschmaschine möglich",
-   "Fahrradstellplatz"
-  ],
-  "cons": [
-   "Parken auf der Straße / Bewohnerparken",
-   "Möbliert – deine eigenen Möbel müssten woanders hin",
-   "Ablöse verlangt"
-  ],
-  "distance_km": 2.2,
-  "bike_minutes": 12,
-  "parking": "Parken auf der Straße / Bewohnerparken",
-  "ai_review": null,
-  "first_seen": "2026-11-17T23:31:59+00:00",
-  "last_seen": "2026-12-11T08:05:53+00:00",
-  "notified_at": "2026-11-18T13:02:13+00:00",
   "active": true,
   "duplicate_of": null
  },
@@ -795,7 +716,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-11T08:05:53+00:00",
+  "last_seen": "2026-12-11T20:51:17+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -871,7 +792,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-11T03:23:53+00:00",
-  "last_seen": "2026-12-11T08:05:53+00:00",
+  "last_seen": "2026-12-11T20:51:17+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -939,7 +860,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-04T19:02:00+00:00",
-  "last_seen": "2026-12-11T08:05:53+00:00",
+  "last_seen": "2026-12-11T20:51:17+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
@@ -997,7 +918,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-12-11T08:05:53+00:00",
+  "last_seen": "2026-12-11T20:51:17+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -1055,7 +976,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-12-11T08:05:53+00:00",
+  "last_seen": "2026-12-11T20:51:17+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -1125,10 +1046,10 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-01T22:37:08+00:00",
-  "last_seen": "2026-12-11T08:05:53+00:00",
+  "last_seen": "2026-12-11T20:51:17+00:00",
   "notified_at": null,
   "active": true,
-  "duplicate_of": "wg:14380577"
+  "duplicate_of": null
  },
  {
   "id": "ka:3589126571",
@@ -1192,7 +1113,7 @@
   "last_seen": "2026-12-11T08:05:53+00:00",
   "notified_at": null,
   "active": true,
-  "duplicate_of": "wg:14380577"
+  "duplicate_of": null
  },
  {
   "id": "wg:14366414",
@@ -1255,7 +1176,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-14T20:45:43+00:00",
-  "last_seen": "2026-12-11T08:05:53+00:00",
+  "last_seen": "2026-12-11T20:51:17+00:00",
   "notified_at": "2026-11-15T11:57:06+00:00",
   "active": true,
   "duplicate_of": null
@@ -1318,7 +1239,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-05T13:19:04+00:00",
-  "last_seen": "2026-12-11T08:05:53+00:00",
+  "last_seen": "2026-12-11T20:51:17+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
