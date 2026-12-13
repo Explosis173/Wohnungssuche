@@ -1,5 +1,78 @@
 [
  {
+  "id": "wg:14483797",
+  "source": "wg-gesucht",
+  "url": "https://www.wg-gesucht.de/1-zimmer-wohnungen-in-Regensburg-Kumpfmuehl-Ziegetsdorf-Neupruell.14483797.html",
+  "title": "1-Zimmer Wohnung mit Einbauküche und Bad",
+  "kind": "Wohnung",
+  "rent_warm": 535.0,
+  "rent_cold": 420.0,
+  "utilities": 115.0,
+  "rent_estimated": false,
+  "deposit": 1155.0,
+  "area_m2": 27.0,
+  "rooms": null,
+  "address": "Klenzestraße 27 93501 Regensburg Kumpfmühl-Ziegetsdorf-Neuprüll",
+  "zip_code": "93501",
+  "district": "Kumpfmühl-Ziegetsdorf-Neuprüll",
+  "lat": 49.006449,
+  "lon": 12.07415,
+  "available_from": "2027-03-01",
+  "available_until": null,
+  "is_swap": false,
+  "description": "Studenten-Apartment mit Balkon in Regensburg\nVermietet wird ein gepflegtes 1-Zimmer-Apartment im Erdgeschoss in der Klenzestraße 27, Regensburg. Die Wohnung verfügt über ca. 27,34 m2 Wohnfläche und umfasst eine Küchenzeile, einen Wohn-Ess- Schlafbereich, sowie ein eigenes Bad.\nEin Balkon, mit Überdachung, erweitern den Wohnraum ins Freie und bietet Platz zum Entspannen.\nEin Spind im Keller bietet zusätzlichen Stauraum. Die Wasch- und Trockenräume befinden sich am anderen Ende des Ganges und sind schnell erreichbar.\nDer praktische Grundriss eignet sich ideal für Studierende, Berufseinsteiger oder Pendler.\nEin eigener Parkplatz ist ebenfalls im Preis mit inbegriffen. Eine Abstellmöglichkeit für Fahrräder ist ebenfalls vorhanden.\nDas Wohngebäude wurde 2015 Kernsaniert und bietet eine angenehme Wohnsituation in zentraler Lage.\n\nDie Wohnung liegt im Stadtteil Kumpfmühl-Ziegetsdorf-Neuprüll in einer gut angebundenen und zugleich angenehm grünen Lage. Die Universität, die Innenstadt und der Hauptbahnhof sind schnell erreichbar. Bushaltestellen sowie Einkaufsmöglichkeiten für den täglichen Bedarf befinden sich in der näheren Umgebung. Zudem laden nahegelegene Grünflächen und Parks zu Spaziergängen, sportlichen Aktivitäten und erholsamen Stunden im Freien ein.\n\nDie Wohnung ist spätestens ab dem 01.03.2027 verfügbar. Frühere Einzugstermine ggf. nach Absprache möglich.\nDie Wohnung kann gerne besichtigt werden.",
+  "features": [
+   "Ab dem 1. Mai 2014 ist die neue Energieeinsparverordnung (EnEV 2014) rechtswirksam. Immobilieninserate müssen seitdem zusätzliche Angaben zu energetischen Eigenschaften enthalten. Liegt noch kein Energieausweis vor, entfällt die Pflicht. Für denkmalgeschützte Häuser und Gebäude mit weniger als 50 Quadratmetern Nutzfläche ist kein Energieausweis nötig. Verbrauchsausweis",
+   "sanierter Altbau",
+   "EG",
+   "teilmöbliert",
+   "Eigenes Bad, Dusche",
+   "PVC, Fliesen",
+   "eigener Parkplatz",
+   "1 Minute zu Fuß entfernt",
+   "Balkon, Aufzug"
+  ],
+  "images": [
+   "https://img.wg-gesucht.de/media/up/2026/49/2ba39692b84bea1be8f6e39058502c6b6edf1b11574616e48cc3638684635d01_DSCN0266.large.JPG",
+   "https://img.wg-gesucht.de/media/up/2026/49/cd710f2f03f94593c803b4c8e5b29d5ac9ff9a36ba62bf7b203325db72ec7679_DSCN0267.large.JPG",
+   "https://img.wg-gesucht.de/media/up/2026/49/e944548264b8c05dfa1c9934198d119ffac3fe71d82348d25c4f8417669dbd62_DSCN0268.large.JPG",
+   "https://img.wg-gesucht.de/media/up/2026/49/e6713341fd8d47d9f7a12706a852447a17d1b485301e2415c0918b530d96c604_DSCN0269.large.JPG",
+   "https://img.wg-gesucht.de/media/up/2026/49/7ad3c936eb69f4b7da66c1dd4757f05bd8b0b4ec8059ed03f3b9095314a59560_DSCN0270.large.JPG",
+   "https://img.wg-gesucht.de/media/up/2026/49/a60a75f7a19dfb88ddd716e5db111ddc3e03a106a220a680b15544e45a8e14a4_DSCN0271.large.JPG",
+   "https://img.wg-gesucht.de/media/up/2026/49/a0b1b071b502ae34beb9897d74a6ec3ddaca3df4bd82b0fdae5cebff7632d7f3_DSCN0272.large.JPG",
+   "https://img.wg-gesucht.de/media/up/2026/49/8fc8c632fc1230a9d9a6519009b88f2b04e83848936d709552485df65f78dfc8_DSCN0273.large.JPG",
+   "https://img.wg-gesucht.de/media/up/2026/49/99b940bc956a2b022c2da99e2e4e74243a329424c2f9193a1fde19f5d3537578_DSCN0274.large.JPG",
+   "https://img.wg-gesucht.de/media/up/2026/49/85ebbf6914f7c22bec9556dae88db861969a328ba165721ee5fd127a037a0e73_DSCN0275.large.JPG",
+   "https://img.wg-gesucht.de/media/up/2026/49/beec3906b5d44c033716fb51768f1f6f751d86dce24b5f19098a12cfb39ca2e2_Grundriss.large.JPG"
+  ],
+  "score": 75,
+  "rating": "Gut",
+  "breakdown": {
+   "location": 23.2,
+   "size": 14.4,
+   "price": 7.8,
+   "parking": 20.0,
+   "extras": 10,
+   "penalty": 0.0
+  },
+  "pros": [
+   "Eigener Stellplatz",
+   "Einbauküche",
+   "Balkon/Terrasse",
+   "Keller/Abstellraum"
+  ],
+  "cons": [],
+  "distance_km": 2.1,
+  "bike_minutes": 11,
+  "parking": "Eigener Stellplatz",
+  "ai_review": null,
+  "first_seen": "2026-12-13T01:59:42+00:00",
+  "last_seen": "2026-12-13T01:59:42+00:00",
+  "notified_at": null,
+  "active": true,
+  "duplicate_of": null
+ },
+ {
   "id": "ka:3580319077",
   "source": "kleinanzeigen",
   "url": "https://www.kleinanzeigen.de/s-anzeige/untermiete-1-zimmer-wohnung-naehe-uni/3580319077-203-7656",
@@ -60,7 +133,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-23T14:37:16+00:00",
-  "last_seen": "2026-12-12T19:38:46+00:00",
+  "last_seen": "2026-12-13T01:59:42+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -127,7 +200,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-12T19:38:46+00:00",
+  "last_seen": "2026-12-13T01:59:42+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -197,7 +270,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-22T12:34:43+00:00",
-  "last_seen": "2026-12-12T19:38:46+00:00",
+  "last_seen": "2026-12-13T01:59:42+00:00",
   "notified_at": "2026-11-22T12:35:23+00:00",
   "active": true,
   "duplicate_of": null
@@ -266,7 +339,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-10T00:53:30+00:00",
-  "last_seen": "2026-12-12T19:38:46+00:00",
+  "last_seen": "2026-12-13T01:59:42+00:00",
   "notified_at": "2026-12-10T06:17:33+00:00",
   "active": true,
   "duplicate_of": null
@@ -326,7 +399,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-22T17:48:56+00:00",
-  "last_seen": "2026-12-12T19:38:46+00:00",
+  "last_seen": "2026-12-13T01:59:42+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -445,7 +518,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-12T19:38:46+00:00",
-  "last_seen": "2026-12-12T19:38:46+00:00",
+  "last_seen": "2026-12-13T01:59:42+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": null
@@ -513,7 +586,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-08T21:56:08+00:00",
-  "last_seen": "2026-12-12T19:38:46+00:00",
+  "last_seen": "2026-12-13T01:59:42+00:00",
   "notified_at": "2026-12-09T17:55:00+00:00",
   "active": true,
   "duplicate_of": null
@@ -652,7 +725,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-12T19:38:46+00:00",
+  "last_seen": "2026-12-13T01:59:42+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -728,7 +801,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-11T03:23:53+00:00",
-  "last_seen": "2026-12-12T19:38:46+00:00",
+  "last_seen": "2026-12-13T01:59:42+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -796,7 +869,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-04T19:02:00+00:00",
-  "last_seen": "2026-12-12T19:38:46+00:00",
+  "last_seen": "2026-12-13T01:59:42+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
@@ -854,7 +927,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-12-12T19:38:46+00:00",
+  "last_seen": "2026-12-13T01:59:42+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -912,7 +985,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-12-12T19:38:46+00:00",
+  "last_seen": "2026-12-13T01:59:42+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -982,7 +1055,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-01T22:37:08+00:00",
-  "last_seen": "2026-12-12T19:38:46+00:00",
+  "last_seen": "2026-12-13T01:59:42+00:00",
   "notified_at": "2026-12-12T08:15:31+00:00",
   "active": true,
   "duplicate_of": null
@@ -1112,7 +1185,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-14T20:45:43+00:00",
-  "last_seen": "2026-12-12T19:38:46+00:00",
+  "last_seen": "2026-12-13T01:59:42+00:00",
   "notified_at": "2026-11-15T11:57:06+00:00",
   "active": true,
   "duplicate_of": null
@@ -1175,7 +1248,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-05T13:19:04+00:00",
-  "last_seen": "2026-12-12T19:38:46+00:00",
+  "last_seen": "2026-12-13T01:59:42+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
