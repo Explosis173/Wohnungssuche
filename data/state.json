@@ -1,15 +1,15 @@
 {
- "last_digest_date": "2026-12-14",
+ "last_digest_date": "2026-12-15",
  "alerted_on": null,
  "health": {
   "kleinanzeigen": {
-   "last_success": "2026-12-14T20:51:41+00:00",
+   "last_success": "2026-12-15T07:38:45+00:00",
    "last_error": "2026-11-16T12:44:31+00:00: 403 for https://www.kleinanzeigen.de/s-wohnung-mieten/regensburg/anzeige:angebote/preis::600/c203l7636",
    "consecutive_failures": 0,
    "last_count": 51
   },
   "wg-gesucht": {
-   "last_success": "2026-12-14T20:51:41+00:00",
+   "last_success": "2026-12-15T07:38:45+00:00",
    "last_error": null,
    "consecutive_failures": 0,
    "last_count": 21
@@ -72,6 +72,10 @@
    "reason": "Warmmiete 653 € > 600 €",
    "seen": "2026-12-06T13:28:47+00:00"
   },
+  "ka:3519837232": {
+   "reason": "Warmmiete 650 € > 600 €",
+   "seen": "2026-12-15T07:38:45+00:00"
+  },
   "ka:3541150626": {
    "reason": "Nicht mehr online",
    "seen": "2026-11-27T19:27:54+00:00"
@@ -111,18 +115,6 @@
   "ka:3555763112": {
    "reason": "Nicht mehr online",
    "seen": "2026-11-27T00:38:07+00:00"
-  },
-  "ka:3559455751": {
-   "reason": "WG-Zimmer",
-   "seen": "2026-11-23T22:02:05+00:00"
-  },
-  "ka:3559703570": {
-   "reason": "Warmmiete 738 € > 600 €",
-   "seen": "2026-11-24T02:55:28+00:00"
-  },
-  "ka:3559965344": {
-   "reason": "WG-Zimmer",
-   "seen": "2026-11-24T02:55:28+00:00"
   },
   "ka:3561223848": {
    "reason": "Nicht mehr online",
@@ -223,6 +215,10 @@
   "ka:3579722587": {
    "reason": "Nicht mehr online",
    "seen": "2026-12-04T19:02:00+00:00"
+  },
+  "ka:3580306003": {
+   "reason": "WG-Zimmer",
+   "seen": "2026-12-15T07:38:45+00:00"
   },
   "ka:3580368984": {
    "reason": "Nicht mehr online",
@@ -376,6 +372,10 @@
    "reason": "19 m²",
    "seen": "2026-12-05T18:46:16+00:00"
   },
+  "ka:3591420176": {
+   "reason": "Nicht mehr online",
+   "seen": "2026-12-15T07:38:45+00:00"
+  },
   "ka:3592234917": {
    "reason": "Warmmiete 800 € > 600 €",
    "seen": "2026-12-06T18:43:10+00:00"
@@ -443,6 +443,10 @@
   "ka:3599388073": {
    "reason": "18 m²",
    "seen": "2026-12-14T20:51:41+00:00"
+  },
+  "ka:3599755852": {
+   "reason": "WG-Zimmer",
+   "seen": "2026-12-15T07:38:45+00:00"
   },
   "wg:11714491": {
    "reason": "Nicht mehr online",
