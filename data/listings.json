@@ -52,7 +52,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-15T07:38:45+00:00",
-  "last_seen": "2026-12-16T15:23:24+00:00",
+  "last_seen": "2026-12-16T19:54:58+00:00",
   "notified_at": "2026-12-15T07:39:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -118,7 +118,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-23T14:37:16+00:00",
-  "last_seen": "2026-12-16T15:23:24+00:00",
+  "last_seen": "2026-12-16T19:54:58+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -185,7 +185,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-16T15:23:24+00:00",
+  "last_seen": "2026-12-16T19:54:58+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -255,7 +255,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-22T12:34:43+00:00",
-  "last_seen": "2026-12-16T15:23:24+00:00",
+  "last_seen": "2026-12-16T19:54:58+00:00",
   "notified_at": "2026-11-22T12:35:23+00:00",
   "active": true,
   "duplicate_of": null
@@ -321,7 +321,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-12-14T20:51:41+00:00",
-  "last_seen": "2026-12-16T15:23:24+00:00",
+  "last_seen": "2026-12-16T19:54:58+00:00",
   "notified_at": "2026-12-15T07:39:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -386,7 +386,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-14T01:53:45+00:00",
-  "last_seen": "2026-12-16T15:23:24+00:00",
+  "last_seen": "2026-12-16T19:54:58+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": "ka:3598810948"
@@ -448,7 +448,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-14T01:53:45+00:00",
-  "last_seen": "2026-12-16T15:23:24+00:00",
+  "last_seen": "2026-12-16T19:54:58+00:00",
   "notified_at": "2026-12-14T06:29:13+00:00",
   "active": true,
   "duplicate_of": null
@@ -508,69 +508,8 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-22T17:48:56+00:00",
-  "last_seen": "2026-12-16T15:23:24+00:00",
+  "last_seen": "2026-12-16T19:54:58+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
-  "active": true,
-  "duplicate_of": null
- },
- {
-  "id": "ka:3588010061",
-  "source": "kleinanzeigen",
-  "url": "https://www.kleinanzeigen.de/s-anzeige/nachmieter-gesucht-1-zimmer-wohnung-28-m-regensburg-ab-01-02-/3588010061-203-7659",
-  "title": "Nachmieter gesucht: 1-Zimmer-Wohnung, 28 m², Regensburg ab 01.02.",
-  "kind": "1-Zimmer-Wohnung",
-  "rent_warm": 585.0,
-  "rent_cold": 470.0,
-  "utilities": 115.0,
-  "rent_estimated": false,
-  "deposit": null,
-  "area_m2": 28.0,
-  "rooms": 1.0,
-  "address": "Blaue-Lilien-Gasse 3, 93047 Regensburg",
-  "zip_code": "93047",
-  "district": "Innenstadt / Altstadt",
-  "lat": 49.0203752,
-  "lon": 12.0959222,
-  "available_from": "Februar 2027",
-  "available_until": null,
-  "is_swap": false,
-  "description": "Hallo zusammen,\n\nich ziehe aus und suche für meine 1-Zimmer-Wohnung in Regensburg einen Nachmieter bzw. eine Nachmieterin.\n\nDIE WOHNUNG\n• 1-Zimmer-Wohnung, ca. 28 m²\n• Adresse: Blaue-Lilien-Gasse 3, 93047 Regensburg\n• Einbauküche, freistehender Kühlschrank und Waschmaschine vorhanden\n• Geeignet für 1 Person (nur Einzelperson)\n\nKOSTEN\n• Kaltmiete: 470 €\n• Nebenkosten (Vorauszahlung): 115 €\n• Warmmiete: 585 €\nHinweis: Die Nebenkosten können sich im nächsten Jahr (z. B. nach der Nebenkostenabrechnung) etwas erhöhen – bitte plant etwas Puffer ein.\n\nEINZUG\n• Fest zum 01.02.2027 – ein anderer Termin ist leider nicht möglich.\n• Die Übergabe ist ggf. ein paar Tage vorher möglich.\n\nABLÖSE\nEinbauküche, freistehender Kühlschrank und Waschmaschine werden für insgesamt 3.000 € übernommen (alles ca. 5 Jahre alt). Die Übernahme ist Voraussetzung für die Wohnung. Bezahlt wird erst, wenn der Mietvertrag unterschrieben ist – vorher entstehen keinerlei Zahlungsverpflichtungen.\n\nBEWERBUNG\nDie Bewerbung läuft bequem online über ein kurzes Formular (Selbstauskunft, Unterlagen hochladen, digital unterschreiben):\nDer Link wird bei Interesse weitergeleitet.\n\nHilfreich sind:\n• Einkommensnachweise (z. B. letzte 3 Gehaltsabrechnungen)\n• Schufa-Auskunft (nicht älter als 3 Monate)\n• Personalausweis\n• Mietschuldenfreiheitsbescheinigung (falls vorhanden)\n\nDie Entscheidung über den Mietvertrag trifft die Vermieterin. Ich melde mich bei passenden Bewerbungen für einen Besichtigungstermin.",
-  "features": [
-   "Einbauküche"
-  ],
-  "images": [
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/48b497d0-da40-413d-bd7f-b133d36924b8?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/18/188efd99-21e0-45d9-9fe8-85d6eb67966f?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/69/6993c447-8d9e-4217-8e79-f8019c0dc6cf?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/28/2810d9bd-085a-4b81-b9f9-b97d3c1bdf4c?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ca/ca2591c1-db56-43fb-9eda-fe0e308283d6?rule=$_59.JPG"
-  ],
-  "score": 58,
-  "rating": "Okay",
-  "breakdown": {
-   "location": 30.0,
-   "size": 15.0,
-   "price": 4.7,
-   "parking": 0.0,
-   "extras": 9.0,
-   "penalty": -1.0
-  },
-  "pros": [
-   "Sehr zentral",
-   "Einbauküche",
-   "Waschmaschine möglich"
-  ],
-  "cons": [
-   "Kein Parkplatz erwähnt",
-   "Ablöse verlangt"
-  ],
-  "distance_km": 0.2,
-  "bike_minutes": 1,
-  "parking": "Kein Parkplatz erwähnt",
-  "ai_review": null,
-  "first_seen": "2026-12-01T22:37:08+00:00",
-  "last_seen": "2026-12-09T17:54:45+00:00",
-  "notified_at": "2026-12-02T07:59:02+00:00",
   "active": true,
   "duplicate_of": null
  },
@@ -627,7 +566,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-12T19:38:46+00:00",
-  "last_seen": "2026-12-16T15:23:24+00:00",
+  "last_seen": "2026-12-16T19:54:58+00:00",
   "notified_at": "2026-12-13T06:28:34+00:00",
   "active": true,
   "duplicate_of": null
@@ -695,7 +634,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-08T21:56:08+00:00",
-  "last_seen": "2026-12-16T15:23:24+00:00",
+  "last_seen": "2026-12-16T19:54:58+00:00",
   "notified_at": "2026-12-09T17:55:00+00:00",
   "active": true,
   "duplicate_of": null
@@ -756,8 +695,69 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-16T15:23:24+00:00",
+  "last_seen": "2026-12-16T19:54:58+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
+  "active": true,
+  "duplicate_of": null
+ },
+ {
+  "id": "ka:3600955139",
+  "source": "kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/eine-1-zimmer-wohnung/3600955139-203-7657",
+  "title": "Eine 1 Zimmer Wohnung",
+  "kind": "1-Zimmer-Wohnung",
+  "rent_warm": 550.0,
+  "rent_cold": 550.0,
+  "utilities": 100.0,
+  "rent_estimated": false,
+  "deposit": 1000.0,
+  "area_m2": 50.0,
+  "rooms": 1.0,
+  "address": "93059 Regensburg",
+  "zip_code": "93059",
+  "district": "Stadtamhof / Steinweg / Weichs",
+  "lat": 48.99231665683043,
+  "lon": 12.069517948163934,
+  "available_from": "Dezember 2026",
+  "available_until": null,
+  "is_swap": false,
+  "description": "Suche einen Nachmieter für eine 1 Zimmer Wohnung in Regensburg ab sofort Ende Dezember Anfang Janaur",
+  "features": [
+   "Balkon",
+   "Einbauküche",
+   "Badewanne",
+   "Altbau",
+   "Keller"
+  ],
+  "images": [],
+  "score": 56,
+  "rating": "Okay",
+  "breakdown": {
+   "location": 14.8,
+   "size": 25.0,
+   "price": 6.9,
+   "parking": 0.0,
+   "extras": 10,
+   "penalty": -1.0
+  },
+  "pros": [
+   "Genug Platz für alle Möbel",
+   "Einbauküche",
+   "Balkon/Terrasse",
+   "Keller/Abstellraum"
+  ],
+  "cons": [
+   "3.5 km bis zur Altstadt",
+   "Kein Parkplatz erwähnt",
+   "Keine Fotos"
+  ],
+  "distance_km": 3.5,
+  "bike_minutes": 18,
+  "parking": "Kein Parkplatz erwähnt",
+  "ai_review": null,
+  "first_seen": "2026-12-16T19:54:58+00:00",
+  "last_seen": "2026-12-16T19:54:58+00:00",
+  "notified_at": null,
   "active": true,
   "duplicate_of": null
  },
@@ -822,7 +822,7 @@
   "parking": "Kein Parkplatz",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-16T15:23:24+00:00",
+  "last_seen": "2026-12-16T19:54:58+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -892,7 +892,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-16T15:23:24+00:00",
+  "last_seen": "2026-12-16T19:54:58+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -960,7 +960,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-04T19:02:00+00:00",
-  "last_seen": "2026-12-16T15:23:24+00:00",
+  "last_seen": "2026-12-16T19:54:58+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
@@ -1018,7 +1018,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-12-16T15:23:24+00:00",
+  "last_seen": "2026-12-16T19:54:58+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -1076,7 +1076,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-12-16T15:23:24+00:00",
+  "last_seen": "2026-12-16T19:54:58+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -1152,7 +1152,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-12-16T07:42:56+00:00",
-  "last_seen": "2026-12-16T15:23:24+00:00",
+  "last_seen": "2026-12-16T19:54:58+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": null
@@ -1222,7 +1222,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-01T22:37:08+00:00",
-  "last_seen": "2026-12-16T15:23:24+00:00",
+  "last_seen": "2026-12-16T19:54:58+00:00",
   "notified_at": "2026-12-12T08:15:31+00:00",
   "active": true,
   "duplicate_of": null
@@ -1352,7 +1352,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-14T20:45:43+00:00",
-  "last_seen": "2026-12-16T15:23:24+00:00",
+  "last_seen": "2026-12-16T19:54:58+00:00",
   "notified_at": "2026-11-15T11:57:06+00:00",
   "active": true,
   "duplicate_of": null
@@ -1415,7 +1415,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-05T13:19:04+00:00",
-  "last_seen": "2026-12-16T15:23:24+00:00",
+  "last_seen": "2026-12-16T19:54:58+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
