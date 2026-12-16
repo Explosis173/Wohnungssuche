@@ -52,7 +52,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-15T07:38:45+00:00",
-  "last_seen": "2026-12-16T04:44:36+00:00",
+  "last_seen": "2026-12-16T07:42:56+00:00",
   "notified_at": "2026-12-15T07:39:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -118,7 +118,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-23T14:37:16+00:00",
-  "last_seen": "2026-12-16T04:44:36+00:00",
+  "last_seen": "2026-12-16T07:42:56+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -185,7 +185,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-16T04:44:36+00:00",
+  "last_seen": "2026-12-16T07:42:56+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -255,7 +255,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-22T12:34:43+00:00",
-  "last_seen": "2026-12-16T04:44:36+00:00",
+  "last_seen": "2026-12-16T07:42:56+00:00",
   "notified_at": "2026-11-22T12:35:23+00:00",
   "active": true,
   "duplicate_of": null
@@ -321,7 +321,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-12-14T20:51:41+00:00",
-  "last_seen": "2026-12-16T04:44:36+00:00",
+  "last_seen": "2026-12-16T07:42:56+00:00",
   "notified_at": "2026-12-15T07:39:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -386,7 +386,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-14T01:53:45+00:00",
-  "last_seen": "2026-12-16T04:44:36+00:00",
+  "last_seen": "2026-12-16T07:42:56+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": "ka:3598810948"
@@ -448,7 +448,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-14T01:53:45+00:00",
-  "last_seen": "2026-12-16T04:44:36+00:00",
+  "last_seen": "2026-12-16T07:42:56+00:00",
   "notified_at": "2026-12-14T06:29:13+00:00",
   "active": true,
   "duplicate_of": null
@@ -508,7 +508,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-22T17:48:56+00:00",
-  "last_seen": "2026-12-16T04:44:36+00:00",
+  "last_seen": "2026-12-16T07:42:56+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -627,7 +627,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-12T19:38:46+00:00",
-  "last_seen": "2026-12-16T04:44:36+00:00",
+  "last_seen": "2026-12-16T07:42:56+00:00",
   "notified_at": "2026-12-13T06:28:34+00:00",
   "active": true,
   "duplicate_of": null
@@ -695,7 +695,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-08T21:56:08+00:00",
-  "last_seen": "2026-12-16T04:44:36+00:00",
+  "last_seen": "2026-12-16T07:42:56+00:00",
   "notified_at": "2026-12-09T17:55:00+00:00",
   "active": true,
   "duplicate_of": null
@@ -756,7 +756,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-16T04:44:36+00:00",
+  "last_seen": "2026-12-16T07:42:56+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -822,7 +822,7 @@
   "parking": "Kein Parkplatz",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-16T04:44:36+00:00",
+  "last_seen": "2026-12-16T07:42:56+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -889,7 +889,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-14T20:51:41+00:00",
-  "last_seen": "2026-12-16T04:44:36+00:00",
+  "last_seen": "2026-12-16T07:42:56+00:00",
   "notified_at": "2026-12-15T07:39:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -959,7 +959,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-16T04:44:36+00:00",
+  "last_seen": "2026-12-16T07:42:56+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -1027,7 +1027,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-04T19:02:00+00:00",
-  "last_seen": "2026-12-16T04:44:36+00:00",
+  "last_seen": "2026-12-16T07:42:56+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
@@ -1085,7 +1085,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-12-16T04:44:36+00:00",
+  "last_seen": "2026-12-16T07:42:56+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -1143,8 +1143,84 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-12-16T04:44:36+00:00",
+  "last_seen": "2026-12-16T07:42:56+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
+  "active": true,
+  "duplicate_of": null
+ },
+ {
+  "id": "wg:14497166",
+  "source": "wg-gesucht",
+  "url": "https://www.wg-gesucht.de/1-zimmer-wohnungen-in-Regensburg-Kumpfmuehl-Ziegetsdorf-Neupruell.14497166.html",
+  "title": "Renovierte 1-Zimmer-Wohnung",
+  "kind": "Wohnung",
+  "rent_warm": 580.0,
+  "rent_cold": 480.0,
+  "utilities": 100.0,
+  "rent_estimated": false,
+  "deposit": null,
+  "area_m2": 20.0,
+  "rooms": null,
+  "address": "Hofgartenweg 93051 Regensburg Kumpfmühl-Ziegetsdorf-Neuprüll",
+  "zip_code": "93051",
+  "district": "Kumpfmühl-Ziegetsdorf-Neuprüll",
+  "lat": 49.005986,
+  "lon": 12.088476,
+  "available_from": "2027-01-15",
+  "available_until": null,
+  "is_swap": false,
+  "description": "Diese helle, renovierte und voll möblierte 1-Zimmer-Dachgeschosswohnung verfügt über ca. 20 m2 Wohnfläche und ca. 30 m2 Nutzfläche. Durch die Dachschrägen bietet sie mehr nutzbare Fläche, als die reine Wohnflächenangabe vermuten lässt. Ein zusätzlicher Pluspunkt ist ein separater Raum auf derselben Etage, der sich ideal als Büro, Ankleide oder Abstellraum nutzen lässt.\nDie Wohnung besticht durch ihren offenen Grundriss, viel Tageslicht, sichtbare Holzbalken und eine angenehme, gemütliche Wohnatmosphäre. Im Wohnbereich ist Echtholzlaminat verlegt, im Eingangsbereich sowie im Zusatzzimmer befindet sich Teppichboden. Das hell geflieste Badezimmer ist mit einer Dusche ausgestattet. Die Wohnung ist nahezu vollständig eingerichtet. Zum Inventar gehören ein möblierter Wohn- und Schlafbereich sowie ein Bett mit den Maßen 140 x 200 cm.\nVom Mieter selbst mitzubringen sind lediglich Bettzeug und Handtücher.\nDie Einbauküche verfügt über 2 Induktionskochplatten, einen kleinen Backofen und eine Kühl-Gefrierkombination. Auch die Küchenausstattung ist bereits vorhanden.\nEin Bücherregal wird noch ergänzt und ist auf den aktuellen Fotos noch nicht zu sehen.\n\nDie Wohnung befindet sich in attraktiver Lage im Regensburger Stadtteil Kumpfmühl-Ziegetsdorf-Neuprüll. Besonders hervorzuheben ist die gute Erreichbarkeit von Innenstadt, Hauptbahnhof, Universität Regensburg und Universitätsklinikum Regensburg. Damit eignet sich der Standort ideal für alle, die zentral und zugleich in angenehmer Wohnlage leben möchten. Einkaufsmöglichkeiten und eine gute Anbindung an den öffentlichen Nahverkehr runden die Lage zusätzlich ab.\n\nIn der Wohnung selbst ist kein Waschmaschinenanschluss, jedoch befindet sich im Erdgeschoss des Gebäudes ein Waschsalon.\nInternet- und Stromvertrag wären zu übernehmen, was gerne persönlich besprochen werden kann.",
+  "features": [
+   "Mehrfamilienhaus",
+   "4. OG",
+   "möbliert",
+   "Dusche",
+   "Gasheizung",
+   "gute Parkmöglichkeiten",
+   "1 Minute zu Fuß entfernt"
+  ],
+  "images": [
+   "https://img.wg-gesucht.de/media/up/2026/50/5ff9e0c5b8ef0c4e39fa7ad65244d3fc4020c0b3a91bcf76891c26afa6d52807_20803179740996300924122.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/50/e941ea5580f3bc5f5496c3b08885d7b8f3e9e1e878b1882afa7ba8bc8984adb7_20803179740996333849610.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/50/62dc0442498999bd0e088d17cd4e4dcef7d8a15e54df0bb661f96a5701696703_20803179740996317183699.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/50/9baeb3caa2b6501a6798159fcbdb83d2f53aae0ae2bf3e8023b17dbdfe8e2c3a_20803179740996267596742.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/50/96b52db1b24e75c39375352702a4810fe1526d6aec1c7d2e059ce0a88f241c37_20803179740996276991441.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/50/6ca49ab808f10ce9934d26b0ca7c4306ae093d0254cb5264155d8283d7e0d244_20803179740996325056445.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/50/4c5d865e525e1fd13a9a252d4efad8932615b2b436fc2e2ec9cb46cf2db424a6_20803179740996377779754.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/50/4b22ec4264e63fcb5c6c0334786583cce2bbcd8962c3e1bea0bb838be513717a_20803179740996293128595.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/50/407d7e8788f9732e88461efd96896069587d0995e151f6b946bf545bab9c0296_20803179740996343120128.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/50/2caf298ea9b3fd7a57012e699d8d8dd2ec1945f7cc2a00d4857de451423e9688_20803179740996366752305.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/50/6a2b9b6e7b5037a339bcaee0f34b379e72637d7b9352e0cffe20c6e932bec31c_20803179740996285027074.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/50/ebbf509637661633fe87a927ba55ed516a4a1d603b80bebbc5e494f577be331d_20803179740996309251365.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/50/27e2d0dbd08f7de7030fd3f9f60e591a9b5c770bebc8ccc0e3fc3e738e588a4f_20803179740996355949660.large.JPEG"
+  ],
+  "score": 48,
+  "rating": "Mäßig",
+  "breakdown": {
+   "location": 26.8,
+   "size": 0.0,
+   "price": 5.0,
+   "parking": 9.0,
+   "extras": 10,
+   "penalty": -3.0
+  },
+  "pros": [
+   "Einbauküche",
+   "Keller/Abstellraum",
+   "Waschmaschine möglich"
+  ],
+  "cons": [
+   "Eng – deine Möbel passen nur knapp",
+   "Parken auf der Straße / Bewohnerparken",
+   "Möbliert – deine eigenen Möbel müssten woanders hin"
+  ],
+  "distance_km": 1.5,
+  "bike_minutes": 8,
+  "parking": "Parken auf der Straße / Bewohnerparken",
+  "ai_review": null,
+  "first_seen": "2026-12-16T07:42:56+00:00",
+  "last_seen": "2026-12-16T07:42:56+00:00",
+  "notified_at": null,
   "active": true,
   "duplicate_of": null
  },
@@ -1213,7 +1289,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-01T22:37:08+00:00",
-  "last_seen": "2026-12-16T04:44:36+00:00",
+  "last_seen": "2026-12-16T07:42:56+00:00",
   "notified_at": "2026-12-12T08:15:31+00:00",
   "active": true,
   "duplicate_of": null
@@ -1343,7 +1419,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-14T20:45:43+00:00",
-  "last_seen": "2026-12-16T04:44:36+00:00",
+  "last_seen": "2026-12-16T07:42:56+00:00",
   "notified_at": "2026-11-15T11:57:06+00:00",
   "active": true,
   "duplicate_of": null
@@ -1406,7 +1482,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-05T13:19:04+00:00",
-  "last_seen": "2026-12-16T04:44:36+00:00",
+  "last_seen": "2026-12-16T07:42:56+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
