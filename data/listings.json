@@ -52,7 +52,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-15T07:38:45+00:00",
-  "last_seen": "2026-12-16T07:42:56+00:00",
+  "last_seen": "2026-12-16T15:23:24+00:00",
   "notified_at": "2026-12-15T07:39:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -118,7 +118,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-23T14:37:16+00:00",
-  "last_seen": "2026-12-16T07:42:56+00:00",
+  "last_seen": "2026-12-16T15:23:24+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -185,7 +185,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-16T07:42:56+00:00",
+  "last_seen": "2026-12-16T15:23:24+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -255,7 +255,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-22T12:34:43+00:00",
-  "last_seen": "2026-12-16T07:42:56+00:00",
+  "last_seen": "2026-12-16T15:23:24+00:00",
   "notified_at": "2026-11-22T12:35:23+00:00",
   "active": true,
   "duplicate_of": null
@@ -321,7 +321,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-12-14T20:51:41+00:00",
-  "last_seen": "2026-12-16T07:42:56+00:00",
+  "last_seen": "2026-12-16T15:23:24+00:00",
   "notified_at": "2026-12-15T07:39:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -386,7 +386,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-14T01:53:45+00:00",
-  "last_seen": "2026-12-16T07:42:56+00:00",
+  "last_seen": "2026-12-16T15:23:24+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": "ka:3598810948"
@@ -448,7 +448,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-14T01:53:45+00:00",
-  "last_seen": "2026-12-16T07:42:56+00:00",
+  "last_seen": "2026-12-16T15:23:24+00:00",
   "notified_at": "2026-12-14T06:29:13+00:00",
   "active": true,
   "duplicate_of": null
@@ -508,7 +508,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-22T17:48:56+00:00",
-  "last_seen": "2026-12-16T07:42:56+00:00",
+  "last_seen": "2026-12-16T15:23:24+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -627,7 +627,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-12T19:38:46+00:00",
-  "last_seen": "2026-12-16T07:42:56+00:00",
+  "last_seen": "2026-12-16T15:23:24+00:00",
   "notified_at": "2026-12-13T06:28:34+00:00",
   "active": true,
   "duplicate_of": null
@@ -695,7 +695,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-08T21:56:08+00:00",
-  "last_seen": "2026-12-16T07:42:56+00:00",
+  "last_seen": "2026-12-16T15:23:24+00:00",
   "notified_at": "2026-12-09T17:55:00+00:00",
   "active": true,
   "duplicate_of": null
@@ -756,7 +756,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-16T07:42:56+00:00",
+  "last_seen": "2026-12-16T15:23:24+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -822,75 +822,8 @@
   "parking": "Kein Parkplatz",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-16T07:42:56+00:00",
+  "last_seen": "2026-12-16T15:23:24+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
-  "active": true,
-  "duplicate_of": null
- },
- {
-  "id": "wg:14490903",
-  "source": "wg-gesucht",
-  "url": "https://www.wg-gesucht.de/1-zimmer-wohnungen-in-Regensburg-Ostenviertel.14490903.html",
-  "title": "Charmante helle 1-Zimmer-Wohnung auf 3 Ebenen | ca. 30 m2 | Regensburg Ostenviertel | ab 01.01.2027",
-  "kind": "Wohnung",
-  "rent_warm": 600.0,
-  "rent_cold": 500.0,
-  "utilities": 100.0,
-  "rent_estimated": false,
-  "deposit": 1500.0,
-  "area_m2": 30.0,
-  "rooms": null,
-  "address": "Am alten Schlachthof 24 93055 Regensburg Ostenviertel",
-  "zip_code": "93055",
-  "district": "Ostenviertel",
-  "lat": 49.016732,
-  "lon": 12.117493,
-  "available_from": "2027-01-01",
-  "available_until": null,
-  "is_swap": false,
-  "description": "Zur Vermietung steht eine charmante und gut aufgeteilte 1-Zimmer-Wohnung mit ca. 30 m2 in der Straße Am alten Schlachthof 24 im beliebten Regensburger Ostenviertel.\nDie Besonderheit der Wohnung liegt in ihrer Aufteilung auf drei Ebenen, wodurch die vorhandene Wohnfläche optimal genutzt wird und ein außergewöhnlicher Wohncharakter entsteht. Hohe Decken, edler Parkettboden und großzügige Fensterflächen sorgen für eine helle, freundliche Atmosphäre und unterstreichen den besonderen Charme der Wohnung.\nAusstattung und Aufteilung:\n* Ca. 30 m2 Wohnfläche\n* 1 Zimmer\n* 1 Badezimmer\n* Kochnische mit Einbauküche (EBK)\n* Separater Vorraum\n* Aufteilung auf drei Ebenen\n* Unmöbliert\nDie Wohnung wird unmöbliert vermietet. Nach Absprache besteht gegebenenfalls die Möglichkeit, einzelne vorhandene Möbelstücke zu übernehmen. Diese können bei Interesse gegen Bezahlung erworben werden.\nMietkosten:\n* Kaltmiete: 500 € monatlich\n* Nebenkosten: 100 € monatlich\n* Gesamtmiete: 600 € monatlich\n* Strom und Internet sind separat anzumelden bzw. zu bezahlen.\n* Kaution: 1.500 €\nVerfügbarkeit:\nDie Wohnung ist ab dem 01.01.2027 verfügbar.\nBei Interesse freuen wir uns über eine Nachricht mit einer kurzen persönlichen Vorstellung und einigen Informationen zur eigenen Situation.\nWir freuen uns auf eure Anfragen!\n\nDie Wohnung befindet sich in attraktiver Lage im Regensburger Ostenviertel, Am alten Schlachthof 24. Die Umgebung bietet eine hervorragende Infrastruktur und kurze Wege für den Alltag.\nEin Bäcker befindet sich praktisch direkt vor der Haustür und sorgt für frische Brötchen am Morgen. Ein großer REWE Center ist mit dem Fahrrad in nur etwa 2 Minuten erreichbar und bietet eine bequeme Einkaufsmöglichkeit.\nAuch die Anbindung an den öffentlichen Nahverkehr ist ausgezeichnet: Eine Bushaltestelle mit Verbindungen in Richtung Innenstadt und Hauptbahnhof liegt nur etwa 3 Gehminuten entfernt.\nDie Kombination aus kurzen Wegen, guter Einkaufsmöglichkeit und einer schnellen Anbindung an die Innenstadt macht die Lage besonders attraktiv – ideal für Singles, Studierende und Berufstätige.\n\nBei Interesse an der Wohnung freuen wir uns über eine aussagekräftige Nachricht mit einer kurzen persönlichen Vorstellung sowie Angaben zur beruflichen Situation und zum gewünschten Einzugstermin.\nBesichtigungstermine können nach vorheriger Absprache vereinbart werden.",
-  "features": [
-   "Neubau",
-   "EG",
-   "Eigene Küche",
-   "Eigenes Bad, Dusche",
-   "Parkett",
-   "2 Minuten zu Fuß entfernt"
-  ],
-  "images": [
-   "https://img.wg-gesucht.de/media/up/2026/50/ce93e607cc225e560d56c1f2f916dc8df7d1de676525a02571aadfeba2ad4e2c_179727232380194675072380149647.large.JPEG",
-   "https://img.wg-gesucht.de/media/up/2026/50/ec5368922f70b60dafc338555647f34dbc46ef8b7f43bc723bc0c37da76649ae_179727232383494675072383457168.large.JPEG",
-   "https://img.wg-gesucht.de/media/up/2026/50/49c6106e26f9c941cb54d43bd4191d8b7f12885279cc485991c1031a28a4185c_179727232385694675072385645097.large.JPEG",
-   "https://img.wg-gesucht.de/media/up/2026/50/934d898fca854878889ae0cfabfc3e5bd26140f5cc9b8a7d16fcf5be5742a8e3_179727232387594675072387551566.large.JPEG",
-   "https://img.wg-gesucht.de/media/up/2026/50/560d7da53c366715ea22c04e90e958260ffc76a4b4042082da82004417bb3c04_179727232389594675072389588255.large.JPEG",
-   "https://img.wg-gesucht.de/media/up/2026/50/4eabd8b0e9f665bdad8082944c6192e3ffa3f017d9eb4a851591d05f64e30caa_179727232392094675072392098849.large.JPEG",
-   "https://img.wg-gesucht.de/media/up/2026/50/60bd79b6a052b4b0517a105401d2c24b0f2071aaa566a6679173d6dcd8299c0e_179727232394494675072394415348.large.JPEG",
-   "https://img.wg-gesucht.de/media/up/2026/50/2b31d32e08bf047dc4eb8b5c489cbf2eb9f6022ea6236ffebac3a9c934378473_179727232397194675072397139025.large.JPEG"
-  ],
-  "score": 55,
-  "rating": "Okay",
-  "breakdown": {
-   "location": 26.8,
-   "size": 16.2,
-   "price": 3.8,
-   "parking": 0.0,
-   "extras": 8.0,
-   "penalty": 0.0
-  },
-  "pros": [
-   "Genug Platz für alle Möbel",
-   "Einbauküche"
-  ],
-  "cons": [
-   "Kein Parkplatz erwähnt"
-  ],
-  "distance_km": 1.5,
-  "bike_minutes": 8,
-  "parking": "Kein Parkplatz erwähnt",
-  "ai_review": null,
-  "first_seen": "2026-12-14T20:51:41+00:00",
-  "last_seen": "2026-12-16T07:42:56+00:00",
-  "notified_at": "2026-12-15T07:39:05+00:00",
   "active": true,
   "duplicate_of": null
  },
@@ -959,7 +892,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-16T07:42:56+00:00",
+  "last_seen": "2026-12-16T15:23:24+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -1027,7 +960,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-04T19:02:00+00:00",
-  "last_seen": "2026-12-16T07:42:56+00:00",
+  "last_seen": "2026-12-16T15:23:24+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
@@ -1085,7 +1018,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-12-16T07:42:56+00:00",
+  "last_seen": "2026-12-16T15:23:24+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -1143,7 +1076,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-20T18:36:28+00:00",
-  "last_seen": "2026-12-16T07:42:56+00:00",
+  "last_seen": "2026-12-16T15:23:24+00:00",
   "notified_at": "2026-11-21T12:39:17+00:00",
   "active": true,
   "duplicate_of": null
@@ -1219,7 +1152,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-12-16T07:42:56+00:00",
-  "last_seen": "2026-12-16T07:42:56+00:00",
+  "last_seen": "2026-12-16T15:23:24+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": null
@@ -1289,7 +1222,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-01T22:37:08+00:00",
-  "last_seen": "2026-12-16T07:42:56+00:00",
+  "last_seen": "2026-12-16T15:23:24+00:00",
   "notified_at": "2026-12-12T08:15:31+00:00",
   "active": true,
   "duplicate_of": null
@@ -1419,7 +1352,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-11-14T20:45:43+00:00",
-  "last_seen": "2026-12-16T07:42:56+00:00",
+  "last_seen": "2026-12-16T15:23:24+00:00",
   "notified_at": "2026-11-15T11:57:06+00:00",
   "active": true,
   "duplicate_of": null
@@ -1482,7 +1415,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-05T13:19:04+00:00",
-  "last_seen": "2026-12-16T07:42:56+00:00",
+  "last_seen": "2026-12-16T15:23:24+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
