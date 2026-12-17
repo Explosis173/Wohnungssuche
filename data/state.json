@@ -3,16 +3,16 @@
  "alerted_on": null,
  "health": {
   "kleinanzeigen": {
-   "last_success": "2026-12-17T16:31:19+00:00",
+   "last_success": "2026-12-17T20:36:33+00:00",
    "last_error": "2026-11-16T12:44:31+00:00: 403 for https://www.kleinanzeigen.de/s-wohnung-mieten/regensburg/anzeige:angebote/preis::600/c203l7636",
    "consecutive_failures": 0,
    "last_count": 50
   },
   "wg-gesucht": {
-   "last_success": "2026-12-17T16:31:19+00:00",
+   "last_success": "2026-12-17T20:36:33+00:00",
    "last_error": null,
    "consecutive_failures": 0,
-   "last_count": 21
+   "last_count": 22
   }
  },
  "rejected": {
@@ -232,10 +232,6 @@
    "reason": "Nicht mehr online",
    "seen": "2026-12-10T19:40:44+00:00"
   },
-  "ka:3583159343": {
-   "reason": "Warmmiete 605 € > 600 €",
-   "seen": "2026-11-26T19:36:34+00:00"
-  },
   "ka:3583476620": {
    "reason": "Warmmiete 800 € > 600 €",
    "seen": "2026-11-27T13:50:49+00:00"
@@ -424,9 +420,21 @@
    "reason": "19 m²",
    "seen": "2026-12-16T00:21:43+00:00"
   },
+  "ka:3601883467": {
+   "reason": "Warmmiete 750 € > 600 €",
+   "seen": "2026-12-17T20:36:33+00:00"
+  },
   "wg:11714491": {
    "reason": "Nicht mehr online",
    "seen": "2026-11-27T13:50:49+00:00"
+  },
+  "wg:11899699": {
+   "reason": "WG-Zimmer",
+   "seen": "2026-12-17T20:36:33+00:00"
+  },
+  "wg:12155896": {
+   "reason": "Nicht mehr online",
+   "seen": "2026-12-17T20:36:33+00:00"
   },
   "wg:12935096": {
    "reason": "Nicht mehr online",
@@ -439,10 +447,6 @@
   "wg:14279997": {
    "reason": "Zwischenmiete bis 31.01.2027",
    "seen": "2026-12-07T15:18:57+00:00"
-  },
-  "wg:14320530": {
-   "reason": "Gesuch, kein Angebot",
-   "seen": "2026-11-26T19:36:34+00:00"
   },
   "wg:14346834": {
    "reason": "Zwischenmiete bis 27.01.2027",
@@ -475,10 +479,6 @@
   "wg:14411172": {
    "reason": "19 m² < 20 m²",
    "seen": "2026-12-07T15:18:57+00:00"
-  },
-  "wg:14421116": {
-   "reason": "Zwischenmiete bis 12.01.2027",
-   "seen": "2026-11-26T19:36:34+00:00"
   },
   "wg:14424981": {
    "reason": "15 m² < 20 m²",
