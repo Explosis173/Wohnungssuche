@@ -52,7 +52,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-15T07:38:45+00:00",
-  "last_seen": "2026-12-18T10:32:24+00:00",
+  "last_seen": "2026-12-18T16:13:42+00:00",
   "notified_at": "2026-12-15T07:39:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -115,7 +115,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-17T16:31:19+00:00",
-  "last_seen": "2026-12-18T10:32:24+00:00",
+  "last_seen": "2026-12-18T16:13:42+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": "ka:3600273419"
@@ -181,7 +181,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-23T14:37:16+00:00",
-  "last_seen": "2026-12-18T10:32:24+00:00",
+  "last_seen": "2026-12-18T16:13:42+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -248,7 +248,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-18T10:32:24+00:00",
+  "last_seen": "2026-12-18T16:13:42+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -318,7 +318,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-22T12:34:43+00:00",
-  "last_seen": "2026-12-18T10:32:24+00:00",
+  "last_seen": "2026-12-18T16:13:42+00:00",
   "notified_at": "2026-11-22T12:35:23+00:00",
   "active": true,
   "duplicate_of": null
@@ -384,7 +384,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-12-14T20:51:41+00:00",
-  "last_seen": "2026-12-18T10:32:24+00:00",
+  "last_seen": "2026-12-18T16:13:42+00:00",
   "notified_at": "2026-12-15T07:39:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -449,7 +449,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-14T01:53:45+00:00",
-  "last_seen": "2026-12-18T10:32:24+00:00",
+  "last_seen": "2026-12-18T16:13:42+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": "ka:3598810948"
@@ -511,7 +511,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-14T01:53:45+00:00",
-  "last_seen": "2026-12-18T10:32:24+00:00",
+  "last_seen": "2026-12-18T16:13:42+00:00",
   "notified_at": "2026-12-14T06:29:13+00:00",
   "active": true,
   "duplicate_of": null
@@ -571,7 +571,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-22T17:48:56+00:00",
-  "last_seen": "2026-12-18T10:32:24+00:00",
+  "last_seen": "2026-12-18T16:13:42+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -629,7 +629,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-12T19:38:46+00:00",
-  "last_seen": "2026-12-18T10:32:24+00:00",
+  "last_seen": "2026-12-18T16:13:42+00:00",
   "notified_at": "2026-12-13T06:28:34+00:00",
   "active": true,
   "duplicate_of": null
@@ -758,7 +758,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-18T10:32:24+00:00",
+  "last_seen": "2026-12-18T16:13:42+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -819,7 +819,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-16T19:54:58+00:00",
-  "last_seen": "2026-12-18T10:32:24+00:00",
+  "last_seen": "2026-12-18T16:13:42+00:00",
   "notified_at": "2026-12-17T10:57:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -885,7 +885,7 @@
   "parking": "Kein Parkplatz",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-18T10:32:24+00:00",
+  "last_seen": "2026-12-18T16:13:42+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -947,7 +947,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-17T20:36:33+00:00",
-  "last_seen": "2026-12-18T10:32:24+00:00",
+  "last_seen": "2026-12-18T16:13:42+00:00",
   "notified_at": "2026-12-18T10:32:51+00:00",
   "active": true,
   "duplicate_of": null
@@ -1017,7 +1017,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-18T10:32:24+00:00",
+  "last_seen": "2026-12-18T16:13:42+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -1078,7 +1078,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-17T20:36:33+00:00",
-  "last_seen": "2026-12-18T10:32:24+00:00",
+  "last_seen": "2026-12-18T16:13:42+00:00",
   "notified_at": "2026-12-18T10:32:51+00:00",
   "active": true,
   "duplicate_of": null
@@ -1146,7 +1146,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-04T19:02:00+00:00",
-  "last_seen": "2026-12-18T10:32:24+00:00",
+  "last_seen": "2026-12-18T16:13:42+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
@@ -1338,7 +1338,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-12-16T07:42:56+00:00",
-  "last_seen": "2026-12-18T10:32:24+00:00",
+  "last_seen": "2026-12-18T16:13:42+00:00",
   "notified_at": "2026-12-17T10:57:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1408,7 +1408,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-01T22:37:08+00:00",
-  "last_seen": "2026-12-18T10:32:24+00:00",
+  "last_seen": "2026-12-18T16:13:42+00:00",
   "notified_at": "2026-12-12T08:15:31+00:00",
   "active": true,
   "duplicate_of": null
@@ -1607,7 +1607,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-05T13:19:04+00:00",
-  "last_seen": "2026-12-18T10:32:24+00:00",
+  "last_seen": "2026-12-18T16:13:42+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
