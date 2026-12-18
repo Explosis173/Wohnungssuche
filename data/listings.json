@@ -1,68 +1,5 @@
 [
  {
-  "id": "ka:3601917660",
-  "source": "kleinanzeigen",
-  "url": "https://www.kleinanzeigen.de/s-anzeige/nachmieter-ab-januar-gesucht-2-zimmer-wohnung-mit-balkon-und-par/3601917660-203-7656",
-  "title": "Nachmieter ab Januar gesucht: 2-Zimmer-Wohnung mit Balkon und Par",
-  "kind": "Wohnung",
-  "rent_warm": 406,
-  "rent_cold": 286.0,
-  "utilities": 120,
-  "rent_estimated": true,
-  "deposit": null,
-  "area_m2": 40.0,
-  "rooms": 2.0,
-  "address": "93053 Regensburg",
-  "zip_code": "93053",
-  "district": "Galgenberg / Kasernenviertel / Uni",
-  "lat": 49.00893687444312,
-  "lon": 12.118716955806235,
-  "available_from": null,
-  "available_until": null,
-  "is_swap": false,
-  "description": "Die 2-Zimmer-Wohnung im 2. Obergeschoss verfügt über einen Balkon, Parkettboden und eine Einbauküche.\nSie liegt im Kasernenviertel in Regensburg mit einer Bushaltestelle in der Nähe und Einkaufsmöglichkeiten wie Netto, Edeka und Penny.\nEin Kellerabteil und ein Tiefgaragenstellplatz sind ebenfalls vorhanden.",
-  "features": [],
-  "images": [
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/59/5962d9ff-a9db-48d3-8483-4af049459ee7?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/6d/6d3f93d2-3e2d-43c7-a9fa-709519c15079?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/be/be0ab5fa-1a18-4fa2-9369-7e50f87c5bad?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ff/ffd8c40a-b0c1-4ba9-94bc-e8945d8d3671?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3e/3e873ba1-d8cd-482c-9db8-e4f34391cc95?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/db/db3087ec-fcbd-474e-babd-3a1fca79d008?rule=$_59.JPG"
-  ],
-  "score": 94,
-  "rating": "Top",
-  "breakdown": {
-   "location": 24.3,
-   "size": 25.0,
-   "price": 15.0,
-   "parking": 20.0,
-   "extras": 10,
-   "penalty": 0.0
-  },
-  "pros": [
-   "Genug Platz für alle Möbel",
-   "Separates Schlafzimmer",
-   "Günstig",
-   "Eigener Stellplatz",
-   "Einbauküche",
-   "Balkon/Terrasse",
-   "Keller/Abstellraum"
-  ],
-  "cons": [
-   "Warmmiete geschätzt (nur Kaltmiete angegeben)"
-  ],
-  "distance_km": 1.9,
-  "bike_minutes": 10,
-  "parking": "Eigener Stellplatz",
-  "ai_review": null,
-  "first_seen": "2026-12-17T20:36:33+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
-  "notified_at": "2026-12-17T20:37:06+00:00",
-  "active": true,
-  "duplicate_of": null
- },
- {
   "id": "ka:3582669079",
   "source": "kleinanzeigen",
   "url": "https://www.kleinanzeigen.de/s-anzeige/kurzfristig-ab-sofort-moebliert-wohnung-fuer-4-bis-6-wochen/3582669079-203-7659",
@@ -115,7 +52,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-15T07:38:45+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
+  "last_seen": "2026-12-18T10:32:24+00:00",
   "notified_at": "2026-12-15T07:39:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -178,7 +115,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-17T16:31:19+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
+  "last_seen": "2026-12-18T10:32:24+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": "ka:3600273419"
@@ -244,7 +181,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-23T14:37:16+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
+  "last_seen": "2026-12-18T10:32:24+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -311,7 +248,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
+  "last_seen": "2026-12-18T10:32:24+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -381,7 +318,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-22T12:34:43+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
+  "last_seen": "2026-12-18T10:32:24+00:00",
   "notified_at": "2026-11-22T12:35:23+00:00",
   "active": true,
   "duplicate_of": null
@@ -447,7 +384,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-12-14T20:51:41+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
+  "last_seen": "2026-12-18T10:32:24+00:00",
   "notified_at": "2026-12-15T07:39:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -512,7 +449,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-14T01:53:45+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
+  "last_seen": "2026-12-18T10:32:24+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": "ka:3598810948"
@@ -574,7 +511,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-14T01:53:45+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
+  "last_seen": "2026-12-18T10:32:24+00:00",
   "notified_at": "2026-12-14T06:29:13+00:00",
   "active": true,
   "duplicate_of": null
@@ -634,7 +571,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-22T17:48:56+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
+  "last_seen": "2026-12-18T10:32:24+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -692,7 +629,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-12T19:38:46+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
+  "last_seen": "2026-12-18T10:32:24+00:00",
   "notified_at": "2026-12-13T06:28:34+00:00",
   "active": true,
   "duplicate_of": null
@@ -821,7 +758,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
+  "last_seen": "2026-12-18T10:32:24+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -882,7 +819,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-16T19:54:58+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
+  "last_seen": "2026-12-18T10:32:24+00:00",
   "notified_at": "2026-12-17T10:57:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -948,7 +885,7 @@
   "parking": "Kein Parkplatz",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
+  "last_seen": "2026-12-18T10:32:24+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1010,8 +947,8 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-17T20:36:33+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
-  "notified_at": null,
+  "last_seen": "2026-12-18T10:32:24+00:00",
+  "notified_at": "2026-12-18T10:32:51+00:00",
   "active": true,
   "duplicate_of": null
  },
@@ -1080,7 +1017,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
+  "last_seen": "2026-12-18T10:32:24+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -1141,8 +1078,8 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-17T20:36:33+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
-  "notified_at": null,
+  "last_seen": "2026-12-18T10:32:24+00:00",
+  "notified_at": "2026-12-18T10:32:51+00:00",
   "active": true,
   "duplicate_of": null
  },
@@ -1209,7 +1146,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-04T19:02:00+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
+  "last_seen": "2026-12-18T10:32:24+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
@@ -1401,7 +1338,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-12-16T07:42:56+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
+  "last_seen": "2026-12-18T10:32:24+00:00",
   "notified_at": "2026-12-17T10:57:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1471,7 +1408,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-01T22:37:08+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
+  "last_seen": "2026-12-18T10:32:24+00:00",
   "notified_at": "2026-12-12T08:15:31+00:00",
   "active": true,
   "duplicate_of": null
@@ -1607,74 +1544,8 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-17T16:31:19+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
-  "notified_at": null,
-  "active": true,
-  "duplicate_of": null
- },
- {
-  "id": "wg:14366414",
-  "source": "wg-gesucht",
-  "url": "https://www.wg-gesucht.de/1-zimmer-wohnungen-in-Regensburg-Galgenberg.14366414.html",
-  "title": "Helles 1-Zimmer-Apartment in Regensburg ab Dezember 2026",
-  "kind": "Wohnung",
-  "rent_warm": 450.0,
-  "rent_cold": 300.0,
-  "utilities": 150.0,
-  "rent_estimated": false,
-  "deposit": 1150.0,
-  "area_m2": 20.0,
-  "rooms": null,
-  "address": "Alfons-Auer-Straße 4 93053 Regensburg Galgenberg",
-  "zip_code": "93053",
-  "district": "Galgenberg",
-  "lat": 49.009032,
-  "lon": 12.104431,
-  "available_from": "2026-12-01",
-  "available_until": null,
-  "is_swap": false,
-  "description": "Ich suche eine Nachmieterin oder einen Nachmieter für mein gemütliches 1-Zimmer-Apartment in Regensburg.\nDie Wohnung befindet sich im 5. Obergeschoss eines Mehrfamilienhauses und ist bequem mit dem Aufzug erreichbar. Sie ist ca. 20 m2 groß und durch ihre östliche Ausrichtung angenehm hell. Besonders vormittags fällt viel Tageslicht in die Wohnung.\nBild 2 zeigt den schönen Ausblick aus dem Fenster. Die Wohnung wird den ganzen Vormittag von Sonnenlicht durchflutet.\nDie Wohnung wird möbliert übergeben. Zur Einrichtung gehören ein Bettgestell mit Matratze, ein Schreibtisch mit Bürostuhl, ein Esstisch mit zwei Stühlen, ein Schrank, eine Mikrowelle, Vorhänge sowie weitere kleinere Einrichtungsgegenstände und Küchenutensilien.\nEinige Möbel und Geräte wurden erst vor etwa einem halben Jahr neu angeschafft.\nDie vorhandenen Möbel müssen gegen eine einmalige Ablöse von 600 € übernommen werden.\n\nDie Wohnung befindet sich in der Alfons-Auer-Straße in Regensburg und bietet eine gute Verkehrsanbindung sowie Einkaufsmöglichkeiten in unmittelbarer Nähe.\n•\tBushaltestellen befinden sich nur ca. 2 bzw. 7 Gehminuten entfernt.\n•\tDie Universität Regensburg ist mit dem Bus in etwa 15 Minuten erreichbar.\n•\tDas Einkaufszentrum am Hauptbahnhof mit Kaufland, dm, Restaurants und weiteren Geschäften ist in ca. 7 Gehminuten erreichbar.\n\nMietkosten\n•\tWarmmiete: 450 € pro Monat\n•\tAlle Nebenkosten sind bereits in der Warmmiete enthalten, nur Internet kommt zusätzlich hinzu.\n•\tKaution: 1.150 €\n•\tEinmalige Möbelablöse: 600 € (verpflichtend)\nVerfügbarkeit\n•\tEinzug ab dem 01.12.2026 möglich\n•\tEin Einzug bereits Ende November ist nach Absprache möglich.\nWichtige Voraussetzung\nDie Hausverwaltung vermietet die Wohnung ausschließlich an Studierende mit gültiger Immatrikulationsbescheinigung. Ein entsprechender Nachweis muss vorgelegt werden.\nInteresse?\nBei Interesse freue ich mich über eine Nachricht mit einer kurzen Vorstellung und Angaben zum Studiengang sowie zum aktuellen Studienstatus.",
-  "features": [
-   "Mehrfamilienhaus",
-   "5. OG",
-   "möbliert",
-   "Dusche",
-   "3 Minuten zu Fuß entfernt",
-   "Waschmaschine , Aufzug"
-  ],
-  "images": [
-   "https://img.wg-gesucht.de/media/up/2026/45/0045bdaa36aea9c3a9781c5b21fc333f1f5af3cfa6be1d287e05abe464c93fc1_1.large.jpg",
-   "https://img.wg-gesucht.de/media/up/2026/45/4da0b69455b9e74552465b694e6a005674e0612083917240bcb718538b057154_Blick_auf_das_Fenster.large.jpg",
-   "https://img.wg-gesucht.de/media/up/2026/45/8b58b43466a2db5d6ffba1d1615a7c695a78d3a6b3a6468f1d638e6f28bab003_3.large.jpg",
-   "https://img.wg-gesucht.de/media/up/2026/45/8a72b70d14d41509e692d8f40a4acc666273f25ef5f2c93c7a3f9a96491e06ff_5.large.jpg"
-  ],
-  "score": 44,
-  "rating": "Mäßig",
-  "breakdown": {
-   "location": 28.7,
-   "size": 0.0,
-   "price": 13.1,
-   "parking": 0.0,
-   "extras": 6.0,
-   "penalty": -4.0
-  },
-  "pros": [
-   "Sehr zentral",
-   "Waschmaschine möglich"
-  ],
-  "cons": [
-   "Eng – deine Möbel passen nur knapp",
-   "Kein Parkplatz erwähnt",
-   "Möbliert – deine eigenen Möbel müssten woanders hin",
-   "Ablöse verlangt"
-  ],
-  "distance_km": 1.2,
-  "bike_minutes": 6,
-  "parking": "Kein Parkplatz erwähnt",
-  "ai_review": null,
-  "first_seen": "2026-11-14T20:45:43+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
-  "notified_at": "2026-11-15T11:57:06+00:00",
+  "last_seen": "2026-12-18T10:32:24+00:00",
+  "notified_at": "2026-12-18T10:32:51+00:00",
   "active": true,
   "duplicate_of": null
  },
@@ -1736,7 +1607,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-05T13:19:04+00:00",
-  "last_seen": "2026-12-17T20:36:33+00:00",
+  "last_seen": "2026-12-18T10:32:24+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
