@@ -52,7 +52,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-15T07:38:45+00:00",
-  "last_seen": "2026-12-21T19:48:43+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
   "notified_at": "2026-12-15T07:39:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -182,7 +182,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-17T16:31:19+00:00",
-  "last_seen": "2026-12-21T11:48:00+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": "ka:3600273419"
@@ -248,7 +248,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-23T14:37:16+00:00",
-  "last_seen": "2026-12-21T19:48:43+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -315,7 +315,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-21T19:48:43+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -385,7 +385,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-22T12:34:43+00:00",
-  "last_seen": "2026-12-21T11:48:00+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
   "notified_at": "2026-11-22T12:35:23+00:00",
   "active": true,
   "duplicate_of": null
@@ -451,7 +451,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-12-14T20:51:41+00:00",
-  "last_seen": "2026-12-21T11:48:00+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
   "notified_at": "2026-12-15T07:39:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -517,7 +517,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-21T11:48:00+00:00",
-  "last_seen": "2026-12-21T19:48:43+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
   "notified_at": "2026-12-21T11:48:22+00:00",
   "active": true,
   "duplicate_of": null
@@ -582,7 +582,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-14T01:53:45+00:00",
-  "last_seen": "2026-12-21T11:48:00+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": "ka:3598810948"
@@ -648,8 +648,75 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-20T20:08:31+00:00",
-  "last_seen": "2026-12-21T19:48:43+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
   "notified_at": "2026-12-21T11:48:22+00:00",
+  "active": true,
+  "duplicate_of": null
+ },
+ {
+  "id": "wg:14511731",
+  "source": "wg-gesucht",
+  "url": "https://www.wg-gesucht.de/1-zimmer-wohnungen-in-Regensburg-Kumpfmuehl-Ziegetsdorf-Neupruell.14511731.html",
+  "title": "Studi-Appartement",
+  "kind": "Wohnung",
+  "rent_warm": 490.0,
+  "rent_cold": 400.0,
+  "utilities": 90.0,
+  "rent_estimated": false,
+  "deposit": null,
+  "area_m2": 20.0,
+  "rooms": null,
+  "address": "Universitätsstraße 93053 Regensburg Kumpfmühl-Ziegetsdorf-Neuprüll",
+  "zip_code": "93053",
+  "district": "Kumpfmühl-Ziegetsdorf-Neuprüll",
+  "lat": 49.001301,
+  "lon": 12.092695,
+  "available_from": "2027-02-01",
+  "available_until": null,
+  "is_swap": false,
+  "description": "Zur unbefristeten Vermietung biete ich ein 1-Zimmer-Apartment mit 20,7 m2 in Regensburg an.\nDas Apartment wird unmöbliert vermietet. Neben ausgestattetem Bad, ist eine kleine Küchenzeile (2faches Kochfeld, Spülbecken, Kühlschrank, Sideboard) enthalten.\nDie Vermieterin ist wirklich sehr korrekt und zuverlässig. Gerade deshalb suche ich jemanden, der ebenfalls zuverlässig und ordentlich ist, sich aktuell im Studium befindet und plant, mindestens 1 bis 2 Jahre hier wohnen zu bleiben.\nDa es sich bei der Anlage um ein Studi-Wohnheim handelt, kann die Wohnung nur an aktuell immatrikulierte Studis vermietet werden.\nWenn das auf dich zutrifft, freue ich mich über eine kurze Nachricht mit ein paar Worten zu dir!\n\nDie nächste Bus-Haltestelle erreicht man in 2 Minuten zu Fuß.\nZum Bahnhof inkl. Regensburg Arcaden (Kaufland, dm etc.) sind es rund 10 Minuten und zur Universität etwa 15 Minuten Fußweg.\nZur Universität fahren zudem zwei Busse, die in wenigen Fußminuten erreichbar sind.\nAuch die Altstadt ist gut zu Fuß oder mit dem Bus erreichbar.\n\nZur Wohnung gehören ein eigener Balkon sowie ein Kellerabteil mit Spind als zusätzlicher Stauraum.\nFahrräder können im abschließbaren Fahrradkeller abgestellt werden.\nTiefgaragenstellplätze können separat angemietet werden, bei meiner Wohnung ist jedoch keiner enthalten. Ansonsten können PKWs an der Straße oder Uni geparkt werden. Im Regelfall finden sich jedoch Parkplätze in der weiteren Wohnsiedlung.\nDas Haus verfügt über einen Aufzug und zwei Waschmaschinen.\nDas WLAN ist nicht in der Miete inklusive.",
+  "features": [
+   "2. OG",
+   "Dusche",
+   "gute Parkmöglichkeiten",
+   "2 Minuten zu Fuß entfernt",
+   "Balkon, Keller, Fahrradkeller, Aufzug"
+  ],
+  "images": [
+   "https://img.wg-gesucht.de/media/up/2026/50/33fdb0d027994eb0ad2d2e26429897fa72123926b6f6dd797e802f3361c98b0c_WhatsApp_Image_2026_12_20_at_16.14.15__1_.large.jpeg",
+   "https://img.wg-gesucht.de/media/up/2026/50/da8e04eccd9af76a7e6f5c5326ce82d15d82c2cca764a79964b0aa147f641862_WhatsApp_Image_2026_12_20_at_16.14.15__2_.large.jpeg",
+   "https://img.wg-gesucht.de/media/up/2026/50/5f2a62c0ba72a75cb058506b21242a3c07daa75a09afdb4ef461fd7be9f303aa_WhatsApp_Image_2026_12_20_at_16.14.15.large.jpeg",
+   "https://img.wg-gesucht.de/media/up/2026/50/6ac6ec3b3679516b33e97c77c6df5ff4191568c18e1c3364dd803e0b847c8f5d_WhatsApp_Image_2026_12_20_at_16.14.14__1_.large.jpeg"
+  ],
+  "score": 62,
+  "rating": "Okay",
+  "breakdown": {
+   "location": 24.3,
+   "size": 0.0,
+   "price": 10.6,
+   "parking": 17.0,
+   "extras": 10,
+   "penalty": 0.0
+  },
+  "pros": [
+   "Stellplatz (gegen Aufpreis)",
+   "Einbauküche",
+   "Balkon/Terrasse",
+   "Keller/Abstellraum",
+   "Waschmaschine möglich",
+   "Fahrradstellplatz",
+   "Unbefristet"
+  ],
+  "cons": [
+   "Eng – deine Möbel passen nur knapp"
+  ],
+  "distance_km": 2.0,
+  "bike_minutes": 10,
+  "parking": "Stellplatz (gegen Aufpreis)",
+  "ai_review": null,
+  "first_seen": "2026-12-21T23:04:24+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
+  "notified_at": null,
   "active": true,
   "duplicate_of": null
  },
@@ -710,7 +777,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-14T01:53:45+00:00",
-  "last_seen": "2026-12-21T19:48:43+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
   "notified_at": "2026-12-14T06:29:13+00:00",
   "active": true,
   "duplicate_of": null
@@ -770,7 +837,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-22T17:48:56+00:00",
-  "last_seen": "2026-12-21T19:48:43+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -828,7 +895,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-12T19:38:46+00:00",
-  "last_seen": "2026-12-21T19:48:43+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
   "notified_at": "2026-12-13T06:28:34+00:00",
   "active": true,
   "duplicate_of": null
@@ -957,7 +1024,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-21T19:48:43+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1018,7 +1085,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-16T19:54:58+00:00",
-  "last_seen": "2026-12-21T19:48:43+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
   "notified_at": "2026-12-17T10:57:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1084,7 +1151,7 @@
   "parking": "Kein Parkplatz",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-21T19:48:43+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1146,7 +1213,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-17T20:36:33+00:00",
-  "last_seen": "2026-12-21T19:48:43+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
   "notified_at": "2026-12-18T10:32:51+00:00",
   "active": true,
   "duplicate_of": null
@@ -1216,7 +1283,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-21T11:48:00+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -1277,7 +1344,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-17T20:36:33+00:00",
-  "last_seen": "2026-12-21T11:48:00+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
   "notified_at": "2026-12-18T10:32:51+00:00",
   "active": true,
   "duplicate_of": null
@@ -1469,7 +1536,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-12-16T07:42:56+00:00",
-  "last_seen": "2026-12-21T11:48:00+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
   "notified_at": "2026-12-17T10:57:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1539,7 +1606,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-01T22:37:08+00:00",
-  "last_seen": "2026-12-21T19:48:43+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
   "notified_at": "2026-12-12T08:15:31+00:00",
   "active": true,
   "duplicate_of": null
@@ -1617,6 +1684,74 @@
   "duplicate_of": null
  },
  {
+  "id": "wg:14515756",
+  "source": "wg-gesucht",
+  "url": "https://www.wg-gesucht.de/1-zimmer-wohnungen-in-Regensburg-Kumpfmuehl-Ziegetsdorf.14515756.html",
+  "title": "Gemütliche Einzelzimmerwohnung mit separater Küche und Schlafzimmer",
+  "kind": "Wohnung",
+  "rent_warm": 480.0,
+  "rent_cold": 480.0,
+  "utilities": null,
+  "rent_estimated": false,
+  "deposit": 1200.0,
+  "area_m2": 23.0,
+  "rooms": null,
+  "address": "Merkurstraße 31 93051 Regensburg Kumpfmühl-Ziegetsdorf",
+  "zip_code": "93051",
+  "district": "Kumpfmühl-Ziegetsdorf",
+  "lat": 48.991731,
+  "lon": 12.067872,
+  "available_from": "2027-02-01",
+  "available_until": null,
+  "is_swap": false,
+  "description": "23 m2 Einzelzimmerwohnung mit separatem Schlafbereich und Küche, beide durch eine Tür voneinander getrennt. Die Wohnung ist komplett neu möbliert und ausgestattet.\nDie gesamte Einrichtung bleibt in der Wohnung:\nBett\nKleiderschrank\nKommode\nVoll ausgestattete Küche\nStaubsauger\n\nIn Ziegetsdorf, ca. 4 Minuten zu Fuß von den Buslinien 7, 8 und 16 entfernt. Der Hauptbahnhof ist in ca. 14 Minuten erreichbar.",
+  "features": [
+   "1. OG",
+   "möbliert",
+   "Eigene Küche",
+   "Eigenes Bad, Dusche",
+   "Parkett",
+   "4 Minuten zu Fuß entfernt",
+   "Balkon"
+  ],
+  "images": [
+   "https://img.wg-gesucht.de/media/up/2026/51/1523b24f871e0a0a5e6266f4470b76ec5fbf1db73738ff0501cfa4f49ed3b641_20808179788151541895665.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/51/cd43aa3aceb6f1e4722d0942507696a4d2d7c3642b1e63c615182c52b6fe6911_20808179788151645077136.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/51/6a51a7e79c38e46f230608805ce8ac80e074123a6bb4e71db2af50eee5ad5b40_20808179788151729752248.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/51/f6ec74e07e92a0c3874465e740eb8044f36b29df1a6ab24f447bb28d7f6c66f8_20808179788151812974761.large.JPEG",
+   "https://img.wg-gesucht.de/media/up/2026/51/fab9839abcac4216f71efa54ab1d89a9330557a4fcbee179a06b623ff6ed1f94_20808179788151905537425.large.JPEG"
+  ],
+  "score": 42,
+  "rating": "Mäßig",
+  "breakdown": {
+   "location": 14.0,
+   "size": 9.4,
+   "price": 11.2,
+   "parking": 0.0,
+   "extras": 10,
+   "penalty": -3.0
+  },
+  "pros": [
+   "Einbauküche",
+   "Balkon/Terrasse"
+  ],
+  "cons": [
+   "3.7 km bis zur Altstadt",
+   "Eng – deine Möbel passen nur knapp",
+   "Kein Parkplatz erwähnt",
+   "Möbliert – deine eigenen Möbel müssten woanders hin"
+  ],
+  "distance_km": 3.7,
+  "bike_minutes": 19,
+  "parking": "Kein Parkplatz erwähnt",
+  "ai_review": null,
+  "first_seen": "2026-12-21T23:04:24+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
+  "notified_at": null,
+  "active": true,
+  "duplicate_of": null
+ },
+ {
   "id": "ka:3590591905",
   "source": "kleinanzeigen",
   "url": "https://www.kleinanzeigen.de/s-anzeige/untermiete-1-zimmer-wohnung/3590591905-203-7656",
@@ -1674,7 +1809,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-05T13:19:04+00:00",
-  "last_seen": "2026-12-21T19:48:43+00:00",
+  "last_seen": "2026-12-21T23:04:24+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null

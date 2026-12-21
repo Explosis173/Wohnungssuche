@@ -3,16 +3,16 @@
  "alerted_on": null,
  "health": {
   "kleinanzeigen": {
-   "last_success": "2026-12-21T19:48:43+00:00",
+   "last_success": "2026-12-21T23:04:24+00:00",
    "last_error": "2026-12-20T10:08:07+00:00: 403 for https://www.kleinanzeigen.de/s-wohnung-mieten/regensburg/anzeige:angebote/preis::600/c203l7636",
    "consecutive_failures": 0,
    "last_count": 51
   },
   "wg-gesucht": {
-   "last_success": "2026-12-21T11:48:00+00:00",
+   "last_success": "2026-12-21T23:04:24+00:00",
    "last_error": "2026-12-21T19:48:43+00:00: giving up on https://www.wg-gesucht.de/1-zimmer-wohnungen-und-wohnungen-in-Regensburg.111.1+2.1.0.html?rMax=600: HTTPSConnectionPool(host='www.wg-gesucht.de', port=443): Max retries exceeded with url: /1-zimmer-wohnungen-und-wohnungen-in-Regensburg.111.1+2.1.0.html?rMax=60",
-   "consecutive_failures": 1,
-   "last_count": 22
+   "consecutive_failures": 0,
+   "last_count": 24
   }
  },
  "rejected": {
@@ -371,6 +371,10 @@
   "ka:3605327181": {
    "reason": "15 m²",
    "seen": "2026-12-21T19:48:43+00:00"
+  },
+  "ka:3605415201": {
+   "reason": "Warmmiete 625 € > 600 €",
+   "seen": "2026-12-21T23:04:24+00:00"
   },
   "wg:11899699": {
    "reason": "WG-Zimmer",
