@@ -52,7 +52,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-15T07:38:45+00:00",
-  "last_seen": "2026-12-24T11:28:10+00:00",
+  "last_seen": "2026-12-24T17:15:26+00:00",
   "notified_at": "2026-12-15T07:39:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -248,7 +248,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-23T14:37:16+00:00",
-  "last_seen": "2026-12-24T11:28:10+00:00",
+  "last_seen": "2026-12-24T17:15:26+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -315,7 +315,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-24T11:28:10+00:00",
+  "last_seen": "2026-12-24T17:15:26+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -587,7 +587,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-21T11:48:00+00:00",
-  "last_seen": "2026-12-24T11:28:10+00:00",
+  "last_seen": "2026-12-24T17:15:26+00:00",
   "notified_at": "2026-12-21T11:48:22+00:00",
   "active": true,
   "duplicate_of": null
@@ -783,7 +783,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-22T17:48:56+00:00",
-  "last_seen": "2026-12-24T11:28:10+00:00",
+  "last_seen": "2026-12-24T17:15:26+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -902,7 +902,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-24T11:28:10+00:00",
+  "last_seen": "2026-12-24T17:15:26+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -963,7 +963,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-16T19:54:58+00:00",
-  "last_seen": "2026-12-24T11:28:10+00:00",
+  "last_seen": "2026-12-24T17:15:26+00:00",
   "notified_at": "2026-12-17T10:57:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1029,7 +1029,7 @@
   "parking": "Kein Parkplatz",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-24T11:28:10+00:00",
+  "last_seen": "2026-12-24T17:15:26+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1091,7 +1091,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-17T20:36:33+00:00",
-  "last_seen": "2026-12-24T11:28:10+00:00",
+  "last_seen": "2026-12-24T17:15:26+00:00",
   "notified_at": "2026-12-18T10:32:51+00:00",
   "active": true,
   "duplicate_of": null
@@ -1420,76 +1420,6 @@
   "duplicate_of": null
  },
  {
-  "id": "ka:3588063288",
-  "source": "kleinanzeigen",
-  "url": "https://www.kleinanzeigen.de/s-anzeige/nachmieter-ab-01-01-2027-gesucht-/3588063288-203-7654",
-  "title": "Nachmieter ab 01.01.2027 gesucht!",
-  "kind": "1-Zimmer-Wohnung",
-  "rent_warm": 565.0,
-  "rent_cold": 390.0,
-  "utilities": 175.0,
-  "rent_estimated": false,
-  "deposit": null,
-  "area_m2": 24.0,
-  "rooms": 1.0,
-  "address": "Ludwig-Thoma-Straße 8, 93051 Regensburg",
-  "zip_code": "93051",
-  "district": "Kumpfmühl / Ziegetsdorf / Neuprüll",
-  "lat": 49.0009155,
-  "lon": 12.0821303,
-  "available_from": "Januar 2027",
-  "available_until": null,
-  "is_swap": false,
-  "description": "Möblierte Wohnung ab 01.01.2027 verfügbar\n\nDie Wohnung wird zum 01.01.2027 frei. Ein Einzug ist nach Absprache auch bereits einige Tage früher möglich.\n\nDie Wohnung wird ausschließlich mit Übernahme der vorhandenen Möbel vermietet. Dazu gehören ein Boxspringbett (1,20 m breit), ein Kleiderschrank, zwei Kommoden sowie eine kleine Kommode, ein Schuhschrank und ein Waschbeckenunterschrank.\n\nDie Möbel befinden sich in einem sehr guten und gepflegten Zustand. Die Schränke und Kommoden wurden vor drei Jahren neu bei IKEA gekauft. Eine Einbauküche ist ebenfalls vorhanden.\n\nDie Ablöse für die Möbel beträgt insgesamt 850 €. Der Esstisch mit Stühlen kann bei Interesse zusätzlich übernommen werden, ist aber keine Voraussetzung.\n\nDie vorhandenen Möbel sind auf den Bildern zu sehen.\n\nBei Interesse oder Fragen freue ich mich über eine Nachricht!",
-  "features": [
-   "Möbliert/Teilmöbliert",
-   "Terrasse",
-   "Einbauküche",
-   "Neubau",
-   "Aufzug",
-   "Keller",
-   "Garten/-mitnutzung"
-  ],
-  "images": [
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/db/dbfb92dd-05c4-4af7-9641-9d7b050bfe6b?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c8/c8f53d0f-b5bd-466a-b5b4-f1b300bb2cee?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/01/018ac475-2061-4b68-9aa2-3f9925ec3758?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7a/7a727940-535a-4787-907a-82ddd389ca04?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2f/2f3a8a6f-56ae-4cde-9cde-23cedf24c8cd?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/34/34af5137-3645-4388-8b48-c85c8e49cac8?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/48/48d33da2-d8a2-4bba-a0bd-f4838b0a8353?rule=$_59.JPG"
-  ],
-  "score": 47,
-  "rating": "Mäßig",
-  "breakdown": {
-   "location": 22.6,
-   "size": 12.5,
-   "price": 5.9,
-   "parking": 0.0,
-   "extras": 10,
-   "penalty": -4.0
-  },
-  "pros": [
-   "Einbauküche",
-   "Balkon/Terrasse",
-   "Keller/Abstellraum"
-  ],
-  "cons": [
-   "Kein Parkplatz erwähnt",
-   "Möbliert – deine eigenen Möbel müssten woanders hin",
-   "Ablöse verlangt"
-  ],
-  "distance_km": 2.2,
-  "bike_minutes": 12,
-  "parking": "Kein Parkplatz erwähnt",
-  "ai_review": null,
-  "first_seen": "2026-12-01T22:37:08+00:00",
-  "last_seen": "2026-12-24T11:28:10+00:00",
-  "notified_at": "2026-12-12T08:15:31+00:00",
-  "active": true,
-  "duplicate_of": null
- },
- {
   "id": "ka:3601622973",
   "source": "kleinanzeigen",
   "url": "https://www.kleinanzeigen.de/s-anzeige/wohnung-regensburg-untermiete/3601622973-203-7656",
@@ -1687,7 +1617,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-05T13:19:04+00:00",
-  "last_seen": "2026-12-24T11:28:10+00:00",
+  "last_seen": "2026-12-24T17:15:26+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
