@@ -52,7 +52,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-15T07:38:45+00:00",
-  "last_seen": "2026-12-23T21:22:05+00:00",
+  "last_seen": "2026-12-24T11:28:10+00:00",
   "notified_at": "2026-12-15T07:39:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -182,7 +182,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-17T16:31:19+00:00",
-  "last_seen": "2026-12-23T21:22:05+00:00",
+  "last_seen": "2026-12-24T11:28:10+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": "ka:3600273419"
@@ -248,7 +248,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-23T14:37:16+00:00",
-  "last_seen": "2026-12-23T21:22:05+00:00",
+  "last_seen": "2026-12-24T11:28:10+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -315,7 +315,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-23T21:22:05+00:00",
+  "last_seen": "2026-12-24T11:28:10+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -385,7 +385,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-22T12:34:43+00:00",
-  "last_seen": "2026-12-23T21:22:05+00:00",
+  "last_seen": "2026-12-24T11:28:10+00:00",
   "notified_at": "2026-11-22T12:35:23+00:00",
   "active": true,
   "duplicate_of": null
@@ -451,7 +451,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-12-14T20:51:41+00:00",
-  "last_seen": "2026-12-23T21:22:05+00:00",
+  "last_seen": "2026-12-24T11:28:10+00:00",
   "notified_at": "2026-12-15T07:39:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -521,7 +521,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-22T17:32:47+00:00",
-  "last_seen": "2026-12-23T21:22:05+00:00",
+  "last_seen": "2026-12-24T11:28:10+00:00",
   "notified_at": "2026-12-23T11:28:36+00:00",
   "active": true,
   "duplicate_of": null
@@ -587,7 +587,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-21T11:48:00+00:00",
-  "last_seen": "2026-12-23T21:22:05+00:00",
+  "last_seen": "2026-12-24T11:28:10+00:00",
   "notified_at": "2026-12-21T11:48:22+00:00",
   "active": true,
   "duplicate_of": null
@@ -652,7 +652,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-14T01:53:45+00:00",
-  "last_seen": "2026-12-23T21:22:05+00:00",
+  "last_seen": "2026-12-24T11:28:10+00:00",
   "notified_at": "2026-12-23T11:28:36+00:00",
   "active": true,
   "duplicate_of": null
@@ -723,74 +723,8 @@
   "parking": "Kein Parkplatz",
   "ai_review": null,
   "first_seen": "2026-12-23T17:15:08+00:00",
-  "last_seen": "2026-12-23T21:22:05+00:00",
-  "notified_at": null,
-  "active": true,
-  "duplicate_of": null
- },
- {
-  "id": "ka:3604545185",
-  "source": "kleinanzeigen",
-  "url": "https://www.kleinanzeigen.de/s-anzeige/charmante-1-zimmer-wohnung-mit-terrasse-am-regen/3604545185-203-7657",
-  "title": "Charmante 1-Zimmer Wohnung mit Terrasse am Regen",
-  "kind": "1-Zimmer-Wohnung",
-  "rent_warm": 500.0,
-  "rent_cold": 500.0,
-  "utilities": 70.0,
-  "rent_estimated": false,
-  "deposit": 1200.0,
-  "area_m2": 29.5,
-  "rooms": 1.0,
-  "address": "93059 Regensburg",
-  "zip_code": "93059",
-  "district": "Stadtamhof / Steinweg / Weichs",
-  "lat": 49.03378637241111,
-  "lon": 12.101736281309172,
-  "available_from": "Januar 2026",
-  "available_until": null,
-  "is_swap": false,
-  "description": "Die gemütliche und gepflegte 1-Zimmer-Wohnung bietet auf ca. 29,5 m² ein schönes Zuhause in ruhiger und attraktiver Lage in Rheinhausen.\n\nDie Wohnung verfügt über einen Wohn- und Schlafbereich, eine separate Küche sowie ein Badezimmer mit Badewanne. Zusätzlich gibt es eine praktische kleine Abstellkammer im Flur, die viel Platz für Haushaltsgegenstände und weitere persönliche Dinge bietet.\n\nEin besonderes Highlight ist die Terrasse mit kleinem Grünbereich und direktem Blick auf den Regen – perfekt zum Entspannen und Genießen der schönen Umgebung.\n\nLage und Umgebung:\n\nDie Wohnung befindet sich in einer schönen, ruhigen Wohngegend mit einer angenehmen Nachbarschaft, in der sowohl jüngere als auch ältere Menschen und Familien leben. Die Umgebung bietet eine entspannte Wohnatmosphäre und lädt zu Spaziergängen am Regen ein.\n\nEine Bushaltestelle der Linie 3 befindet sich nur etwa eine Gehminute entfernt. Einkaufsmöglichkeiten wie Netto sind in ca. 10 Gehminuten und das Alex-Center in ca. 15 Gehminuten erreichbar.\n\nVorausgesetzt wird ein regelmäßiges eigenes Einkommen sowie ein positiver SCHUFA-Nachweis. Studierende sind ebenfalls willkommen, sofern eine Bürgschaft (z. B. durch die Eltern) vorgelegt werden kann.",
-  "features": [
-   "Terrasse",
-   "Einbauküche",
-   "Badewanne",
-   "Stufenloser Zugang",
-   "Haustiere erlaubt"
-  ],
-  "images": [
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cc/cc9550ec-2eb5-4425-90c6-678f64820b71?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/09/09c58746-2e40-417a-a111-1d963105a781?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/64/64ae163f-d255-4810-852d-a727717c67b1?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3c/3cb991af-6635-44c7-a640-04b7b8b90c0b?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/db/db225467-0863-48a9-be2e-79715109c6b3?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7a/7ad3224d-36a4-47ed-94e9-080589992312?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/61/61ffd37f-9d6c-49f7-9664-65b841fde9cb?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3f/3f443f2b-5ca8-4163-839a-b572ee7c9148?rule=$_59.JPG"
-  ],
-  "score": 62,
-  "rating": "Okay",
-  "breakdown": {
-   "location": 25.7,
-   "size": 15.9,
-   "price": 10.0,
-   "parking": 0.0,
-   "extras": 10,
-   "penalty": 0.0
-  },
-  "pros": [
-   "Einbauküche",
-   "Balkon/Terrasse"
-  ],
-  "cons": [
-   "Kein Parkplatz erwähnt"
-  ],
-  "distance_km": 1.7,
-  "bike_minutes": 9,
-  "parking": "Kein Parkplatz erwähnt",
-  "ai_review": null,
-  "first_seen": "2026-12-20T20:08:31+00:00",
-  "last_seen": "2026-12-21T23:04:24+00:00",
-  "notified_at": "2026-12-21T11:48:22+00:00",
+  "last_seen": "2026-12-24T11:28:10+00:00",
+  "notified_at": "2026-12-24T11:28:40+00:00",
   "active": true,
   "duplicate_of": null
  },
@@ -849,7 +783,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-11-22T17:48:56+00:00",
-  "last_seen": "2026-12-23T11:28:07+00:00",
+  "last_seen": "2026-12-24T11:28:10+00:00",
   "notified_at": "2026-11-23T14:38:10+00:00",
   "active": true,
   "duplicate_of": null
@@ -913,74 +847,6 @@
   "duplicate_of": null
  },
  {
-  "id": "ka:3594193401",
-  "source": "kleinanzeigen",
-  "url": "https://www.kleinanzeigen.de/s-anzeige/nachmieter-gesucht-26-m-wohnung-in-regensburg-ab-sofort-frei/3594193401-203-7654",
-  "title": "Nachmieter gesucht: 26 m² Wohnung in Regensburg, ab sofort frei",
-  "kind": "1-Zimmer-Wohnung",
-  "rent_warm": 435.0,
-  "rent_cold": 335.0,
-  "utilities": 100.0,
-  "rent_estimated": false,
-  "deposit": 1005.0,
-  "area_m2": 26.0,
-  "rooms": 1.0,
-  "address": "93051 Regensburg",
-  "zip_code": "93051",
-  "district": "Kumpfmühl / Ziegetsdorf / Neuprüll",
-  "lat": 49.001153536020674,
-  "lon": 12.081721379449277,
-  "available_from": "Dezember 2026",
-  "available_until": null,
-  "is_swap": false,
-  "description": "Ich suche einen Nachmieter für meine 1-Zimmer-Wohnung in Regensburg.\nDie Wohnung liegt im Erdgeschoss und hat 26 Quadratmeter Küche, Bad und Flur. Die Wohnung liegt in der Nähe der Universität.\n• Kaltmiete: 335 €\n• Warmmiete: 435 €\n• Kaution: 1.005 € (drei Kaltmieten)\n• Frei ab: sofort\nBesichtigung nach Absprache möglich. Die Wohnung wird über die Genossenschaft vergeben, daher ist deren Zustimmung nötig. Wir bitten um einen Nachweis über ein festes Einkommen. Bei Interesse schreiben Sie mir gern eine Nachricht mit ein paar Zeilen zu Ihrer Person.",
-  "features": [
-   "Stufenloser Zugang",
-   "Keller"
-  ],
-  "images": [
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ae/aed15605-c04c-43a3-82de-979262cb6840?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/29/298a9b78-8f9e-4ec3-84e3-0caf7103b17a?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5a/5a2bbc14-3989-47d0-a423-381f40c5666e?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5d/5d4c7a5b-3014-42a2-a5c5-bb2c4f8a5fdc?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/cf/cfeb2429-cc54-420d-945a-90e0009d4d79?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/79/79491907-9c99-4c21-a17e-f1752168cc38?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f5/f5cd29a1-3bad-4150-a579-5ba9984d3b24?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/9d/9d12d835-0b66-4de1-8ee7-7853379e37e8?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1b/1b85f4ec-d868-41dc-ac23-6725dd1f1252?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/04/042dea53-997b-4ef7-b824-27333784b51c?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/31/3141282a-ccb7-4e94-a647-76f355f3584d?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/23/23bf4cbc-0cfa-4512-b273-20468e22d466?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8c/8c5812ec-7fb1-4bc0-b2ef-c7bbd16d2b2a?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5f/5fa3feae-0a8e-42b9-966e-5dc9f0e42969?rule=$_59.JPG"
-  ],
-  "score": 56,
-  "rating": "Okay",
-  "breakdown": {
-   "location": 22.6,
-   "size": 13.8,
-   "price": 14.1,
-   "parking": 0.0,
-   "extras": 6.0,
-   "penalty": 0.0
-  },
-  "pros": [
-   "Keller/Abstellraum"
-  ],
-  "cons": [
-   "Kein Parkplatz erwähnt"
-  ],
-  "distance_km": 2.2,
-  "bike_minutes": 12,
-  "parking": "Kein Parkplatz erwähnt",
-  "ai_review": null,
-  "first_seen": "2026-12-08T21:56:08+00:00",
-  "last_seen": "2026-12-17T10:57:30+00:00",
-  "notified_at": "2026-12-09T17:55:00+00:00",
-  "active": true,
-  "duplicate_of": null
- },
- {
   "id": "ka:3600324251",
   "source": "kleinanzeigen",
   "url": "https://www.kleinanzeigen.de/s-anzeige/studentenapartment-ab-1-2-27-zu-vermieten/3600324251-203-7659",
@@ -1036,7 +902,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-23T21:22:05+00:00",
+  "last_seen": "2026-12-24T11:28:10+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1097,7 +963,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-16T19:54:58+00:00",
-  "last_seen": "2026-12-23T21:22:05+00:00",
+  "last_seen": "2026-12-24T11:28:10+00:00",
   "notified_at": "2026-12-17T10:57:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1163,7 +1029,7 @@
   "parking": "Kein Parkplatz",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-23T21:22:05+00:00",
+  "last_seen": "2026-12-24T11:28:10+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1225,7 +1091,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-17T20:36:33+00:00",
-  "last_seen": "2026-12-23T21:22:05+00:00",
+  "last_seen": "2026-12-24T11:28:10+00:00",
   "notified_at": "2026-12-18T10:32:51+00:00",
   "active": true,
   "duplicate_of": null
@@ -1295,7 +1161,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-23T21:22:05+00:00",
+  "last_seen": "2026-12-24T11:28:10+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -1356,7 +1222,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-17T20:36:33+00:00",
-  "last_seen": "2026-12-23T21:22:05+00:00",
+  "last_seen": "2026-12-24T11:28:10+00:00",
   "notified_at": "2026-12-18T10:32:51+00:00",
   "active": true,
   "duplicate_of": null
@@ -1548,7 +1414,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-12-16T07:42:56+00:00",
-  "last_seen": "2026-12-23T21:22:05+00:00",
+  "last_seen": "2026-12-24T11:28:10+00:00",
   "notified_at": "2026-12-17T10:57:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1618,7 +1484,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-01T22:37:08+00:00",
-  "last_seen": "2026-12-23T21:22:05+00:00",
+  "last_seen": "2026-12-24T11:28:10+00:00",
   "notified_at": "2026-12-12T08:15:31+00:00",
   "active": true,
   "duplicate_of": null
@@ -1758,7 +1624,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-21T23:04:24+00:00",
-  "last_seen": "2026-12-23T21:22:05+00:00",
+  "last_seen": "2026-12-24T11:28:10+00:00",
   "notified_at": "2026-12-22T11:36:12+00:00",
   "active": true,
   "duplicate_of": null
@@ -1821,7 +1687,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-05T13:19:04+00:00",
-  "last_seen": "2026-12-23T21:22:05+00:00",
+  "last_seen": "2026-12-24T11:28:10+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
