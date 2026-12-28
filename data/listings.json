@@ -58,6 +58,63 @@
   "duplicate_of": null
  },
  {
+  "id": "ka:3609691328",
+  "source": "kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/nachmieter-gesucht-unisono-studentenapartment-mit-stellplatz/3609691328-203-7656",
+  "title": "Nachmieter gesucht – UniSono Studentenapartment mit Stellplatz",
+  "kind": "1-Zimmer-Wohnung",
+  "rent_warm": 520.0,
+  "rent_cold": 380.0,
+  "utilities": 140.0,
+  "rent_estimated": false,
+  "deposit": 1140.0,
+  "area_m2": 27.0,
+  "rooms": 1.0,
+  "address": "Galgenbergstraße 12, 93053 Regensburg",
+  "zip_code": "93053",
+  "district": "Galgenberg / Kasernenviertel / Uni",
+  "lat": 49.0079918,
+  "lon": 12.1002029,
+  "available_from": "Januar 2027",
+  "available_until": null,
+  "is_swap": false,
+  "description": "Ich suche eine Person für mein 1-Zimmer-Apartment im UniSono in der Galgenbergstraße 12/12a, 93053 Regensburg. Es liegt im Erdgeschoss, hat eine Pantryküche und eine Terrasse. Ca. 27 m² nach eigener Schätzung inklusive anteiliger Terrasse, noch nicht von der Verwaltung bestätigt. Die OTH liegt an derselben Straße, die Uni südlich davon.\n\nGewünschter Einzug ab 15.01.2027, vorbehaltlich der schriftlichen Zustimmung der Hausverwaltung Riebeling.\n\nAlle Preisangaben zur Miete und Kaution beziehen sich auf meinen bisherigen Vertrag von 2023. Die neuen Konditionen und die Übernahme des Stellplatzes muss Riebeling noch bestätigen. Bisher waren es 380 € Kaltmiete und 140 € Nebenkostenvorauszahlung inklusive Internetflatrate, zusammen 520 € pro Monat. Mit Stellplatz Nr. 47 für 50 € monatlich waren es insgesamt 570 €. Bisherige Kaution 1.140 €.\n\nBett, Kleiderschrank, Schreibtisch und zwei Kommoden würde ich gerne für zusammen 100 € VB abgeben. Die Übernahme ist freiwillig und wird separat vereinbart. Riebeling entscheidet unabhängig davon über die Vergabe.\n\nFotos und ein Video-Rundgang folgen ab dem 03.01.2027. So kannst du dir die Wohnung zunächst von zu Hause aus ansehen.\n\nSchreib mir bitte kurz, was du studierst oder welche Ausbildung du machst, wann du einziehen möchtest und ob du Interesse an Stellplatz und Möbeln hast. Bitte keine persönlichen Nachweise mitschicken.",
+  "features": [
+   "Terrasse",
+   "Einbauküche",
+   "Garage/Stellplatz"
+  ],
+  "images": [],
+  "score": 81,
+  "rating": "Top",
+  "breakdown": {
+   "location": 28.7,
+   "size": 14.4,
+   "price": 8.7,
+   "parking": 20.0,
+   "extras": 10,
+   "penalty": -1.0
+  },
+  "pros": [
+   "Sehr zentral",
+   "Eigener Stellplatz",
+   "Einbauküche",
+   "Balkon/Terrasse"
+  ],
+  "cons": [
+   "Keine Fotos"
+  ],
+  "distance_km": 1.2,
+  "bike_minutes": 6,
+  "parking": "Eigener Stellplatz",
+  "ai_review": null,
+  "first_seen": "2026-12-28T20:48:28+00:00",
+  "last_seen": "2026-12-28T20:48:28+00:00",
+  "notified_at": "2026-12-28T20:49:01+00:00",
+  "active": true,
+  "duplicate_of": null
+ },
+ {
   "id": "wg:14501650",
   "source": "wg-gesucht",
   "url": "https://www.wg-gesucht.de/1-zimmer-wohnungen-in-Regensburg-Innenstadt.14501650.html",
@@ -115,7 +172,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-17T16:31:19+00:00",
-  "last_seen": "2026-12-28T13:04:47+00:00",
+  "last_seen": "2026-12-28T20:48:28+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": "ka:3600273419"
@@ -248,7 +305,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-28T13:04:47+00:00",
+  "last_seen": "2026-12-28T20:48:28+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -318,8 +375,77 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-22T12:34:43+00:00",
-  "last_seen": "2026-12-28T13:04:47+00:00",
+  "last_seen": "2026-12-28T20:48:28+00:00",
   "notified_at": "2026-11-22T12:35:23+00:00",
+  "active": true,
+  "duplicate_of": null
+ },
+ {
+  "id": "ka:3609967622",
+  "source": "kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/moebliertes-1-zimmer-apartment-mit-tg-uni-naehe/3609967622-203-7656",
+  "title": "Möbliertes 1-Zimmer-Apartment mit TG | Uni-Nähe",
+  "kind": "1-Zimmer-Wohnung",
+  "rent_warm": 590.0,
+  "rent_cold": 590.0,
+  "utilities": 100.0,
+  "rent_estimated": false,
+  "deposit": 1200.0,
+  "area_m2": 23.0,
+  "rooms": 1.0,
+  "address": "Heimbergstraße 1, 93053 Regensburg",
+  "zip_code": "93053",
+  "district": "Galgenberg / Kasernenviertel / Uni",
+  "lat": 49.0067244,
+  "lon": 12.0998081,
+  "available_from": "März 2027",
+  "available_until": null,
+  "is_swap": false,
+  "description": "Ab dem 01.03.2027 steht ein gemütliches, vollmöbliertes 1-Zimmer-Apartment im beliebten Regensburger Stadtteil Galgenberg zur Verfügung.\n\nDie Wohnung befindet sich in unmittelbarer Nähe zur Universität Regensburg und eignet sich hervorragend für Studierende, Berufseinsteiger und Pendler.\n\nDank der vollständigen Möblierung ist ein unkomplizierter Einzug ohne größere Anschaffungen möglich.\n\nAusstattung:\n\n* Ca. 23 m² Wohnfläche\n* Gemütliche Dachgeschosswohnung\n* Bett, Nachttisch und Kleiderschrank mit Spiegel\n* Kommode und Fernseher\n* Esstisch mit zwei Stühlen\n* Einbauküche mit Kochfeld und Kühlschrank\n* Geschirr, Besteck, Töpfe und Pfannen\n* Laminatboden\n* 2025 renoviertes Badezimmer mit Dusche, WC und Waschbecken\n* Duplex-Tiefgaragenstellplatz inklusive\n\nLage:\n\nHeimbergstraße 1, 93053 Regensburg (Galgenberg).\n\nDie Universität Regensburg, Einkaufsmöglichkeiten und öffentliche Verkehrsmittel befinden sich in unmittelbarer Umgebung.\n\nMietkonditionen:\n\n* Kaltmiete: 490 € inklusive Möblierung und Tiefgaragenstellplatz\n* Nebenkostenvorauszahlung: 125 €\n* Monatliche Gesamtmiete: 615 €\n* Verfügbar ab: 01.03.2027\n* Vermietung direkt vom Eigentümer, provisionsfrei\n\nDas Apartment wird ausschließlich zusammen mit dem Tiefgaragenstellplatz vermietet.\n\nBei Interesse freue ich mich über eine kurze persönliche Vorstellung mit Angaben zur aktuellen beruflichen Tätigkeit bzw. zum Studium.\n\nBesichtigungen sind nach Vereinbarung im Januar möglich.",
+  "features": [
+   "Möbliert/Teilmöbliert",
+   "Einbauküche",
+   "Garage/Stellplatz",
+   "Haustiere erlaubt"
+  ],
+  "images": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/4d/4dc15842-6207-4655-afca-5e0349668f62?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8c/8cb50d6e-7732-4e41-86be-5c300f2cb162?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/3a/3abb33bb-b584-48dd-a583-85be9fc28582?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/90/90e5b9b6-df4e-4232-b61b-6de817f94745?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/de/deb9c587-155e-49a4-b923-b9649fc8c9b8?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ec/ec93264f-f480-4c7f-9f33-d668a5f39d6f?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d2/d23774de-630c-4367-b5e7-4a5bf5ebfe3f?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/1e/1e572acd-24bb-4e6f-839b-60abe3a5fe4c?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/db/db76866c-e5d1-43d2-ad3a-43d86cb09012?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/72/729b370e-0e80-4ac1-a908-22386c986d6c?rule=$_59.JPG"
+  ],
+  "score": 67,
+  "rating": "Gut",
+  "breakdown": {
+   "location": 27.9,
+   "size": 9.4,
+   "price": 4.4,
+   "parking": 20.0,
+   "extras": 8.0,
+   "penalty": -3.0
+  },
+  "pros": [
+   "Sehr zentral",
+   "Eigener Stellplatz",
+   "Einbauküche"
+  ],
+  "cons": [
+   "Eng – deine Möbel passen nur knapp",
+   "Möbliert – deine eigenen Möbel müssten woanders hin"
+  ],
+  "distance_km": 1.4,
+  "bike_minutes": 7,
+  "parking": "Eigener Stellplatz",
+  "ai_review": null,
+  "first_seen": "2026-12-28T20:48:28+00:00",
+  "last_seen": "2026-12-28T20:48:28+00:00",
+  "notified_at": null,
   "active": true,
   "duplicate_of": null
  },
@@ -384,7 +510,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-12-14T20:51:41+00:00",
-  "last_seen": "2026-12-28T13:04:47+00:00",
+  "last_seen": "2026-12-28T20:48:28+00:00",
   "notified_at": "2026-12-15T07:39:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -454,7 +580,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-22T17:32:47+00:00",
-  "last_seen": "2026-12-28T13:04:47+00:00",
+  "last_seen": "2026-12-28T20:48:28+00:00",
   "notified_at": "2026-12-23T11:28:36+00:00",
   "active": true,
   "duplicate_of": null
@@ -520,7 +646,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-21T11:48:00+00:00",
-  "last_seen": "2026-12-28T13:04:47+00:00",
+  "last_seen": "2026-12-28T20:48:28+00:00",
   "notified_at": "2026-12-21T11:48:22+00:00",
   "active": true,
   "duplicate_of": null
@@ -699,7 +825,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-28T13:04:47+00:00",
+  "last_seen": "2026-12-28T20:48:28+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -760,7 +886,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-16T19:54:58+00:00",
-  "last_seen": "2026-12-28T13:04:47+00:00",
+  "last_seen": "2026-12-28T20:48:28+00:00",
   "notified_at": "2026-12-17T10:57:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -826,7 +952,7 @@
   "parking": "Kein Parkplatz",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-28T13:04:47+00:00",
+  "last_seen": "2026-12-28T20:48:28+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -896,7 +1022,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-28T13:04:47+00:00",
+  "last_seen": "2026-12-28T20:48:28+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -957,7 +1083,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-17T20:36:33+00:00",
-  "last_seen": "2026-12-28T13:04:47+00:00",
+  "last_seen": "2026-12-28T20:48:28+00:00",
   "notified_at": "2026-12-18T10:32:51+00:00",
   "active": true,
   "duplicate_of": null
@@ -1032,7 +1158,7 @@
   "parking": "Kein Parkplatz",
   "ai_review": null,
   "first_seen": "2026-12-27T20:42:49+00:00",
-  "last_seen": "2026-12-28T13:04:47+00:00",
+  "last_seen": "2026-12-28T20:48:28+00:00",
   "notified_at": "2026-12-28T13:05:19+00:00",
   "active": true,
   "duplicate_of": null
@@ -1085,7 +1211,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-27T20:42:49+00:00",
-  "last_seen": "2026-12-28T13:04:47+00:00",
+  "last_seen": "2026-12-28T20:48:28+00:00",
   "notified_at": "2026-12-28T13:05:19+00:00",
   "active": true,
   "duplicate_of": null
@@ -1150,7 +1276,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-28T13:04:47+00:00",
-  "last_seen": "2026-12-28T13:04:47+00:00",
+  "last_seen": "2026-12-28T20:48:28+00:00",
   "notified_at": "2026-12-28T13:05:19+00:00",
   "active": true,
   "duplicate_of": null
@@ -1214,74 +1340,6 @@
   "duplicate_of": null
  },
  {
-  "id": "wg:14515756",
-  "source": "wg-gesucht",
-  "url": "https://www.wg-gesucht.de/1-zimmer-wohnungen-in-Regensburg-Kumpfmuehl-Ziegetsdorf.14515756.html",
-  "title": "Gemütliche Einzelzimmerwohnung mit separater Küche und Schlafzimmer",
-  "kind": "Wohnung",
-  "rent_warm": 480.0,
-  "rent_cold": 480.0,
-  "utilities": null,
-  "rent_estimated": false,
-  "deposit": 1200.0,
-  "area_m2": 23.0,
-  "rooms": null,
-  "address": "Merkurstraße 31 93051 Regensburg Kumpfmühl-Ziegetsdorf",
-  "zip_code": "93051",
-  "district": "Kumpfmühl-Ziegetsdorf",
-  "lat": 48.991731,
-  "lon": 12.067872,
-  "available_from": "2027-02-01",
-  "available_until": null,
-  "is_swap": false,
-  "description": "23 m2 Einzelzimmerwohnung mit separatem Schlafbereich und Küche, beide durch eine Tür voneinander getrennt. Die Wohnung ist komplett neu möbliert und ausgestattet.\nDie gesamte Einrichtung bleibt in der Wohnung:\nBett\nKleiderschrank\nKommode\nVoll ausgestattete Küche\nStaubsauger\n\nIn Ziegetsdorf, ca. 4 Minuten zu Fuß von den Buslinien 7, 8 und 16 entfernt. Der Hauptbahnhof ist in ca. 14 Minuten erreichbar.",
-  "features": [
-   "1. OG",
-   "möbliert",
-   "Eigene Küche",
-   "Eigenes Bad, Dusche",
-   "Parkett",
-   "4 Minuten zu Fuß entfernt",
-   "Balkon"
-  ],
-  "images": [
-   "https://img.wg-gesucht.de/media/up/2026/51/1523b24f871e0a0a5e6266f4470b76ec5fbf1db73738ff0501cfa4f49ed3b641_20808179788151541895665.large.JPEG",
-   "https://img.wg-gesucht.de/media/up/2026/51/cd43aa3aceb6f1e4722d0942507696a4d2d7c3642b1e63c615182c52b6fe6911_20808179788151645077136.large.JPEG",
-   "https://img.wg-gesucht.de/media/up/2026/51/6a51a7e79c38e46f230608805ce8ac80e074123a6bb4e71db2af50eee5ad5b40_20808179788151729752248.large.JPEG",
-   "https://img.wg-gesucht.de/media/up/2026/51/f6ec74e07e92a0c3874465e740eb8044f36b29df1a6ab24f447bb28d7f6c66f8_20808179788151812974761.large.JPEG",
-   "https://img.wg-gesucht.de/media/up/2026/51/fab9839abcac4216f71efa54ab1d89a9330557a4fcbee179a06b623ff6ed1f94_20808179788151905537425.large.JPEG"
-  ],
-  "score": 42,
-  "rating": "Mäßig",
-  "breakdown": {
-   "location": 14.0,
-   "size": 9.4,
-   "price": 11.2,
-   "parking": 0.0,
-   "extras": 10,
-   "penalty": -3.0
-  },
-  "pros": [
-   "Einbauküche",
-   "Balkon/Terrasse"
-  ],
-  "cons": [
-   "3.7 km bis zur Altstadt",
-   "Eng – deine Möbel passen nur knapp",
-   "Kein Parkplatz erwähnt",
-   "Möbliert – deine eigenen Möbel müssten woanders hin"
-  ],
-  "distance_km": 3.7,
-  "bike_minutes": 19,
-  "parking": "Kein Parkplatz erwähnt",
-  "ai_review": null,
-  "first_seen": "2026-12-21T23:04:24+00:00",
-  "last_seen": "2026-12-28T13:04:47+00:00",
-  "notified_at": "2026-12-22T11:36:12+00:00",
-  "active": true,
-  "duplicate_of": null
- },
- {
   "id": "ka:3590591905",
   "source": "kleinanzeigen",
   "url": "https://www.kleinanzeigen.de/s-anzeige/untermiete-1-zimmer-wohnung/3590591905-203-7656",
@@ -1339,7 +1397,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-05T13:19:04+00:00",
-  "last_seen": "2026-12-28T13:04:47+00:00",
+  "last_seen": "2026-12-28T20:48:28+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
@@ -1402,7 +1460,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-28T13:04:47+00:00",
-  "last_seen": "2026-12-28T13:04:47+00:00",
+  "last_seen": "2026-12-28T20:48:28+00:00",
   "notified_at": "2026-12-28T13:05:19+00:00",
   "active": true,
   "duplicate_of": null
@@ -1467,7 +1525,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-26T16:21:32+00:00",
-  "last_seen": "2026-12-28T13:04:47+00:00",
+  "last_seen": "2026-12-28T20:48:28+00:00",
   "notified_at": "2026-12-27T11:09:36+00:00",
   "active": true,
   "duplicate_of": null
