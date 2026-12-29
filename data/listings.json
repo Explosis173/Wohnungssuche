@@ -109,7 +109,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-28T20:48:28+00:00",
-  "last_seen": "2026-12-29T17:58:22+00:00",
+  "last_seen": "2026-12-29T22:15:03+00:00",
   "notified_at": "2026-12-28T20:49:01+00:00",
   "active": true,
   "duplicate_of": null
@@ -172,10 +172,90 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-17T16:31:19+00:00",
-  "last_seen": "2026-12-29T17:58:22+00:00",
+  "last_seen": "2026-12-29T22:15:03+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": "ka:3600273419"
+ },
+ {
+  "id": "ka:3610980439",
+  "source": "kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/helle-1zi-wohnung/3610980439-203-7653",
+  "title": "Helle 1Zi Wohnung",
+  "kind": "1-Zimmer-Wohnung",
+  "rent_warm": 570.0,
+  "rent_cold": 570.0,
+  "utilities": 150.0,
+  "rent_estimated": false,
+  "deposit": 1260.0,
+  "area_m2": 40.0,
+  "rooms": 1.0,
+  "address": "Lechstraße 40, 93057 Regensburg",
+  "zip_code": "93057",
+  "district": "Regensburg-Nord / Reinhausen / Sallern",
+  "lat": 49.0332889,
+  "lon": 12.1241383,
+  "available_from": "Januar 2027",
+  "available_until": null,
+  "is_swap": false,
+  "description": "Helle 1-Zimmer-Wohnung mit separater Küche und riesigem 7-Meter-Balkon – vollständig möbliert und sofort verfügbar!\n\nWir bieten eine schöne, ca. 40 m² große 1-Zimmer-Wohnung zur Vermietung an.\n\nDie Wohnung verfügt über einen separaten Küchenbereich, ein eigenes Badezimmer sowie einen außergewöhnlich großen, ca. 7 Meter langen Balkon, der zusätzlichen Wohnkomfort bietet.\n\nDie Wohnung wird vollständig möbliert und ausgestattet übergeben. Die vorhandene Einrichtung und Ausstattung soll gegen eine einmalige Ablöse von 1.000 € übernommen werden.\n\nZur Ausstattung gehören:\n\nFlur:\n\n* Garderobenschrank\n* Garderobe / Kleiderhaken\n* Schuhschrank\n\nBadezimmer:\n\n* Eckregale\n* Duschvorhangstange inklusive Duschvorhang\n\nKüche:\n\n* Vollständig eingerichtete und möblierte Küche\n\nWohn- und Schlafbereich:\n\n* Kleiderschrank\n* Bett\n* Esstisch mit 4 Stühlen\n* Kühlschrank (knapp 1 Jahr alt)\n* Wandmontierter Fernseher (knapp 1 Jahr alt)\n* Mikrowelle (knapp 1 Jahr alt)\n* Vorhänge\n* Dekorative Wandregale\n* An den Fenstern montierte Sonnenschutzvorrichtungen\n\nBalkon:\n\n* Gemütliche Sitzgruppe\n* Grüner Outdoor-Teppich\n\nMietkonditionen:\n\n* Kaltmiete: 420 €\n* Nebenkosten: 150 € (können sich gegebenenfalls ändern)\n* Kaution: 1.260 € (kann sich bei einer Mieterhöhung durch den Eigentümer entsprechend ändern)\n* Einmalige Möbelablöse: 1.000 €\n\nVoraussetzungen für die Anmietung:\n\nDer Vermieter setzt eine positive SCHUFA-Auskunft voraus. Außerdem müssen die letzten drei Gehaltsabrechnungen vorgelegt werden.\n\nDie Wohnung ist ab sofort bezugsfrei!\n\nBei ernsthaftem Interesse und weiteren Fragen freuen wir uns über eine Nachricht.",
+  "features": [
+   "Möbliert/Teilmöbliert",
+   "Balkon",
+   "Einbauküche",
+   "Altbau",
+   "Aufzug",
+   "Keller",
+   "Garage/Stellplatz"
+  ],
+  "images": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/2b/2b183975-1723-41a5-8d81-42946e581044?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f8/f8f70e2b-dee5-4ec5-bd40-49aec02bde4d?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/04/04c140a7-4db0-46a5-a174-bd6fbd3bc65a?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/11/118498d1-55c1-4500-a524-b7ae8932857e?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f5/f534593a-d5ae-4374-ae59-67dd502c8ed8?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/59/59eb9648-1905-4384-977a-096b4ec657e6?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8e/8ef46b87-6a7e-4063-8c95-c5899ecb3816?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c1/c186a8e9-288f-42c0-a788-8387c5b7464a?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/76/76c9f394-358e-4ca4-9a4d-0a7cbdbbb930?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/b5/b5580f37-af08-483c-abb4-95b1ee0411e7?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c7/c73c004b-b082-4e89-9e3a-5e82f4b090c7?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/7c/7cc82b12-b813-4db3-a6eb-3316299d101d?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d8/d8d97f7c-882f-4768-8814-e8f584d43581?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/dd/dd154430-23e1-436d-bab6-3164fca88282?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/41/41d1f595-80ed-40c3-b7fc-4f17a30902c7?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c6/c6c8c657-4d3e-4955-9f2c-61ffba232af4?rule=$_59.JPG"
+  ],
+  "score": 75,
+  "rating": "Gut",
+  "breakdown": {
+   "location": 20.5,
+   "size": 22.5,
+   "price": 5.6,
+   "parking": 20.0,
+   "extras": 10,
+   "penalty": -4.0
+  },
+  "pros": [
+   "Genug Platz für alle Möbel",
+   "Eigener Stellplatz",
+   "Einbauküche",
+   "Balkon/Terrasse",
+   "Keller/Abstellraum"
+  ],
+  "cons": [
+   "Möbliert – deine eigenen Möbel müssten woanders hin",
+   "Ablöse verlangt"
+  ],
+  "distance_km": 2.6,
+  "bike_minutes": 13,
+  "parking": "Eigener Stellplatz",
+  "ai_review": null,
+  "first_seen": "2026-12-29T22:15:03+00:00",
+  "last_seen": "2026-12-29T22:15:03+00:00",
+  "notified_at": null,
+  "active": true,
+  "duplicate_of": null
  },
  {
   "id": "ka:3580319077",
@@ -305,7 +385,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-29T17:58:22+00:00",
+  "last_seen": "2026-12-29T22:15:03+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -375,7 +455,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-22T12:34:43+00:00",
-  "last_seen": "2026-12-29T17:58:22+00:00",
+  "last_seen": "2026-12-29T22:15:03+00:00",
   "notified_at": "2026-11-22T12:35:23+00:00",
   "active": true,
   "duplicate_of": null
@@ -442,7 +522,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-12-29T17:58:22+00:00",
-  "last_seen": "2026-12-29T17:58:22+00:00",
+  "last_seen": "2026-12-29T22:15:03+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": null
@@ -511,7 +591,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-28T20:48:28+00:00",
-  "last_seen": "2026-12-29T17:58:22+00:00",
+  "last_seen": "2026-12-29T22:15:03+00:00",
   "notified_at": "2026-12-29T12:31:38+00:00",
   "active": true,
   "duplicate_of": null
@@ -577,7 +657,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-12-14T20:51:41+00:00",
-  "last_seen": "2026-12-29T17:58:22+00:00",
+  "last_seen": "2026-12-29T22:15:03+00:00",
   "notified_at": "2026-12-15T07:39:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -647,7 +727,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-22T17:32:47+00:00",
-  "last_seen": "2026-12-29T17:58:22+00:00",
+  "last_seen": "2026-12-29T22:15:03+00:00",
   "notified_at": "2026-12-23T11:28:36+00:00",
   "active": true,
   "duplicate_of": null
@@ -713,8 +793,72 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-21T11:48:00+00:00",
-  "last_seen": "2026-12-29T17:58:22+00:00",
+  "last_seen": "2026-12-29T22:15:03+00:00",
   "notified_at": "2026-12-21T11:48:22+00:00",
+  "active": true,
+  "duplicate_of": null
+ },
+ {
+  "id": "ka:3610873449",
+  "source": "kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/frisch-renoviertes-moebliertes-1-zimmer-apartment-mit-terrasse-in/3610873449-203-7656",
+  "title": "Frisch renoviertes, möbliertes 1-Zimmer-Apartment mit Terrasse in",
+  "kind": "1-Zimmer-Wohnung",
+  "rent_warm": 570.0,
+  "rent_cold": 450.0,
+  "utilities": null,
+  "rent_estimated": false,
+  "deposit": 1350.0,
+  "area_m2": 21.0,
+  "rooms": 1.0,
+  "address": "Guerickestraße 3, 93053 Regensburg",
+  "zip_code": "93053",
+  "district": "Galgenberg / Kasernenviertel / Uni",
+  "lat": 49.0113256,
+  "lon": 12.1112576,
+  "available_from": "Januar 2026",
+  "available_until": null,
+  "is_swap": false,
+  "description": "Dieses frisch renovierte und neu möblierte 1-Zimmer-Apartment im Regensburger Kasernenviertel bietet dir auf ca. 20 m² ein modernes und gemütliches Zuhause.\n\nDie Wohnung wurde umfangreich renoviert und mit einer neuen Einbauküche, einem hochwertigen Vinylboden sowie einer modernen Möblierung ausgestattet.\n\nDie eigene Terrasse lädt zum Entspannen ein und erweitert den Wohnbereich ins Freie.\n\nDank der durchdachten Ausstattung eignet sich das Apartment ideal für Studierende, Auszubildende und Berufseinsteiger.\n\nEin eigener Kellerraum steht dir ebenfalls zur Verfügung. Ein Außenstellplatz kann für zusätzlich 50 € monatlich angemietet werden.\n\nDie Wohnung ist ab dem 01.01.2027 verfügbar.\n\n**Hinweise zur Bewerbung:**\n\nBitte füge deiner Anfrage idealerweise bereits eine kurze Selbstauskunft mit den wichtigsten Angaben zu deiner Person, deiner beruflichen Tätigkeit bzw. deinem Studium sowie deiner finanziellen Situation bei.\n\nFalls du studierst und über kein ausreichendes eigenes Einkommen verfügst, füge bei einer vorgesehenen Elternbürgschaft bitte zusätzlich eine Selbstauskunft des bürgenden Elternteils bei.\n\nIch freue mich auf deine Anfrage!",
+  "features": [
+   "Möbliert/Teilmöbliert",
+   "Terrasse"
+  ],
+  "images": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/ba/bad2c5da-a011-4143-91f8-d7d61acf40b5?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5e/5e19884e-d045-453e-ae98-9d3f0b81807b?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e0/e0f7d508-794a-4111-9487-e5664553d2cd?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/5b/5b039937-3f30-4a95-b02f-6e087bac7981?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/d8/d8917086-fe38-472d-ab49-0c6067aedb1f?rule=$_59.JPG"
+  ],
+  "score": 61,
+  "rating": "Okay",
+  "breakdown": {
+   "location": 27.9,
+   "size": 3.1,
+   "price": 5.6,
+   "parking": 17.0,
+   "extras": 10,
+   "penalty": -3.0
+  },
+  "pros": [
+   "Sehr zentral",
+   "Stellplatz (gegen Aufpreis)",
+   "Einbauküche",
+   "Balkon/Terrasse",
+   "Keller/Abstellraum"
+  ],
+  "cons": [
+   "Eng – deine Möbel passen nur knapp",
+   "Möbliert – deine eigenen Möbel müssten woanders hin"
+  ],
+  "distance_km": 1.3,
+  "bike_minutes": 7,
+  "parking": "Stellplatz (gegen Aufpreis)",
+  "ai_review": null,
+  "first_seen": "2026-12-29T22:15:03+00:00",
+  "last_seen": "2026-12-29T22:15:03+00:00",
+  "notified_at": null,
   "active": true,
   "duplicate_of": null
  },
@@ -892,7 +1036,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-29T17:58:22+00:00",
+  "last_seen": "2026-12-29T22:15:03+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -953,7 +1097,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-16T19:54:58+00:00",
-  "last_seen": "2026-12-29T17:58:22+00:00",
+  "last_seen": "2026-12-29T22:15:03+00:00",
   "notified_at": "2026-12-17T10:57:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1019,7 +1163,7 @@
   "parking": "Kein Parkplatz",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-29T17:58:22+00:00",
+  "last_seen": "2026-12-29T22:15:03+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1089,7 +1233,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-29T17:58:22+00:00",
+  "last_seen": "2026-12-29T22:15:03+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -1150,7 +1294,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-17T20:36:33+00:00",
-  "last_seen": "2026-12-29T17:58:22+00:00",
+  "last_seen": "2026-12-29T22:15:03+00:00",
   "notified_at": "2026-12-18T10:32:51+00:00",
   "active": true,
   "duplicate_of": null
@@ -1225,7 +1369,7 @@
   "parking": "Kein Parkplatz",
   "ai_review": null,
   "first_seen": "2026-12-27T20:42:49+00:00",
-  "last_seen": "2026-12-29T17:58:22+00:00",
+  "last_seen": "2026-12-29T22:15:03+00:00",
   "notified_at": "2026-12-28T13:05:19+00:00",
   "active": true,
   "duplicate_of": null
@@ -1290,7 +1434,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-28T13:04:47+00:00",
-  "last_seen": "2026-12-29T17:58:22+00:00",
+  "last_seen": "2026-12-29T22:15:03+00:00",
   "notified_at": "2026-12-28T13:05:19+00:00",
   "active": true,
   "duplicate_of": null
@@ -1411,7 +1555,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-05T13:19:04+00:00",
-  "last_seen": "2026-12-29T17:58:22+00:00",
+  "last_seen": "2026-12-29T22:15:03+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
@@ -1474,7 +1618,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-28T13:04:47+00:00",
-  "last_seen": "2026-12-29T17:58:22+00:00",
+  "last_seen": "2026-12-29T22:15:03+00:00",
   "notified_at": "2026-12-28T13:05:19+00:00",
   "active": true,
   "duplicate_of": null
@@ -1539,7 +1683,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-26T16:21:32+00:00",
-  "last_seen": "2026-12-29T17:58:22+00:00",
+  "last_seen": "2026-12-29T22:15:03+00:00",
   "notified_at": "2026-12-27T11:09:36+00:00",
   "active": true,
   "duplicate_of": null
