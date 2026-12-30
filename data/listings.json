@@ -109,7 +109,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-28T20:48:28+00:00",
-  "last_seen": "2026-12-30T21:13:12+00:00",
+  "last_seen": "2026-12-30T22:11:16+00:00",
   "notified_at": "2026-12-28T20:49:01+00:00",
   "active": true,
   "duplicate_of": null
@@ -172,7 +172,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-17T16:31:19+00:00",
-  "last_seen": "2026-12-30T21:13:12+00:00",
+  "last_seen": "2026-12-30T22:11:16+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": "ka:3600273419"
@@ -385,7 +385,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-30T21:13:12+00:00",
+  "last_seen": "2026-12-30T22:11:16+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -455,7 +455,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-22T12:34:43+00:00",
-  "last_seen": "2026-12-30T21:13:12+00:00",
+  "last_seen": "2026-12-30T22:11:16+00:00",
   "notified_at": "2026-11-22T12:35:23+00:00",
   "active": true,
   "duplicate_of": null
@@ -522,7 +522,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-12-29T17:58:22+00:00",
-  "last_seen": "2026-12-30T21:13:12+00:00",
+  "last_seen": "2026-12-30T22:11:16+00:00",
   "notified_at": "2026-12-30T11:52:37+00:00",
   "active": true,
   "duplicate_of": null
@@ -591,7 +591,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-28T20:48:28+00:00",
-  "last_seen": "2026-12-30T21:13:12+00:00",
+  "last_seen": "2026-12-30T22:11:16+00:00",
   "notified_at": "2026-12-29T12:31:38+00:00",
   "active": true,
   "duplicate_of": null
@@ -657,7 +657,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-12-14T20:51:41+00:00",
-  "last_seen": "2026-12-30T21:13:12+00:00",
+  "last_seen": "2026-12-30T22:11:16+00:00",
   "notified_at": "2026-12-15T07:39:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -727,7 +727,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-22T17:32:47+00:00",
-  "last_seen": "2026-12-30T21:13:12+00:00",
+  "last_seen": "2026-12-30T22:11:16+00:00",
   "notified_at": "2026-12-23T11:28:36+00:00",
   "active": true,
   "duplicate_of": null
@@ -793,7 +793,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-21T11:48:00+00:00",
-  "last_seen": "2026-12-30T21:13:12+00:00",
+  "last_seen": "2026-12-30T22:11:16+00:00",
   "notified_at": "2026-12-21T11:48:22+00:00",
   "active": true,
   "duplicate_of": null
@@ -857,7 +857,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-12-29T22:15:03+00:00",
-  "last_seen": "2026-12-30T21:13:12+00:00",
+  "last_seen": "2026-12-30T22:11:16+00:00",
   "notified_at": "2026-12-30T11:52:37+00:00",
   "active": true,
   "duplicate_of": null
@@ -923,64 +923,6 @@
   "duplicate_of": null
  },
  {
-  "id": "ka:3597086766",
-  "source": "kleinanzeigen",
-  "url": "https://www.kleinanzeigen.de/s-anzeige/nachmieter/3597086766-203-7658",
-  "title": "Nachmieter",
-  "kind": "1-Zimmer-Wohnung",
-  "rent_warm": 550.0,
-  "rent_cold": 550.0,
-  "utilities": 150.0,
-  "rent_estimated": false,
-  "deposit": 800.0,
-  "area_m2": 28.0,
-  "rooms": 1.0,
-  "address": "Altdorferstraße 13, 93049 Regensburg",
-  "zip_code": "93049",
-  "district": "Westenviertel / Prüfening / Königswiesen",
-  "lat": 49.0236564,
-  "lon": 12.0771443,
-  "available_from": "März 2027",
-  "available_until": null,
-  "is_swap": false,
-  "description": "Wir suchen zum 01.03.2027 einen Nachmieter / eine Nachmieterin für unsere gemütliche 1-Zimmer-Wohnung (29 m²) in Regensburg-West. Die Wohnung liegt im 4. Stock mit Aufzug, hat eine extra Küche, ein separates Bad sowie einen Balkon.\n\n• Kaltmiete: 400 €\n• Nebenkosten: 150 €\n• Warmmiete: 550 €\n• Kaution: 800 €\nAblöse (600 € VB):\n• Waschmaschine (unter 1 Jahr alt)\n• Bett inkl. Matratze\n• Schminktisch\n• Großer Teppich + kleine Teppiche\n• 2 Stühle für den Esstisch\nBei Interesse schreib mir gerne eine kurze Nachricht",
-  "features": [],
-  "images": [
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/85/8511193c-f985-45a1-95fa-ccb3a29e7867?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8f/8f7d0e1e-02ee-4838-81b4-a188f878c5cb?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/58/58f924e2-d4d1-4b00-9184-fc6cf8c9d477?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e5/e59a49fd-eb1b-4065-a469-bc476c6f5494?rule=$_59.JPG",
-   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/c2/c2d1a113-4116-4541-90c8-60aa63f744b1?rule=$_59.JPG"
-  ],
-  "score": 57,
-  "rating": "Okay",
-  "breakdown": {
-   "location": 26.9,
-   "size": 15.0,
-   "price": 6.9,
-   "parking": 0.0,
-   "extras": 9.0,
-   "penalty": -1.0
-  },
-  "pros": [
-   "Balkon/Terrasse",
-   "Waschmaschine möglich"
-  ],
-  "cons": [
-   "Kein Parkplatz erwähnt",
-   "Ablöse verlangt"
-  ],
-  "distance_km": 1.5,
-  "bike_minutes": 8,
-  "parking": "Kein Parkplatz erwähnt",
-  "ai_review": null,
-  "first_seen": "2026-12-12T19:38:46+00:00",
-  "last_seen": "2026-12-23T21:22:05+00:00",
-  "notified_at": "2026-12-13T06:28:34+00:00",
-  "active": true,
-  "duplicate_of": null
- },
- {
   "id": "ka:3600324251",
   "source": "kleinanzeigen",
   "url": "https://www.kleinanzeigen.de/s-anzeige/studentenapartment-ab-1-2-27-zu-vermieten/3600324251-203-7659",
@@ -1036,7 +978,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-30T21:13:12+00:00",
+  "last_seen": "2026-12-30T22:11:16+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1097,7 +1039,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-16T19:54:58+00:00",
-  "last_seen": "2026-12-30T21:13:12+00:00",
+  "last_seen": "2026-12-30T22:11:16+00:00",
   "notified_at": "2026-12-17T10:57:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1163,7 +1105,7 @@
   "parking": "Kein Parkplatz",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-30T21:13:12+00:00",
+  "last_seen": "2026-12-30T22:11:16+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1233,7 +1175,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-30T21:13:12+00:00",
+  "last_seen": "2026-12-30T22:11:16+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -1294,7 +1236,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-17T20:36:33+00:00",
-  "last_seen": "2026-12-30T21:13:12+00:00",
+  "last_seen": "2026-12-30T22:11:16+00:00",
   "notified_at": "2026-12-18T10:32:51+00:00",
   "active": true,
   "duplicate_of": null
@@ -1369,7 +1311,7 @@
   "parking": "Kein Parkplatz",
   "ai_review": null,
   "first_seen": "2026-12-27T20:42:49+00:00",
-  "last_seen": "2026-12-30T21:13:12+00:00",
+  "last_seen": "2026-12-30T22:11:16+00:00",
   "notified_at": "2026-12-28T13:05:19+00:00",
   "active": true,
   "duplicate_of": null
@@ -1434,7 +1376,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-28T13:04:47+00:00",
-  "last_seen": "2026-12-30T21:13:12+00:00",
+  "last_seen": "2026-12-30T22:11:16+00:00",
   "notified_at": "2026-12-28T13:05:19+00:00",
   "active": true,
   "duplicate_of": null
@@ -1555,7 +1497,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-05T13:19:04+00:00",
-  "last_seen": "2026-12-30T21:13:12+00:00",
+  "last_seen": "2026-12-30T22:11:16+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
@@ -1618,7 +1560,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-28T13:04:47+00:00",
-  "last_seen": "2026-12-30T21:13:12+00:00",
+  "last_seen": "2026-12-30T22:11:16+00:00",
   "notified_at": "2026-12-28T13:05:19+00:00",
   "active": true,
   "duplicate_of": null
@@ -1683,7 +1625,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-26T16:21:32+00:00",
-  "last_seen": "2026-12-30T21:13:12+00:00",
+  "last_seen": "2026-12-30T22:11:16+00:00",
   "notified_at": "2026-12-27T11:09:36+00:00",
   "active": true,
   "duplicate_of": null
