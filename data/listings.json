@@ -109,7 +109,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-28T20:48:28+00:00",
-  "last_seen": "2026-12-30T22:11:16+00:00",
+  "last_seen": "2026-12-31T12:18:39+00:00",
   "notified_at": "2026-12-28T20:49:01+00:00",
   "active": true,
   "duplicate_of": null
@@ -172,7 +172,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-17T16:31:19+00:00",
-  "last_seen": "2026-12-30T22:11:16+00:00",
+  "last_seen": "2026-12-31T12:18:39+00:00",
   "notified_at": null,
   "active": true,
   "duplicate_of": "ka:3600273419"
@@ -254,6 +254,66 @@
   "first_seen": "2026-12-29T22:15:03+00:00",
   "last_seen": "2026-12-30T11:52:11+00:00",
   "notified_at": "2026-12-30T11:52:37+00:00",
+  "active": true,
+  "duplicate_of": null
+ },
+ {
+  "id": "ka:3611890811",
+  "source": "kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/1-zimmer-apartment-35qm-am-rennplatz-zu-vermieten/3611890811-203-7658",
+  "title": "1-Zimmer Apartment 35qm am Rennplatz zu vermieten",
+  "kind": "1-Zimmer-Wohnung",
+  "rent_warm": 530.0,
+  "rent_cold": 530.0,
+  "utilities": 100.0,
+  "rent_estimated": false,
+  "deposit": null,
+  "area_m2": 35.0,
+  "rooms": 1.0,
+  "address": "93049 Regensburg",
+  "zip_code": "93049",
+  "district": "Westenviertel / Prüfening / Königswiesen",
+  "lat": 49.014781113659396,
+  "lon": 12.053193119730736,
+  "available_from": "Januar 2027",
+  "available_until": null,
+  "is_swap": false,
+  "description": "1-Zimmer Apartment ab sofort zu vermieten. Die Wohnung befindet sich im Herzen des Rennplatzes. Sie verfügt über eine separate Küche mit vorhandener Einbauküche. Zur Wohnung gehört ein Tiefgaragenstellplatz und ein Kellerabteil. Im innenliegenden Badezimmer befindet sich eine Dusche und ein Waschmaschinenanschluss. Die Wohnung befindet sich im 2. Stock und kann über einen Aufzug erreicht werden. Gesamtmiete inkl. Nebenkosten beläuft sich auf 630€.\nDie Wohnung kann gerne besichtigt werden. Bei Fragen auch erreichbar unter 0175/8502390 (ab 13 Uhr).",
+  "features": [
+   "Einbauküche",
+   "Aufzug",
+   "Keller",
+   "Garage/Stellplatz"
+  ],
+  "images": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/37/3705fd7d-981d-42bd-b400-efeb3dd2faf0?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/e7/e782907f-1375-4f8f-9ea0-04d82d2a0762?rule=$_59.JPG"
+  ],
+  "score": 74,
+  "rating": "Gut",
+  "breakdown": {
+   "location": 16.8,
+   "size": 19.4,
+   "price": 8.1,
+   "parking": 20.0,
+   "extras": 10,
+   "penalty": 0.0
+  },
+  "pros": [
+   "Genug Platz für alle Möbel",
+   "Eigener Stellplatz",
+   "Einbauküche",
+   "Keller/Abstellraum",
+   "Waschmaschine möglich"
+  ],
+  "cons": [],
+  "distance_km": 3.2,
+  "bike_minutes": 17,
+  "parking": "Eigener Stellplatz",
+  "ai_review": null,
+  "first_seen": "2026-12-31T12:18:39+00:00",
+  "last_seen": "2026-12-31T12:18:39+00:00",
+  "notified_at": "2026-12-31T12:19:08+00:00",
   "active": true,
   "duplicate_of": null
  },
@@ -385,7 +445,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-30T22:11:16+00:00",
+  "last_seen": "2026-12-31T12:18:39+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -455,7 +515,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-11-22T12:34:43+00:00",
-  "last_seen": "2026-12-30T22:11:16+00:00",
+  "last_seen": "2026-12-31T12:18:39+00:00",
   "notified_at": "2026-11-22T12:35:23+00:00",
   "active": true,
   "duplicate_of": null
@@ -522,7 +582,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-12-29T17:58:22+00:00",
-  "last_seen": "2026-12-30T22:11:16+00:00",
+  "last_seen": "2026-12-31T12:18:39+00:00",
   "notified_at": "2026-12-30T11:52:37+00:00",
   "active": true,
   "duplicate_of": null
@@ -591,7 +651,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-28T20:48:28+00:00",
-  "last_seen": "2026-12-30T22:11:16+00:00",
+  "last_seen": "2026-12-31T12:18:39+00:00",
   "notified_at": "2026-12-29T12:31:38+00:00",
   "active": true,
   "duplicate_of": null
@@ -657,7 +717,7 @@
   "parking": "Parken auf der Straße / Bewohnerparken",
   "ai_review": null,
   "first_seen": "2026-12-14T20:51:41+00:00",
-  "last_seen": "2026-12-30T22:11:16+00:00",
+  "last_seen": "2026-12-31T12:18:39+00:00",
   "notified_at": "2026-12-15T07:39:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -727,7 +787,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-22T17:32:47+00:00",
-  "last_seen": "2026-12-30T22:11:16+00:00",
+  "last_seen": "2026-12-31T12:18:39+00:00",
   "notified_at": "2026-12-23T11:28:36+00:00",
   "active": true,
   "duplicate_of": null
@@ -793,7 +853,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-21T11:48:00+00:00",
-  "last_seen": "2026-12-30T22:11:16+00:00",
+  "last_seen": "2026-12-31T12:18:39+00:00",
   "notified_at": "2026-12-21T11:48:22+00:00",
   "active": true,
   "duplicate_of": null
@@ -857,7 +917,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-12-29T22:15:03+00:00",
-  "last_seen": "2026-12-30T22:11:16+00:00",
+  "last_seen": "2026-12-31T12:18:39+00:00",
   "notified_at": "2026-12-30T11:52:37+00:00",
   "active": true,
   "duplicate_of": null
@@ -978,7 +1038,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-30T22:11:16+00:00",
+  "last_seen": "2026-12-31T12:18:39+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1039,7 +1099,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-16T19:54:58+00:00",
-  "last_seen": "2026-12-30T22:11:16+00:00",
+  "last_seen": "2026-12-31T12:18:39+00:00",
   "notified_at": "2026-12-17T10:57:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1105,7 +1165,7 @@
   "parking": "Kein Parkplatz",
   "ai_review": null,
   "first_seen": "2026-12-16T00:21:43+00:00",
-  "last_seen": "2026-12-30T22:11:16+00:00",
+  "last_seen": "2026-12-31T12:18:39+00:00",
   "notified_at": "2026-12-16T04:44:46+00:00",
   "active": true,
   "duplicate_of": null
@@ -1175,7 +1235,7 @@
   "parking": "Stellplatz (gegen Aufpreis)",
   "ai_review": null,
   "first_seen": "2026-12-10T19:40:44+00:00",
-  "last_seen": "2026-12-30T22:11:16+00:00",
+  "last_seen": "2026-12-31T12:18:39+00:00",
   "notified_at": "2026-12-11T08:06:05+00:00",
   "active": true,
   "duplicate_of": null
@@ -1236,7 +1296,7 @@
   "parking": "Eigener Stellplatz",
   "ai_review": null,
   "first_seen": "2026-12-17T20:36:33+00:00",
-  "last_seen": "2026-12-30T22:11:16+00:00",
+  "last_seen": "2026-12-31T12:18:39+00:00",
   "notified_at": "2026-12-18T10:32:51+00:00",
   "active": true,
   "duplicate_of": null
@@ -1311,7 +1371,7 @@
   "parking": "Kein Parkplatz",
   "ai_review": null,
   "first_seen": "2026-12-27T20:42:49+00:00",
-  "last_seen": "2026-12-30T22:11:16+00:00",
+  "last_seen": "2026-12-31T12:18:39+00:00",
   "notified_at": "2026-12-28T13:05:19+00:00",
   "active": true,
   "duplicate_of": null
@@ -1376,7 +1436,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-28T13:04:47+00:00",
-  "last_seen": "2026-12-30T22:11:16+00:00",
+  "last_seen": "2026-12-31T12:18:39+00:00",
   "notified_at": "2026-12-28T13:05:19+00:00",
   "active": true,
   "duplicate_of": null
@@ -1440,6 +1500,67 @@
   "duplicate_of": null
  },
  {
+  "id": "ka:3612019949",
+  "source": "kleinanzeigen",
+  "url": "https://www.kleinanzeigen.de/s-anzeige/studentenapartment-zu-vermieten-ideale-lage-zw-uni-und-altstadt/3612019949-203-7656",
+  "title": "Studentenapartment zu vermieten, ideale Lage zw. Uni und Altstadt",
+  "kind": "1-Zimmer-Wohnung",
+  "rent_warm": 500.0,
+  "rent_cold": 395.0,
+  "utilities": 105.0,
+  "rent_estimated": false,
+  "deposit": null,
+  "area_m2": 20.0,
+  "rooms": 1.0,
+  "address": "Universitätsstraße 3, 93053 Regensburg",
+  "zip_code": "93053",
+  "district": "Galgenberg / Kasernenviertel / Uni",
+  "lat": 49.0095712,
+  "lon": 12.0933659,
+  "available_from": "Januar 2027",
+  "available_until": null,
+  "is_swap": false,
+  "description": "Studentenwohnung in Regensburg, Uni-Park.\nPerfekte Lage, ca. 700m zur Universität und 700m zur Altstadt.\nMöbliertes 1Zimmer-Apartment (ca. 20qm) mit eingebauter Pantry-\nKüche. Hochwertige Wohnanlage mit Gemeinschaftsflächen. Die\nWohnung befindet sich im 2. OG, ist durch eine eigene Haustür direkt von außen zugänglich.\nBaujahr 2005. Laminat-Boden. Zentralheizung. Inklusive DSL-Internetanschluss.\nAusgestattet mit einer Basis-Möblierung aus Bett, Schreibtisch, Schrank und Einbauküche.\nBasis-Internet-Anschluss ist in der Miete inkludiert.\nDie Nebenkosten beinhalten Heizung und sonstige Haus-Nebenkosten.\nStrom wird über den Mieter direkt separat abgerechnet.\nMiete: 395 € Kalt + 105 € NK-Vorauszahlung\nKaution: Drei Monatskaltmieten.\nVermietung an Studenten oder Uni-Mitarbeiter, Mindestmietdauer 12 Monate.\nProvisionsfreie, private Vermietung direkt vom Eigentümer.",
+  "features": [
+   "Möbliert/Teilmöbliert"
+  ],
+  "images": [
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/00/00fb5ad6-880f-4927-922b-881bd769dde6?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/f8/f8d6170e-02e2-4527-8531-176c8bc63fa8?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/59/59d05321-30e2-45ca-9095-e19d6229cc35?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/8b/8b1c882b-2ff5-4b3a-bcc8-66f5ef812227?rule=$_59.JPG",
+   "https://img.kleinanzeigen.de/api/v1/prod-ads/images/da/da1a9776-ed82-4916-96d7-d1b6d3dccd65?rule=$_59.JPG"
+  ],
+  "score": 45,
+  "rating": "Mäßig",
+  "breakdown": {
+   "location": 29.7,
+   "size": 0.0,
+   "price": 10.0,
+   "parking": 0.0,
+   "extras": 8.0,
+   "penalty": -3.0
+  },
+  "pros": [
+   "Sehr zentral",
+   "Einbauküche"
+  ],
+  "cons": [
+   "Eng – deine Möbel passen nur knapp",
+   "Kein Parkplatz erwähnt",
+   "Möbliert – deine eigenen Möbel müssten woanders hin"
+  ],
+  "distance_km": 1.0,
+  "bike_minutes": 5,
+  "parking": "Kein Parkplatz erwähnt",
+  "ai_review": null,
+  "first_seen": "2026-12-31T12:18:39+00:00",
+  "last_seen": "2026-12-31T12:18:39+00:00",
+  "notified_at": null,
+  "active": true,
+  "duplicate_of": "wg:14535160"
+ },
+ {
   "id": "ka:3590591905",
   "source": "kleinanzeigen",
   "url": "https://www.kleinanzeigen.de/s-anzeige/untermiete-1-zimmer-wohnung/3590591905-203-7656",
@@ -1497,7 +1618,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-05T13:19:04+00:00",
-  "last_seen": "2026-12-30T22:11:16+00:00",
+  "last_seen": "2026-12-31T12:18:39+00:00",
   "notified_at": "2026-12-05T13:19:16+00:00",
   "active": true,
   "duplicate_of": null
@@ -1560,7 +1681,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-28T13:04:47+00:00",
-  "last_seen": "2026-12-30T22:11:16+00:00",
+  "last_seen": "2026-12-31T12:18:39+00:00",
   "notified_at": "2026-12-28T13:05:19+00:00",
   "active": true,
   "duplicate_of": null
@@ -1625,7 +1746,7 @@
   "parking": "Kein Parkplatz erwähnt",
   "ai_review": null,
   "first_seen": "2026-12-26T16:21:32+00:00",
-  "last_seen": "2026-12-30T22:11:16+00:00",
+  "last_seen": "2026-12-31T12:18:39+00:00",
   "notified_at": "2026-12-27T11:09:36+00:00",
   "active": true,
   "duplicate_of": null
