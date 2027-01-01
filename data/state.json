@@ -3,16 +3,16 @@
  "alerted_on": null,
  "health": {
   "kleinanzeigen": {
-   "last_success": "2027-01-01T12:48:05+00:00",
+   "last_success": "2027-01-01T18:11:38+00:00",
    "last_error": "2026-12-20T10:08:07+00:00: 403 for https://www.kleinanzeigen.de/s-wohnung-mieten/regensburg/anzeige:angebote/preis::600/c203l7636",
    "consecutive_failures": 0,
    "last_count": 51
   },
   "wg-gesucht": {
-   "last_success": "2027-01-01T12:48:05+00:00",
+   "last_success": "2027-01-01T18:11:38+00:00",
    "last_error": "2026-12-24T21:19:47+00:00: giving up on https://www.wg-gesucht.de/1-zimmer-wohnungen-und-wohnungen-in-Regensburg.111.1+2.1.0.html?rMax=600: HTTPSConnectionPool(host='www.wg-gesucht.de', port=443): Max retries exceeded with url: /1-zimmer-wohnungen-und-wohnungen-in-Regensburg.111.1+2.1.0.html?rMax=60",
    "consecutive_failures": 0,
-   "last_count": 27
+   "last_count": 26
   }
  },
  "rejected": {
@@ -24,9 +24,17 @@
    "reason": "Warmmiete 740 € > 600 €",
    "seen": "2026-12-31T12:18:39+00:00"
   },
+  "ka:3323088135": {
+   "reason": "Tauschwohnung",
+   "seen": "2027-01-01T18:11:38+00:00"
+  },
   "ka:3372253841": {
    "reason": "Warmmiete 711 € > 600 €",
    "seen": "2026-12-30T21:13:12+00:00"
+  },
+  "ka:3412888878": {
+   "reason": "Warmmiete 646 € > 600 €",
+   "seen": "2027-01-01T18:11:38+00:00"
   },
   "ka:3480937069": {
    "reason": "Warmmiete 640 € > 600 €",
@@ -332,6 +340,10 @@
    "reason": "Warmmiete 694 € > 600 €",
    "seen": "2026-12-29T22:15:03+00:00"
   },
+  "ka:3610873449": {
+   "reason": "Nicht mehr online",
+   "seen": "2027-01-01T18:11:38+00:00"
+  },
   "ka:3610966618": {
    "reason": "Warmmiete 690 € > 600 €",
    "seen": "2026-12-29T22:15:03+00:00"
@@ -339,6 +351,10 @@
   "ka:3612125878": {
    "reason": "Warmmiete 750 € > 600 €",
    "seen": "2026-12-31T17:53:11+00:00"
+  },
+  "ka:3612747974": {
+   "reason": "15 m²",
+   "seen": "2027-01-01T18:11:38+00:00"
   },
   "wg:11899699": {
    "reason": "WG-Zimmer",
@@ -471,6 +487,10 @@
   "wg:14548866": {
    "reason": "16 m² < 20 m²",
    "seen": "2026-12-31T12:18:39+00:00"
+  },
+  "wg:14551937": {
+   "reason": "Nicht mehr online",
+   "seen": "2027-01-01T18:11:38+00:00"
   },
   "wg:7903660": {
    "reason": "Zwischenmiete bis 31.03.2027",
